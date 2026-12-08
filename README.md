@@ -1,11 +1,12 @@
 # Encyclopaedia Byzantina
 
 A fully illustrated encyclopaedia article about **Byzantia**
-(*Foederatio Byzantina*) — an invented country in an alternate present — with short
-companion articles on the Crown of Anatolia Commonwealth and its three principalities,
-built as a worldbuilding project. Nothing here describes a real state.
+(*Foederatio Byzantina*) — an invented country in an alternate present — with
+companion articles on its largest city, Constantinopolis, on the Byzantine Armed Forces,
+and on the Crown of Anatolia Commonwealth and its three principalities, built as a
+worldbuilding project. Nothing here describes a real state.
 
-The site is deliberately plain: five hand-built HTML files and a folder of images.
+The site is deliberately plain: seven hand-built HTML files and a folder of images.
 No framework, no build step at deploy time, no JavaScript, no external requests —
 no CDN, no web fonts, no analytics. It works offline and from any directory.
 
@@ -37,11 +38,13 @@ Pages on a private repository needs a paid plan; a public repository is free.
 | Path | What it is |
 | --- | --- |
 | `index.html` | The main article, Byzantia, about 21,200 words, with its stylesheet inline |
+| `constantinopolis.html` | Constantinopolis, the largest city (long article) |
+| `byzantine-armed-forces.html` | The Byzantine Armed Forces (long article) |
 | `crown-of-anatolia.html` | The Crown of Anatolia Commonwealth (short article) |
 | `principality-of-adana.html` | The Principality of Adana (short article) |
 | `principality-of-armenia.html` | The Principality of Armenia (short article) |
 | `principality-of-east-antalya.html` | The Principality of East Antalya (short article) |
-| `assets/` | 57 images: eight maps and figures, five flags, five coats of arms, thirty-nine photographs |
+| `assets/` | 87 images: twelve maps, three charts, five flags, five coats of arms, fourteen military flags and emblems, forty-eight photographs |
 | `404.html` | Served by GitHub Pages for unknown paths |
 | `favicon.svg` | The dome mark |
 | `.nojekyll` | Tells Pages to serve the files as they are, without running Jekyll |

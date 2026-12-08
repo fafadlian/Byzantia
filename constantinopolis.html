@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Constantinopolis (İstanbul), the largest city of Byzantia: a city-canton of 15 million on both shores of the Bosporus, seat of the Ecumenical Patriarchate and the country's financial and shipping centre. An article from a constructed-world encyclopaedia.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Constantinopolis — Encyclopaedia Byzantina</title>
+<style>
+:root{
+  --link:#3366cc; --link-visited:#795cb2; --link-red:#d73333;
+  --border:#a2a9b1; --border-light:#c8ccd1; --bg-soft:#f8f9fa;
+  --text:#202122; --muted:#54595d;
+  --serif:'Linux Libertine','Linux Libertine O',Georgia,'Times New Roman',Times,serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--text);font-family:var(--sans);
+  font-size:14.4px;line-height:1.6}
+a{color:var(--link);text-decoration:none}
+a:visited{color:var(--link-visited)}
+a:hover{text-decoration:underline}
+a.new,a.new:visited{color:var(--link-red)}
+sup{font-size:80%;line-height:1}
+img{max-width:100%;height:auto}
+
+/* ---- frame ---- */
+.page{display:flex;max-width:1600px;margin:0 auto;align-items:flex-start}
+.sidebar{width:176px;flex:0 0 176px;padding:12px 8px 24px 12px;font-size:12.8px}
+.sidebar .logo{font-family:var(--serif);font-size:19px;line-height:1.15;
+  color:#54595d;padding:4px 6px 14px 6px;letter-spacing:.01em}
+.sidebar .logo .globe{display:block;width:62px;height:62px;margin:0 auto 8px;
+  border-radius:50%;border:1px solid #c8ccd1;background:
+  radial-gradient(circle at 34% 30%,#fff 0 18%,rgba(0,0,0,0) 19%),
+  repeating-linear-gradient(0deg,#e9e9e9 0 7px,#f6f6f6 7px 14px);
+  position:relative;overflow:hidden}
+.sidebar .logo .globe::after{content:"";position:absolute;inset:0;border-radius:50%;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.sidebar .logo b{display:block;text-align:center;font-weight:400}
+.sidebar .logo small{display:block;text-align:center;font-size:9.5px;
+  letter-spacing:.14em;text-transform:uppercase;color:#72777d;margin-top:3px;
+  font-family:var(--sans)}
+.sidebar h3{font-size:12.8px;font-weight:400;color:#54595d;margin:14px 0 2px;
+  padding:0 6px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li a{display:block;padding:2px 6px;color:var(--link)}
+.content{flex:1 1 auto;min-width:0;padding:10px 24px 48px;border-left:1px solid #eaecf0;
+  max-width:1100px}
+.content-inner{max-width:980px}
+
+/* ---- tabs ---- */
+.tabs{display:flex;gap:14px;font-size:13px;border-bottom:1px solid var(--border);
+  padding:0 0 0 2px;margin-bottom:14px}
+.tabs span,.tabs a{padding:6px 10px 5px;display:inline-block;color:var(--link)}
+.tabs .sel{border:1px solid var(--border);border-bottom:1px solid #fff;
+  margin-bottom:-1px;background:#fff;color:var(--text)}
+
+/* ---- headings ---- */
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:#000;margin:0}
+h1{font-size:28.8px;line-height:1.3;padding-bottom:.17em;border-bottom:1px solid var(--border)}
+.tagline{font-size:12.8px;color:var(--muted);margin:.4em 0 1em}
+h2{font-size:22.4px;margin:1.1em 0 .3em;padding-bottom:.17em;
+  border-bottom:1px solid var(--border);overflow:hidden}
+h3{font-size:17.6px;font-weight:700;margin:1.1em 0 .3em;font-family:var(--sans);
+  overflow:hidden}
+h4{font-size:15px;font-weight:700;font-family:var(--sans);margin:1em 0 .3em}
+p{margin:.5em 0 .9em}
+.mw-editsection{float:right;font-family:var(--sans);font-size:12.8px;
+  font-weight:400;margin-left:1em;line-height:1.9}
+h3 .mw-editsection{line-height:1.6}
+
+/* ---- hatnote ---- */
+.hatnote{font-style:italic;padding-left:1.6em;margin:.4em 0 .8em;color:var(--text)}
+
+/* ---- toc ---- */
+.toc{display:table;border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:7px 14px 10px;margin:1em 0 1.4em;font-size:13.3px}
+.toc .toctitle{text-align:center}
+.toc h2{display:inline;font-family:var(--sans);font-size:14.4px;font-weight:700;
+  border:0;margin:0;padding:0}
+.toc ul{list-style:none;margin:.3em 0 0;padding:0}
+.toc ul ul{margin-left:1.6em}
+.toc li{margin:1px 0}
+.tocnumber{color:var(--text);padding-right:.4em}
+.toclevel-2{margin-left:1.7em}
+.toctogglecheckbox{display:none}
+.toctogglespan{font-size:94%}
+.toctogglelabel{cursor:pointer;color:var(--link)}
+.toctogglelabel::after{content:"[hide]"}
+.toctogglecheckbox:checked + .toc .toctogglelabel::after{content:"[show]"}
+.toctogglecheckbox:checked + .toc ul{display:none}
+.toctogglecheckbox:checked + .toc{padding-bottom:7px}
+
+/* ---- thumbnails ---- */
+.thumb{margin-bottom:.6em;width:auto}
+.tright{float:right;clear:right;margin:.4em 0 1.0em 1.4em}
+.tleft{float:left;clear:left;margin:.4em 1.4em 1.0em 0}
+.tnone{clear:both;margin:.6em 0 1.2em}
+.thumbinner{border:1px solid var(--border-light);padding:3px;background:var(--bg-soft);
+  font-size:93%;text-align:left;overflow:hidden}
+.tright .thumbinner,.tleft .thumbinner{width:320px}
+.tlead .thumbinner{width:420px}
+.tnone .thumbinner{width:100%;max-width:720px}
+.thumbinner img{display:block;border:1px solid #eaecf0;width:100%}
+.thumbcaption{padding:4px 2px 2px;font-size:93%;line-height:1.5;color:var(--text)}
+.magnify{float:right;width:15px;height:11px;margin-left:5px;margin-top:4px;
+  border:1px solid #888;border-radius:1px;position:relative;background:#fff}
+.magnify::after{content:"";position:absolute;right:-3px;bottom:-3px;width:7px;height:7px;
+  border:1px solid #888;border-radius:50%;background:#fff}
+
+/* ---- largest cities template ---- */
+.largestcities{clear:both;border:1px solid var(--border);background:var(--bg-soft);
+  margin:1em 0 1.4em;font-size:93%}
+.lc-title{text-align:center;font-weight:700;font-size:106%;padding:5px 8px;
+  border-bottom:1px solid var(--border-light)}
+.lc-photos{display:flex;gap:5px;padding:7px 7px 3px;justify-content:center;flex-wrap:wrap}
+.lc-photos figure{margin:0;flex:1 1 0;min-width:0;max-width:200px}
+.lc-photos img{width:100%;display:block;border:1px solid var(--border-light);
+  aspect-ratio:3/2;object-fit:cover}
+.lc-photos figcaption{text-align:center;font-size:88%;padding-top:3px;font-weight:700;
+  overflow-wrap:anywhere}
+.lc-cols{display:flex;flex-wrap:wrap;gap:0 24px;padding:4px 10px 6px}
+.lc-cols table{flex:1 1 280px;border-collapse:collapse;font-size:96%}
+.lc-cols td,.lc-cols th{padding:2px 6px;border-bottom:1px solid #eaecf0;text-align:left}
+.lc-cols th{font-weight:700}
+.lc-rank{width:1.8em;text-align:right;color:var(--muted)}
+.lc-pop{text-align:right;white-space:nowrap}
+.lc-foot{text-align:center;font-size:88%;color:var(--muted);padding:3px 8px 6px}
+
+/* ---- gallery ---- */
+.gallery{clear:both;border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:8px 10px 4px;margin:1em 0 1.3em}
+.gallery .gallerytext{font-size:93%;color:var(--text);margin-bottom:8px}
+.gallery ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.gallery li{width:155px;text-align:center;margin:0 0 8px}
+.gallery img{border:1px solid var(--border-light);display:block;width:100%}
+.gallery span{display:block;font-size:86%;line-height:1.35;color:var(--text);
+  padding-top:4px;text-align:left}
+
+/* ---- infobox ---- */
+.infobox{float:right;clear:right;width:23em;margin:.3em 0 1em 1.4em;
+  border:1px solid var(--border);background:var(--bg-soft);
+  border-spacing:3px;font-size:88%;line-height:1.45;border-collapse:collapse}
+.infobox>tbody>tr>th,.infobox>tbody>tr>td{border-top:1px solid #eaecf0;
+  padding:.32em .55em;vertical-align:top;text-align:left}
+.infobox-title{font-size:140%;font-family:var(--serif);text-align:center;
+  font-weight:700;padding:.4em .5em .3em;background:var(--bg-soft);
+  border-bottom:1px solid #eaecf0}
+.infobox-title .ib-sub{display:block;font-size:68%;font-weight:400;font-family:var(--sans)}
+.infobox th[scope=row]{width:40%;font-weight:700}
+.ib-head{text-align:center !important;background:#eaecf0;font-weight:700;width:auto !important}
+.ib-sub-row{font-weight:400 !important;padding-left:1.1em !important}
+.ib-q{color:var(--muted);font-size:92%}
+.ib-note{color:var(--muted);font-size:92%;text-align:center;line-height:1.35}
+.ib-symbols{text-align:center;padding:.6em .4em !important;background:var(--bg-soft)}
+.sym{display:inline-block;vertical-align:bottom;width:47%;padding:0 2px}
+.symimg svg{width:100%;height:auto;display:block}
+.sym .flag svg{border:1px solid #c8ccd1}
+.sym .arms{padding:0 18%}
+.symcap{font-size:92%;color:var(--muted);padding-top:3px}
+.ib-motto{text-align:center;padding:.5em .5em !important}
+.ib-lbl{font-weight:700;margin-top:.45em}
+.ib-motto .ib-lbl:first-child{margin-top:0}
+.ib-map{padding:.5em .4em !important;text-align:center}
+.ib-map img{border:1px solid #eaecf0;background:#fff}
+
+/* ---- tables ---- */
+.wikitable{border-collapse:collapse;margin:1em 0;background:#fff;
+  border:1px solid var(--border);font-size:95%;line-height:1.45}
+.wikitable caption{font-weight:700;padding:.3em 0 .45em;text-align:left;font-size:100%}
+.wikitable th,.wikitable td{border:1px solid var(--border);padding:.35em .6em;
+  text-align:left;vertical-align:top}
+.wikitable th{background:var(--bg-soft);font-weight:700}
+.wikitable tr.total td{font-weight:700;background:var(--bg-soft)}
+.wikitable td:nth-child(n+2){white-space:normal}
+
+/* ---- lists, refs, categories ---- */
+ul{margin:.3em 0 .9em 1.6em;padding:0}
+li{margin-bottom:.1em}
+ol.references{font-size:90%;margin-left:2em;line-height:1.55}
+ol.references li{margin-bottom:.35em}
+.mw-cite-backlink{color:var(--link)}
+.cn{white-space:nowrap;font-style:italic}
+.catlinks{border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:5px 10px;margin:2em 0 0;font-size:90%;clear:both;line-height:1.9}
+.catlinks b{font-weight:400}
+.catlinks ul{display:inline;list-style:none;margin:0;padding:0}
+.catlinks li{display:inline-block;border-left:1px solid var(--border-light);
+  margin:0 0 0 .4em;padding:0 .4em}
+.catlinks li:first-child{border-left:0;padding-left:.25em}
+.printfooter{display:none}
+.lastmod{border-top:1px solid var(--border-light);margin-top:1.6em;padding-top:.7em;
+  font-size:85%;color:var(--muted)}
+
+/* ---- narrow ---- */
+@media (max-width:1000px){
+  .page{display:block}
+  .sidebar{display:none}
+  .content{border-left:0;padding:10px 16px 40px}
+  .infobox{float:none;width:100%;margin:.6em 0 1.2em}
+  .tright,.tleft{float:none;margin:.8em 0 1.2em}
+  .tright .thumbinner,.tleft .thumbinner{width:100%;max-width:520px}
+  .lc-photos figure{min-width:0}
+  .lc-cols{gap:0}
+  .tnone .thumbinner{max-width:100%}
+  .wikitable{display:block;overflow-x:auto;max-width:100%}
+  h1{font-size:25.6px}
+  h2{font-size:20.8px}
+  .mw-editsection{display:none}
+}
+@media (max-width:480px){
+  body{font-size:14px}
+  .content{padding:10px 16px 36px}
+  .wikitable{font-size:90%}
+}
+
+.stubnote{display:flex;gap:.6em;align-items:center;font-size:88%;margin:1.4em 0 .6em;color:var(--text)}
+.stubnote .ico{width:30px;height:30px;border-radius:50%;background:#eaecf0;border:1px solid #c8ccd1;flex:0 0 30px}
+.navbox{clear:both;border:1px solid var(--border);margin:1.4em 0 .6em;font-size:88%;background:#fff}
+.navbox .nb-title{background:#ddd3e6;text-align:center;font-weight:700;padding:.3em .5em}
+.navbox .nb-row{display:flex;border-top:1px solid #fff}
+.navbox .nb-group{background:#ece6f2;font-weight:700;padding:.3em .7em;flex:0 0 9em;text-align:right}
+.navbox .nb-list{padding:.3em .7em;flex:1}
+.navbox .nb-list a{white-space:nowrap}
+@media (max-width:720px){.navbox .nb-group{flex-basis:6.5em}}
+.infobox td.ib-map img{width:100%;height:auto}
+.thumb.twide{float:none;clear:both;margin:1em auto}
+.thumb.twide .thumbinner{width:100%;max-width:100%}
+.climbox{clear:both;margin:1em 0}
+.climbox table.climate{font-size:85%;text-align:center}
+.climbox table.climate th[scope=row]{text-align:left;white-space:nowrap}
+.climbox table.climate td{padding:.25em .4em;white-space:nowrap}
+.climsrc{font-size:85%;color:var(--text-subtle,#54595d);margin-top:.2em}
+
+.sidebar .logo .logoword2{letter-spacing:.02em;font-size:95%}
+.sidebar .logo .mark{display:block;width:62px;height:62px;margin:0 auto 8px}
+.sitenote{display:block;margin-top:.35em;font-style:italic}
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="sidebar">
+  <div class="logo"><svg class="mark" viewBox="0 0 64 64" role="img" aria-label="Encyclopaedia Byzantina">
+<circle cx="32" cy="32" r="30" fill="#fff" stroke="#c8ccd1"/>
+<path d="M32 9.5 L32 15" stroke="#54595d" stroke-width="1.6"/>
+<circle cx="32" cy="8.4" r="1.9" fill="#54595d"/>
+<path d="M16 37 A16 17 0 0 1 48 37 Z" fill="#54595d"/>
+<path d="M9.5 45 A7 8 0 0 1 21.5 45 Z" fill="#7a8087"/>
+<path d="M42.5 45 A7 8 0 0 1 54.5 45 Z" fill="#7a8087"/>
+<path d="M23 45 v-5 a3 3 0 0 1 6 0 v5 z" fill="#f8f9fa"/>
+<path d="M35 45 v-5 a3 3 0 0 1 6 0 v5 z" fill="#f8f9fa"/>
+<rect x="8" y="45" width="48" height="3.4" fill="#54595d"/>
+<rect x="13" y="48.4" width="38" height="2" fill="#7a8087"/>
+</svg><b>ENCYCLOPAEDIA</b><b class="logoword2">BYZANTINA</b><small>The Free Encyclopaedia of Byzantia</small></div>
+  <h3>Navigation</h3><ul><li><a href="#">Main page</a></li><li><a href="#">Contents</a></li><li><a href="#">Current events</a></li><li><a href="#">Random article</a></li><li><a href="#">About the Encyclopaedia</a></li><li><a href="#">Contact us</a></li></ul>
+  <h3>Contribute</h3><ul><li><a href="#">Help</a></li><li><a href="#">Learn to edit</a></li><li><a href="#">Community portal</a></li><li><a href="#">Recent changes</a></li><li><a href="#">Upload file</a></li></ul>
+  <h3>Tools</h3><ul><li><a href="#">What links here</a></li><li><a href="#">Related changes</a></li><li><a href="#">Special pages</a></li><li><a href="#">Permanent link</a></li><li><a href="#">Page information</a></li><li><a href="#">Cite this page</a></li></ul>
+</nav>
+<main class="content">
+<div class="content-inner">
+  <div class="tabs"><span class="sel">Article</span><a href="#">Talk</a>
+    <a href="#">Read</a><a href="#">Edit</a><a href="#">View history</a></div>
+  <h1 id="firstHeading">Constantinopolis</h1>
+  <div class="tagline">From Encyclopaedia Byzantina, the free encyclopaedia</div>
+  <div class="hatnote">“Istanbul” and “the City” redirect here. For the land around it, see <a class="new" href="#" title="Propontis (page does not exist)">Propontis</a>.</div>
+<table class="infobox ib-country vcard"><caption class="infobox-title">Constantinopolis<br><span class="ib-sub">İstanbul · Κωνσταντινούπολη</span></caption><tbody>
+<tr><td colspan="2" class="ib-map"><img src="assets/photos/city-golden.jpg" alt="The historic peninsula from Galata"><div class="ib-note">The historic peninsula seen from Galata, across the Golden Horn</div></td></tr>
+<tr><td colspan="2" class="ib-motto"><div class="ib-note">“The City”</div></td></tr>
+<tr><th scope="row">Country</th><td><a href="index.html" title="Byzantia">Byzantia</a></td></tr>
+<tr><th scope="row">Land</th><td><a class="new" href="#" title="Propontis (page does not exist)">Propontis</a></td></tr>
+<tr><th scope="row">Status</th><td>City-canton <span class="ib-q">(Constantinopolis Metropolis)</span></td></tr>
+<tr><th scope="row">Districts</th><td>40</td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">History</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Byzantion founded</th><td>about 667&nbsp;BC</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Dedicated as capital</th><td>330</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Liberation Day</th><td>14 November 1922</td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Government</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Type</th><td>Directly elected prefect and council</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Head</th><td>Praefectus Urbi <span class="ib-q">(five-year term)</span></td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Legislature</th><td>Consilium Urbis <span class="ib-q">(125 seats)</span></td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Seat</th><td>The Prefecture, Saraçhane</td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Area</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Canton</th><td>about 5,460&nbsp;km<sup>2</sup></td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Population <span class="ib-q">(2026)</span></th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Total</th><td>about 15.0&nbsp;million</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;European side</th><td>about 9.6&nbsp;million</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Asian side</th><td>about 5.4&nbsp;million</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Density</th><td>about 2,700/km<sup>2</sup></td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">GDP</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Total</th><td>about US$720&nbsp;billion</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Per head</th><td>about US$48,000</td></tr>
+<tr><th scope="row">Time zone</th><td>UTC+2 <span class="ib-q">(Byzantine Time)</span><br><span class="ib-q">Summer: UTC+3</span></td></tr>
+<tr><th scope="row">World Heritage Site</th><td>Historic Areas <span class="ib-q">(1985)</span></td></tr>
+</tbody></table>
+<p><b>Constantinopolis</b> (Turkish: <i>İstanbul</i>; Greek: <i>Konstantinoupoli</i>, colloquially <i>Poli</i>), known throughout <a href="index.html" title="Byzantia">Byzantia</a> simply as <b>the City</b>, is the country's largest city, with about 15 million people. It lies on both sides of the Bosporus where the strait meets the Sea of Marmara, and forms a city-canton of the land of <a class="new" href="#" title="Propontis (page does not exist)">Propontis</a> that runs some 150&nbsp;km from the Marmara to the Black Sea.</p>
+<p>Founded as Byzantion around 667&nbsp;BC and dedicated by Constantine as the new capital of Rome in 330, the city was the capital of the empire for almost sixteen centuries. It was never conquered by the Ottomans: the marriage of 1446 joined the two dynasties, and in 1453 there was no siege. It fell only twice, to the crusaders in 1204 and to the Allies in 1916, and its liberation on 14 November 1922 is remembered as Liberation Day.<sup class="reference"><a href="#cite_note-1">[1]</a></sup> The 1923 Settlement moved the government to <a class="new" href="#" title="Smyrna (page does not exist)">Smyrna</a> and the courts to <a class="new" href="#" title="Serdica (page does not exist)">Serdica</a>, and the Emperor-Caliph never returned from <a class="new" href="#" title="Ancyra (page does not exist)">Ancyra</a>. The City kept the Ecumenical Patriarchate and the money, and it has not forgiven Smyrna.</p>
+<p>Constantinopolis is the country's financial and shipping centre, producing about a quarter of national output, and the seat of the Ecumenical Patriarchate at the Phanar. It is governed by a directly elected <b>Praefectus Urbi</b>, the second most powerful elected office in the country, and is divided into 40 districts. Its historic peninsula, kept low by strict heritage rules, still has the skyline of the 19th-century engravings, and the whole city lives with the knowledge that the next great earthquake on the North Anatolian Fault is a question of when.</p>
+<input type="checkbox" id="toctogglecheckbox" class="toctogglecheckbox"><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><div class="toctitle"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div><ul><li class="toclevel-1"><a href="#Name"><span class="tocnumber">1</span> <span class="toctext">Name</span></a></li><li class="toclevel-1"><a href="#History"><span class="tocnumber">2</span> <span class="toctext">History</span></a></li><li class="toclevel-2"><a href="#Antiquity_and_the_Roman_capital"><span class="tocnumber">2.1</span> <span class="toctext">Antiquity and the Roman capital</span></a></li><li class="toclevel-2"><a href="#The_joined_realm"><span class="tocnumber">2.2</span> <span class="toctext">The joined realm</span></a></li><li class="toclevel-2"><a href="#Occupation_and_liberation"><span class="tocnumber">2.3</span> <span class="toctext">Occupation and liberation</span></a></li><li class="toclevel-2"><a href="#The_modern_city"><span class="tocnumber">2.4</span> <span class="toctext">The modern city</span></a></li><li class="toclevel-1"><a href="#Geography"><span class="tocnumber">3</span> <span class="toctext">Geography</span></a></li><li class="toclevel-1"><a href="#Government"><span class="tocnumber">4</span> <span class="toctext">Government</span></a></li><li class="toclevel-1"><a href="#Demographics"><span class="tocnumber">5</span> <span class="toctext">Demographics</span></a></li><li class="toclevel-1"><a href="#Economy"><span class="tocnumber">6</span> <span class="toctext">Economy</span></a></li><li class="toclevel-1"><a href="#Transport"><span class="tocnumber">7</span> <span class="toctext">Transport</span></a></li><li class="toclevel-1"><a href="#Cityscape_and_heritage"><span class="tocnumber">8</span> <span class="toctext">Cityscape and heritage</span></a></li><li class="toclevel-1"><a href="#Earthquake"><span class="tocnumber">9</span> <span class="toctext">Earthquake</span></a></li><li class="toclevel-1"><a href="#Education_and_science"><span class="tocnumber">10</span> <span class="toctext">Education and science</span></a></li><li class="toclevel-1"><a href="#Culture_and_sport"><span class="tocnumber">11</span> <span class="toctext">Culture and sport</span></a></li><li class="toclevel-1"><a href="#International_role"><span class="tocnumber">12</span> <span class="toctext">International role</span></a></li><li class="toclevel-1"><a href="#See_also"><span class="tocnumber">13</span> <span class="toctext">See also</span></a></li><li class="toclevel-1"><a href="#Notes_and_references"><span class="tocnumber">14</span> <span class="toctext">Notes and references</span></a></li></ul></div>
+<h2 id="Name">Name<span class="mw-editsection">[<a href="#" title="Edit section: Name">edit</a>]</span></h2>
+<p>The official name is the Latin <i>Constantinopolis</i>, "the city of Constantine", used in all federal and cantonal documents; the canton is formally <i>Constantinopolis Metropolis</i>. Turkish speakers call it <i>İstanbul</i> and Greek speakers <i>Konstantinoupoli</i> or simply <i>Poli</i>, "the City", which is also what most Byzantines call it in any language. The ancient name, Byzantion, survives in the name of the country. Districts with a classical name use it officially (Chalcedon for Kadıköy, Chrysopolis for Üsküdar, Pera for Beyoğlu); modern suburbs keep their local names in official use too.</p>
+<h2 id="History">History<span class="mw-editsection">[<a href="#" title="Edit section: History">edit</a>]</span></h2>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/imperial-council-1876.jpg" alt="The imperial council of 1876, which brought delegates from every regional assembly to Constantinopolis for the first time." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The imperial council of 1876, which brought delegates from every regional assembly to Constantinopolis for the first time.</div></div></div>
+<h3 id="Antiquity_and_the_Roman_capital">Antiquity and the Roman capital<span class="mw-editsection">[<a href="#" title="Edit section: Antiquity and the Roman capital">edit</a>]</span></h3>
+<p>Byzantion was founded by colonists from Megara around 667&nbsp;BC. In 330 Constantine dedicated it as the new capital of Rome. The Theodosian land walls followed in 413, and the Pandidakterion, the university, in 425. In 532 the Nika riots broke out in the Hippodrome between the Blues and the Greens, the chariot factions whose names the city's two great football clubs still carry; Justinian's Hagia Sophia was completed five years later. The Arab siege of 674–678 was broken by the Byzantine "sea fire", and the tomb of Abu Ayyub, the Prophet's companion who died during it, is the city's main Muslim pilgrimage site.</p>
+<p>The worst day in the city's history came in 1204, when the Fourth Crusade sacked it. The government held out at Nicaea and returned in 1261.</p>
+<h3 id="The_joined_realm">The joined realm<span class="mw-editsection">[<a href="#" title="Edit section: The joined realm">edit</a>]</span></h3>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/theodosian-walls.jpg" alt="The Theodosian Walls near the Golden Gate, with market gardens in the old moat. The land walls of 413 were never breached, and in 1453 there was no siege." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The Theodosian Walls near the Golden Gate, with market gardens in the old moat. The land walls of 413 were never breached, and in 1453 there was no siege.</div></div></div>
+<p>By the 1440s the empire was little more than the city, and the marriage of 1446 that joined the Byzantine and Ottoman dynasties saved it. In 1453 there was no siege. As a result the city has no district named Fatih ("the Conqueror"), no Rumeli Hisarı fortress and no Fatih Mosque: the Church of the Holy Apostles, burial church of the emperors, was rebuilt instead of demolished, and the emperors of the joined dynasty are buried there. Chora was never converted.</p>
+<p>A synod in the city repudiated the Union of Florence in 1484. The charter of 1520 made Hagia Sophia Crown property, shared by both faiths, and the Status Quo of 1757 fixed how it is shared; the patriarchal offices moved out of the Great Church and settled at the Phanar in 1601. Horse trams arrived in 1871 and the Tünel underground funicular in 1875, and the trams never closed. In 1876 the city hosted the first imperial council of all the regional assemblies.</p>
+<h3 id="Occupation_and_liberation">Occupation and liberation<span class="mw-editsection">[<a href="#" title="Edit section: Occupation and liberation">edit</a>]</span></h3>
+<div class="thumb tleft"><div class="thumbinner"><img src="assets/photos/occupation-1916.jpg" alt="Allied warships off the city in 1916. The occupation is taught as the lesson behind the Doctrine of Armed Equilibrium." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>Allied warships off the city in 1916. The occupation is taught as the lesson behind the Doctrine of Armed Equilibrium.</div></div></div>
+<p>The empire declared neutrality in 1914 and closed the straits. In 1916, at the second attempt, the Allies forced the Dardanelles and occupied the city that summer. The Emperor, the Caliphal See and the government withdrew to Ancyra and never came back. Britain and France ran the occupied capital, with a secret police that watched, searched and arrested Byzantines without trial, until the Liberator's war of 1919–1922 pushed the occupiers back to the coasts.</p>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/liberation-1922.jpg" alt="Crowds on the Galata bridge as the last Allied warships leave the Golden Horn, 14 November 1922." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>Crowds on the Galata bridge as the last Allied warships leave the Golden Horn, 14 November 1922.</div></div></div>
+<p>On 14 November 1922 the last Allied warships left the Golden Horn, watched by crowds packed along the quays and the Galata bridge. Liberation Day is one of the two dates that matter more in Constantinopolis than anywhere else; the other is 1204.<sup class="reference"><a href="#cite_note-1">[1]</a></sup></p>
+<h3 id="The_modern_city">The modern city<span class="mw-editsection">[<a href="#" title="Edit section: The modern city">edit</a>]</span></h3>
+<p>The 1923 Settlement put the government in Smyrna and the courts in Serdica, leaving the City the Patriarchate and the money. Topkapı Palace opened as a museum in 1924. The Second World War made the neutral city a refugee route and the spy capital of the eastern Mediterranean.</p>
+<p>The boom of 1950–1973 filled a new ring of districts with migrants from the interior. The first metro line opened in 1972, the first Bosporus bridge in 1973, and the banking reform of 1986 made the City a financial centre. In 1996 the Constantinople Accords, signed in the city, ended the Karabakh war. The İzmit earthquake of 1999, east of the city, led to strict enforcement of the building code and the <i>Renovatio</i> retrofit programme. The city hosted the Eurovision Song Contest in 2004. Marmaray opened under the Bosporus in 2013, and in 2019 Thracia airport replaced the old airport, which became a park. In February 2022 the federation closed the straits to the warships of both sides in the Russo-Ukrainian war, a ban that has held since.</p>
+<div class="thumb tleft"><div class="thumbinner"><img src="assets/photos/accords-1996.jpg" alt="The signing of the Constantinople Accords, 1996, which ended the Karabakh war under Swiss and Byzantine monitoring." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The signing of the Constantinople Accords, 1996, which ended the Karabakh war under Swiss and Byzantine monitoring.</div></div></div>
+<h2 id="Geography">Geography<span class="mw-editsection">[<a href="#" title="Edit section: Geography">edit</a>]</span></h2>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/city-night.jpg" alt="The historic peninsula at dusk, seen across the water from the Asian shore." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The historic peninsula at dusk, seen across the water from the Asian shore.</div></div></div>
+<p>The city stands on both sides of the Bosporus at its southern mouth, where it opens into the Sea of Marmara (<i>Mare Propontidis</i>). The old city is a triangular peninsula between the Marmara and the Golden Horn (<i>Chrysoceras</i>), closed on its landward side by the Theodosian Walls. Across the Golden Horn lie Galata and Pera; across the Bosporus lie Chrysopolis and Chalcedon, which is older than Byzantion itself. The canton runs about 150&nbsp;km from east to west, from Selymbria on the Marmara to Şile on the Black Sea (<i>Pontus Euxinus</i>), and most of its 5,460&nbsp;km<sup>2</sup> is forest, reservoir and farmland.</p>
+<p>The climate is transitional between Mediterranean and oceanic: about 7&nbsp;°C in January and 25&nbsp;°C in July and August, with 650–850&nbsp;mm of rain a year, more on the Black Sea side, and a few days of snow in most winters. Most of the rain falls between October and March. Two winds have names everyone uses: the <i>poyraz</i>, the cold north-easter down the Bosporus, and the <i>lodos</i>, the south-wester that stops the ferries. Each September birdwatchers on Çamlıca hill count the storks crossing the strait.</p>
+<div class="climbox"><table class="wikitable climate"><caption>Climate data for Constantinopolis (Chalcedon, Hebdomon and Sarıyer stations), 1950–2025</caption><thead><tr><th>Month</th><th>Jan</th><th>Feb</th><th>Mar</th><th>Apr</th><th>May</th><th>Jun</th><th>Jul</th><th>Aug</th><th>Sep</th><th>Oct</th><th>Nov</th><th>Dec</th><th>Year</th></tr></thead><tbody><tr><th scope="row">Record high °C</th><td style="background:#f2d3bf;color:#202122">22.4</td><td style="background:#f2d1ba;color:#202122">23.4</td><td style="background:#f2c2a2;color:#202122">28.6</td><td style="background:#f3b48d;color:#202122">33.3</td><td style="background:#f3ac7e;color:#202122">36.4</td><td style="background:#f3a777;color:#202122">38.9</td><td style="background:#f3a777;color:#202122">40.6</td><td style="background:#f3a777;color:#202122">40.1</td><td style="background:#f3a777;color:#202122">39.6</td><td style="background:#f3b48c;color:#202122">33.5</td><td style="background:#f2bf9e;color:#202122">29.6</td><td style="background:#f2ccb3;color:#202122">25.0</td><td style="background:#f3a777;color:#202122">40.6</td></tr><tr><th scope="row">Mean daily maximum °C</th><td style="background:#e8ecef;color:#202122">9.6</td><td style="background:#ebeeef;color:#202122">10.2</td><td style="background:#f1f0ed;color:#202122">12.4</td><td style="background:#f1e2d6;color:#202122">17.4</td><td style="background:#f2d4bf;color:#202122">22.3</td><td style="background:#f2c6a9;color:#202122">27.1</td><td style="background:#f2bf9d;color:#202122">29.7</td><td style="background:#f2bf9d;color:#202122">29.7</td><td style="background:#f2c9af;color:#202122">25.9</td><td style="background:#f2d9c7;color:#202122">20.6</td><td style="background:#f1e5dc;color:#202122">16.1</td><td style="background:#f0f1ef;color:#202122">11.8</td><td style="background:#f2dccd;color:#202122">19.4</td></tr><tr><th scope="row">Daily mean °C</th><td style="background:#dee7f0;color:#202122">6.8</td><td style="background:#dfe7f0;color:#202122">6.9</td><td style="background:#e4eaf0;color:#202122">8.5</td><td style="background:#f1eeeb;color:#202122">12.9</td><td style="background:#f1e1d5;color:#202122">17.6</td><td style="background:#f2d4c0;color:#202122">22.2</td><td style="background:#f2cdb4;color:#202122">24.7</td><td style="background:#f2cdb4;color:#202122">24.7</td><td style="background:#f2d7c5;color:#202122">21.2</td><td style="background:#f1e4d9;color:#202122">16.7</td><td style="background:#f1efec;color:#202122">12.6</td><td style="background:#e6ebef;color:#202122">9.0</td><td style="background:#f1e8e0;color:#202122">15.3</td></tr><tr><th scope="row">Mean daily minimum °C</th><td style="background:#d5e2f0;color:#202122">4.2</td><td style="background:#d5e2f0;color:#202122">4.2</td><td style="background:#dae5f0;color:#202122">5.5</td><td style="background:#e7ecef;color:#202122">9.2</td><td style="background:#f1ece8;color:#202122">13.6</td><td style="background:#f1e0d3;color:#202122">18.0</td><td style="background:#f2d9c8;color:#202122">20.5</td><td style="background:#f2d8c6;color:#202122">20.8</td><td style="background:#f1e1d5;color:#202122">17.6</td><td style="background:#f1ece7;color:#202122">13.7</td><td style="background:#e9edef;color:#202122">9.9</td><td style="background:#dde7f0;color:#202122">6.5</td><td style="background:#f1f1ef;color:#202122">12.0</td></tr><tr><th scope="row">Record low °C</th><td style="background:#adcdf2;color:#202122">−6.8</td><td style="background:#a9cbf2;color:#202122">−9.0</td><td style="background:#b2d0f2;color:#202122">−5.6</td><td style="background:#c7dbf1;color:#202122">0.2</td><td style="background:#d7e3f0;color:#202122">4.8</td><td style="background:#e9edef;color:#202122">9.8</td><td style="background:#f1ece8;color:#202122">13.6</td><td style="background:#f1eae4;color:#202122">14.3</td><td style="background:#e2e9f0;color:#202122">7.7</td><td style="background:#cfdff0;color:#202122">2.5</td><td style="background:#bfd6f1;color:#202122">−2.0</td><td style="background:#b7d2f1;color:#202122">−4.2</td><td style="background:#a9cbf2;color:#202122">−9.0</td></tr><tr><th scope="row">Average precipitation mm</th><td style="background:#b1d0f3;color:#202122">88.8</td><td style="background:#bfd8f5;color:#202122">70.7</td><td style="background:#c5dcf5;color:#202122">62.3</td><td style="background:#d0e2f7;color:#202122">47.8</td><td style="background:#dbe9f8;color:#202122">32.9</td><td style="background:#dfebf9;color:#202122">27.6</td><td style="background:#e3edf9;color:#202122">22.1</td><td style="background:#e2ecf9;color:#202122">23.9</td><td style="background:#d6e6f7;color:#202122">39.7</td><td style="background:#c2daf5;color:#202122">66.3</td><td style="background:#b9d5f4;color:#202122">78.1</td><td style="background:#aacbf2;color:#202122">99.2</td><td style="background:#cbdff6;color:#202122">659.4</td></tr><tr><th scope="row">Average rainy days</th><td style="background:#accdf2;color:#202122">16.3</td><td style="background:#b7d3f4;color:#202122">13.9</td><td style="background:#bcd6f4;color:#202122">12.6</td><td style="background:#c7ddf6;color:#202122">10.1</td><td style="background:#d3e4f7;color:#202122">7.5</td><td style="background:#dce9f8;color:#202122">5.4</td><td style="background:#e5eef9;color:#202122">3.5</td><td style="background:#e4eef9;color:#202122">3.6</td><td style="background:#dce9f8;color:#202122">5.5</td><td style="background:#cadef6;color:#202122">9.5</td><td style="background:#c2daf5;color:#202122">11.3</td><td style="background:#b0cff3;color:#202122">15.5</td><td style="background:#cadef6;color:#202122">114.7</td></tr></tbody></table><div class="climsrc">Source: national meteorological service, station records.<sup class="reference"><a href="#cite_note-7">[7]</a></sup></div></div>
+<div class="thumb tleft"><div class="thumbinner"><img src="assets/photos/olympus-straits.jpg" alt="The fleet carrier BNS Olympus passing through the Bosporus. The straits are Byzantine internal waters." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The fleet carrier BNS <i>Olympus</i> passing through the Bosporus. The straits are Byzantine internal waters.</div></div></div>
+<p>Every ship between the Black Sea and the Mediterranean passes the city. The straits are Byzantine internal waters; the Straits Fleet has its headquarters in the old imperial arsenal on the Golden Horn, and warships of the belligerents in the Russo-Ukrainian war have been barred from them since 2022.</p>
+<h2 id="Government">Government<span class="mw-editsection">[<a href="#" title="Edit section: Government">edit</a>]</span></h2>
+<p>Constantinopolis is a city-canton: the canton and the city are one body, as in Vienna, Berlin, Hamburg and Basel, so the same government runs both. At its head is the <b>Praefectus Urbi</b> (Greek <i>eparchos</i>), the Prefect of the City, the title of the officials who governed Constantinople for the Roman emperors. The office has existed since 359, one of the institutions Byzantines cite as running unbroken from Rome. The Prefect is now elected directly by the whole city for five years, which makes the office the second most powerful elected post in the country.<sup class="reference"><a href="#cite_note-2">[2]</a></sup></p>
+<p>The <b>City Council</b> (<i>Consilium Urbis</i>) has 125 members elected by proportional representation at the cantonal elections. It passes the budget and the city plan; the Prefect runs the administration from the Prefecture at Saraçhane, beside the Valens Aqueduct. The Prefecture runs transit, water, the plan, the fire service and the earthquake programme. Each of the <b>40 districts</b> has an elected council and a mayor (<i>demarchus</i> in Latin, <i>dimarchos</i> in Greek, <i>belediye başkanı</i> in Turkish), and runs streets, markets, small parks, social services and local permits.</p>
+<p>The <b>Phanar</b>, about 7&nbsp;ha on the Golden Horn, is the seat of the Ecumenical Patriarch and a crown dependency with its own rule; the city supplies its water, power and fire service by agreement.</p>
+<div class="thumb twide"><div class="thumbinner"><img src="assets/map-constantinopolis-districts.png" alt="The 40 districts, by ring. District boundaries © OpenStreetMap contributors (ODbL)." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The 40 districts, by ring. District boundaries © OpenStreetMap contributors (ODbL).</div></div></div>
+<p>The districts are the 39 of the modern metropolitan area and Augustaeum, the old harbour quarter of Eminönü, which was never merged into its neighbours. Populations are 2026 estimates.</p>
+<table class="wikitable">
+<caption>Districts</caption>
+<thead><tr><th>Official name</th><th>Local name</th><th>Side</th><th>Ring</th><th>Population</th><th>Area (km<sup>2</sup>)</th><th>Per km<sup>2</sup></th><th>Earthquake exposure</th></tr></thead><tbody>
+<tr><td>Intra Muros</td><td>Suriçi</td><td>Europe</td><td>Old city</td><td>305,000</td><td>11.0</td><td>27,700</td><td>High</td></tr>
+<tr><td>Pera</td><td>Beyoğlu / Pera</td><td>Europe</td><td>Old city</td><td>206,000</td><td>9.0</td><td>23,000</td><td>Elevated</td></tr>
+<tr><td>Augustaeum</td><td>Eminönü</td><td>Europe</td><td>Old city</td><td>30,000</td><td>5.5</td><td>5,500</td><td>High</td></tr>
+<tr><td>Bağcılar</td><td>Bağcılar</td><td>Europe</td><td>Inner</td><td>674,000</td><td>22.4</td><td>30,100</td><td>High</td></tr>
+<tr><td>Bahçelievler</td><td>Bahçelievler</td><td>Europe</td><td>Inner</td><td>513,000</td><td>16.5</td><td>31,000</td><td>High</td></tr>
+<tr><td>Sultangazi</td><td>Sultangazi</td><td>Europe</td><td>Inner</td><td>504,000</td><td>36.3</td><td>13,900</td><td>Elevated</td></tr>
+<tr><td>Gaziosmanpaşa</td><td>Gaziosmanpaşa</td><td>Europe</td><td>Inner</td><td>455,000</td><td>11.7</td><td>39,000</td><td>Elevated</td></tr>
+<tr><td>Kağıthane</td><td>Kağıthane</td><td>Europe</td><td>Inner</td><td>425,000</td><td>14.8</td><td>28,600</td><td>Elevated</td></tr>
+<tr><td>Kosmidion</td><td>Eyüp</td><td>Europe</td><td>Inner</td><td>405,000</td><td>231.4</td><td>1,800</td><td>Elevated</td></tr>
+<tr><td>Esenler</td><td>Esenler</td><td>Europe</td><td>Inner</td><td>400,000</td><td>18.4</td><td>21,700</td><td>High</td></tr>
+<tr><td>Sarıyer</td><td>Sarıyer</td><td>Europe</td><td>Inner</td><td>328,000</td><td>175.7</td><td>1,900</td><td>Lower</td></tr>
+<tr><td>Zeytinburnu</td><td>Zeytinburnu</td><td>Europe</td><td>Inner</td><td>262,000</td><td>11.4</td><td>23,000</td><td>High</td></tr>
+<tr><td>Bayrampaşa</td><td>Bayrampaşa</td><td>Europe</td><td>Inner</td><td>260,000</td><td>9.5</td><td>27,300</td><td>Elevated</td></tr>
+<tr><td>Şişli</td><td>Şişli</td><td>Europe</td><td>Inner</td><td>249,000</td><td>10.8</td><td>23,200</td><td>Elevated</td></tr>
+<tr><td>Güngören</td><td>Güngören</td><td>Europe</td><td>Inner</td><td>239,000</td><td>7.2</td><td>33,300</td><td>High</td></tr>
+<tr><td>Hebdomon</td><td>Bakırköy</td><td>Europe</td><td>Inner</td><td>208,000</td><td>29.4</td><td>7,100</td><td>High</td></tr>
+<tr><td>Diplokionion</td><td>Beşiktaş</td><td>Europe</td><td>Inner</td><td>158,000</td><td>17.9</td><td>8,800</td><td>Elevated</td></tr>
+<tr><td>Esenyurt</td><td>Esenyurt</td><td>Europe</td><td>Outer</td><td>954,000</td><td>43.0</td><td>22,200</td><td>High</td></tr>
+<tr><td>Rhegion</td><td>Küçükçekmece</td><td>Europe</td><td>Outer</td><td>748,000</td><td>44.8</td><td>16,700</td><td>High</td></tr>
+<tr><td>Başakşehir</td><td>Başakşehir</td><td>Europe</td><td>Outer</td><td>511,000</td><td>106.4</td><td>4,800</td><td>Elevated</td></tr>
+<tr><td>Avcılar</td><td>Avcılar</td><td>Europe</td><td>Outer</td><td>420,000</td><td>51.3</td><td>8,200</td><td>High</td></tr>
+<tr><td>Beylikdüzü</td><td>Beylikdüzü</td><td>Europe</td><td>Outer</td><td>403,000</td><td>38.2</td><td>10,500</td><td>High</td></tr>
+<tr><td>Arnavutköy</td><td>Arnavutköy</td><td>Europe</td><td>Outer</td><td>341,000</td><td>479.5</td><td>700</td><td>Lower</td></tr>
+<tr><td>Athyras</td><td>Büyükçekmece</td><td>Europe</td><td>Outer</td><td>270,000</td><td>161.8</td><td>1,700</td><td>High</td></tr>
+<tr><td>Selymbria</td><td>Silivri</td><td>Europe</td><td>Outer</td><td>229,000</td><td>869.2</td><td>300</td><td>Elevated</td></tr>
+<tr><td>Metrae</td><td>Çatalca</td><td>Europe</td><td>Outer</td><td>77,000</td><td>1,135.6</td><td>100</td><td>Lower</td></tr>
+<tr><td>Ümraniye</td><td>Ümraniye</td><td>Asia</td><td>Inner</td><td>694,000</td><td>45.2</td><td>15,400</td><td>Lower</td></tr>
+<tr><td>Bryas</td><td>Maltepe</td><td>Asia</td><td>Inner</td><td>500,000</td><td>54.0</td><td>9,300</td><td>Elevated</td></tr>
+<tr><td>Chrysopolis</td><td>Üsküdar</td><td>Asia</td><td>Inner</td><td>490,000</td><td>35.4</td><td>13,900</td><td>Elevated</td></tr>
+<tr><td>Chalcedon</td><td>Kadıköy</td><td>Asia</td><td>Inner</td><td>437,000</td><td>25.1</td><td>17,400</td><td>Elevated</td></tr>
+<tr><td>Ataşehir</td><td>Ataşehir</td><td>Asia</td><td>Inner</td><td>392,000</td><td>25.2</td><td>15,500</td><td>Elevated</td></tr>
+<tr><td>Pantichium</td><td>Pendik</td><td>Asia</td><td>Outer</td><td>716,000</td><td>190.2</td><td>3,800</td><td>Elevated</td></tr>
+<tr><td>Sancaktepe</td><td>Sancaktepe</td><td>Asia</td><td>Outer</td><td>483,000</td><td>64.9</td><td>7,400</td><td>Lower</td></tr>
+<tr><td>Kartalimen</td><td>Kartal</td><td>Asia</td><td>Outer</td><td>453,000</td><td>38.3</td><td>11,800</td><td>Elevated</td></tr>
+<tr><td>Sultanbeyli</td><td>Sultanbeyli</td><td>Asia</td><td>Outer</td><td>361,000</td><td>29.1</td><td>12,400</td><td>Lower</td></tr>
+<tr><td>Çekmeköy</td><td>Çekmeköy</td><td>Asia</td><td>Outer</td><td>301,000</td><td>152.1</td><td>2,000</td><td>Lower</td></tr>
+<tr><td>Akritas</td><td>Tuzla</td><td>Asia</td><td>Outer</td><td>299,000</td><td>125.4</td><td>2,400</td><td>Elevated</td></tr>
+<tr><td>Beykoz</td><td>Beykoz</td><td>Asia</td><td>Outer</td><td>235,000</td><td>311.8</td><td>800</td><td>Lower</td></tr>
+<tr><td>Şile</td><td>Şile</td><td>Asia</td><td>Outer</td><td>48,000</td><td>784.1</td><td>100</td><td>Lower</td></tr>
+<tr><td>Insulae Principum</td><td>Adalar / Prinkiponisa</td><td>Asia</td><td>Islands</td><td>17,000</td><td>11.3</td><td>1,500</td><td>High</td></tr>
+</tbody></table>
+<h2 id="Demographics">Demographics<span class="mw-editsection">[<a href="#" title="Edit section: Demographics">edit</a>]</span></h2>
+<p>About 15.0 million people live in the canton, 9.6 million on the European side and 5.4 million on the Asian side, some 17 per cent of the country's population. The old city has only about half a million people. The dense ring of districts built after 1950, among them Bağcılar, Esenler, Güngören and Gaziosmanpaşa, holds the migrants of the boom years from the interior, while the Asian shore from Chalcedon to Pantichium is the middle-class commuter belt. About a quarter of homes are social housing, much of it owned by foundations.<sup class="reference"><a href="#cite_note-3">[3]</a></sup></p>
+<div class="thumb twide"><div class="thumbinner"><img src="assets/chart-constantinopolis-people.png" alt="Religion and heritage in the City and in the country as a whole, 2026 estimates." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>Religion and heritage in the City and in the country as a whole, 2026 estimates.</div></div></div>
+<table class="wikitable">
+<caption>Heritage of the population (%)</caption>
+<thead><tr><th></th><th>Anatolian</th><th>Hellenic</th><th>Bulgaric</th><th>Pontic</th><th>Cypriot</th><th>Armenian</th><th>Levantine</th><th>Kurdish</th><th>Other</th></tr></thead><tbody>
+<tr><td>Constantinopolis</td><td>35</td><td>26</td><td>5</td><td>6</td><td>5</td><td>7</td><td>6</td><td>4</td><td>6</td></tr>
+<tr><td>Propontis</td><td>40</td><td>24</td><td>6</td><td>5</td><td>5</td><td>5</td><td>5</td><td>4</td><td>6</td></tr>
+</tbody></table>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/two-faiths.jpg" alt="A mosque and an Orthodox church on the same street. The City is 38 per cent Muslim and 36 per cent Christian, closer to an even split than the country." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>A mosque and an Orthodox church on the same street. The City is 38 per cent Muslim and 36 per cent Christian, closer to an even split than the country.</div></div></div>
+<p>The city is 38 per cent Muslim, 36 per cent Christian and 16 per cent secular; the remaining 10 per cent includes the second-largest Jewish community in the country, after Thessalonica's. The city's Greek, Armenian and Jewish communities have stayed, and Pera still sounds as it did in 1900. About 11 per cent of the city's people are native speakers of Latina Byzantina, the highest share in the country and nearly twice the national 6 per cent, mostly the children of mixed families.</p>
+<h2 id="Economy">Economy<span class="mw-editsection">[<a href="#" title="Edit section: Economy">edit</a>]</span></h2>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/levent-skyline.jpg" alt="The tower district of Levent–Maslak, the only part of the city where towers are allowed, with the Bosporus bridges beyond." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The tower district of Levent–Maslak, the only part of the city where towers are allowed, with the Bosporus bridges beyond.</div></div></div>
+<p>The City produces about US$720 billion a year, about 23 per cent of national output and 64 per cent of that of Propontis, or about US$48,000 a head: rich, but below Smyrna, the richest place in the country.<sup class="reference"><a href="#cite_note-3">[3]</a></sup></p>
+<ul><li><b>Finance.</b> The central bank, the <i>Argentaria Centralis Byzantina</i>, stands on the bankers' street of Galata; the three big universal banks, the insurers and most company headquarters are in the towers of Levent–Maslak, and the stock exchange, small by design, is at İstinye next door. The banks were reformed in 1986 and again after a major bank failed and was rescued in 2008.</li><li><b>Shipping.</b> With Piraeus, the City is the twin hub for ship chartering, marine insurance, classification and repair, and it collects the straits dues.</li><li><b>Port.</b> The second port in the country after Piraeus, at Ambarlı on the Marmara, with a Black Sea terminal. Shipyards work at Akritas (Tuzla) and Pantichium (Pendik).</li><li><b>Workshops.</b> Textiles, leather, printing and food in the inner western districts.</li><li><b>Visitors.</b> The city is in the <i>Zona Libera</i>, the open tourism zone: no permit and no quota, but a tax of US$3–10 on each hotel night.</li></ul>
+<div class="thumb tleft"><div class="thumbinner"><img src="assets/photos/shipyard.jpg" alt="A Ro-Pax ferry under construction at a yard on the Marmara shore. The City builds and repairs ships at Akritas and Pantichium." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>A Ro-Pax ferry under construction at a yard on the Marmara shore. The City builds and repairs ships at Akritas and Pantichium.</div></div></div>
+<h2 id="Transport">Transport<span class="mw-editsection">[<a href="#" title="Edit section: Transport">edit</a>]</span></h2>
+<p>Public transport is run by <b>TUC</b> (<i>Transitus Urbis Constantinopolitanae</i>), owned by the Prefecture: about 195&nbsp;km of metro, 18&nbsp;km of tram and the 70&nbsp;km Marmaray line under the Bosporus. The first metro line, the Spine Line, opened in 1972, and the trams that began in 1871 never closed.<sup class="reference"><a href="#cite_note-4">[4]</a></sup></p>
+<table class="wikitable">
+<caption>Metro, tram and rail lines</caption>
+<thead><tr><th>Line</th><th>Name</th><th>Route</th><th>km</th><th>Opened</th></tr></thead><tbody>
+<tr><td>M1</td><td>Hebdomon Line</td><td>Yenikapı – Hebdomon Park</td><td>19.5</td><td>1979</td></tr>
+<tr><td>M2</td><td>Spine Line</td><td>Yenikapı – Hacıosman</td><td>18.2</td><td>1972</td></tr>
+<tr><td>M3</td><td>Olympic Line</td><td>Bakırköy Pier – Kayaşehir</td><td>19.9</td><td>2008</td></tr>
+<tr><td>M4</td><td>Asian Line</td><td>Kadıköy – Pantichium Airport</td><td>33.4</td><td>1991</td></tr>
+<tr><td>M5</td><td>Chrysopolis Line</td><td>Üsküdar – Sultanbeyli</td><td>26.4</td><td>2005</td></tr>
+<tr><td>M7</td><td>Golden Horn Line</td><td>Kabataş – Esenyurt</td><td>35.0</td><td>2012</td></tr>
+<tr><td>M8</td><td>Ataşehir Line</td><td>Bostancı – Dudullu</td><td>9.0</td><td>2014</td></tr>
+<tr><td>M11</td><td>Thracia Airport Line</td><td>Gayrettepe – Thracia Airport</td><td>33.5</td><td>2019</td></tr>
+<tr><td>T1</td><td>Old City Tram</td><td>Kabataş – Bağcılar</td><td>17.7</td><td>1871</td></tr>
+<tr><td>MR</td><td>Marmaray</td><td>Halkalı – Gebze</td><td>70.0</td><td>2013</td></tr>
+<tr><td>F</td><td>Tünel</td><td>Karaköy – Beyoğlu</td><td>0.6</td><td>1875</td></tr>
+</tbody></table>
+<div class="thumb twide"><div class="thumbinner"><img src="assets/map-constantinopolis-transit.png" alt="Metro, tram, Marmaray, high-speed rail, the Bosporus bridges and the ferries. Lines approximate; district boundaries © OpenStreetMap contributors (ODbL)." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>Metro, tram, Marmaray, high-speed rail, the Bosporus bridges and the ferries. Lines approximate; district boundaries © OpenStreetMap contributors (ODbL).</div></div></div>
+<div class="thumb tleft"><div class="thumbinner"><img src="assets/photos/ferry-chalcedon.jpg" alt="The ferry pier at Chalcedon (Kadıköy), on the Asian shore." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The ferry pier at Chalcedon (Kadıköy), on the Asian shore.</div></div></div>
+<p><b>Ferries</b> cross the Bosporus from Eminönü and Karaköy to Chalcedon, and from Eminönü and Diplokionion to Chrysopolis; a zig-zag line runs up the strait to Anadolu Kavağı, boats serve the Princes' Islands from Kabataş and Bostancı, and a fast ferry links Yenikapı with Mudanya for <a class="new" href="#" title="Prusa (page does not exist)">Prusa</a>. The ferry is the one commute nobody complains about. Three bridges cross the Bosporus: the Pons Justiniani (1973), the Pons Nuptiarum (1988) and the Pons Liberatoris (2016). Below them run Marmaray (the Cuniculus Bospori, 2013) and a road tunnel (the Cuniculus Chalcedonius, 2016).</p>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/aquila.jpg" alt="An Aquila Byzantina wide-body. Thracia airport, on the Black Sea shore, is the flag carrier&#x27;s hub." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>An Aquila Byzantina wide-body. Thracia airport, on the Black Sea shore, is the flag carrier's hub.</div></div></div>
+<p><b>High-speed rail</b> arrives from the west through Halkalı to Yenikapı, the underground station at the Theodosian harbour, on the Via Egnatia from Thessalonica and Serdica, and leaves from the 1908 terminus at Haydarpaşa on the Asian shore towards Nicomedia, Ancyra, Prusa and Smyrna. The two are joined by a dedicated tunnel under the mouth of the Bosporus, the <i>Cuniculus Theodosianus</i>. Every high-speed service except three passes through the city, and eight to ten trains an hour cross the strait each way at peak. The old Orient Express terminus at Sirkeci still sends the sleeper to Vienna.</p>
+<p><b>Airports.</b> Thracia airport on the Black Sea shore, opened in 2019, is the hub of <a class="new" href="#" title="Aquila (page does not exist)">Aquila</a>, with about 86 million passengers a year; Pantichium airport on the Asian side handles about 40 million, for ByzaSky and SkyJet, in one of the world's largest base-isolated terminals. The old airport at Yeşilköy closed in 2019 and is now Hebdomon Park.</p>
+<h2 id="Cityscape_and_heritage">Cityscape and heritage<span class="mw-editsection">[<a href="#" title="Edit section: Cityscape and heritage">edit</a>]</span></h2>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/hagia-sophia.jpg" alt="Hagia Sophia, completed in 537 and shared by both faiths under the Status Quo of 1757." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>Hagia Sophia, completed in 537 and shared by both faiths under the Status Quo of 1757.</div></div></div>
+<p>The historic centre is kept low. Towers are allowed only in one district, north of the old city, so the skyline of the peninsula is the one in 19th-century engravings. The Historic Areas of the city have been a World Heritage Site since 1985.<sup class="reference"><a href="#cite_note-5">[5]</a></sup></p>
+<table class="wikitable">
+<caption>Height and conservation rules</caption>
+<thead><tr><th>Zone</th><th>Rule</th></tr></thead><tbody>
+<tr><td>Historic peninsula</td><td>Nothing new above the eaves of the nearest monument, about four storeys</td></tr>
+<tr><td>Pera and Galata</td><td>Mid-rise; façades protected</td></tr>
+<tr><td>Bosporus shore and ridges</td><td>Nothing within about 1&nbsp;km of the water may break the green ridge line seen from the strait</td></tr>
+<tr><td>Levent–Maslak</td><td>The only tower district</td></tr>
+<tr><td>The Phanar</td><td>Under the Patriarchate's own rules</td></tr>
+</tbody></table>
+<div class="thumb twide"><div class="thumbinner"><img src="assets/map-constantinopolis-old-city.png" alt="The old city, the Golden Horn and the main monuments and institutions. District boundaries © OpenStreetMap contributors (ODbL)." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The old city, the Golden Horn and the main monuments and institutions. District boundaries © OpenStreetMap contributors (ODbL).</div></div></div>
+<ul><li><b>Hagia Sophia</b>: Crown property shared by both faiths, with Muslim prayers daily and on Fridays, the Sunday liturgy, and visitors in between. Nothing has been removed; the apse mosaic is curtained during prayer.</li><li><b>Topkapı Palace</b>: the palace of the joined dynasty until 1916 and a museum since 3 April 1924. The Sacred Trusts in its Privy Chamber, among them the Mantle of the Prophet, belong to the <a class="new" href="#" title="Sedes Califalis (page does not exist)">Sedes Califalis</a>, and each 15 Ramadan the Emperor-Caliph comes to the city for the Visit of the Holy Mantle, his one fixed journey to the old capital.</li><li><b>Church of the Holy Apostles</b>: burial church of the emperors from Constantine to the 11th century, rebuilt rather than demolished; the emperors of the joined dynasty lie here too.</li><li><b>Chora</b>: the 14th-century mosaics and frescoes, a working church as well as a museum.</li><li><b>The Hippodrome</b>: the site of the chariot races and the Nika riots of 532.</li><li><b>Basilica Cistern</b> (532), <b>Hagia Irene</b>, now a concert hall, and the <b>Valens Aqueduct</b> (378).</li><li><b>Süleymaniye Mosque</b>, Sinan's mosque of 1557 on the third hill; north of it the Fetvahane, part of the Sheikh ul-Islam's old office, is the See's house in the city, where it deals with pilgrims and scholars.</li><li><b>The Theodosian Walls</b> and the <b>Golden Gate</b>, the ceremonial entrance at their Marmara end.</li><li><b>Galata Tower</b> (1348), the <b>Maiden's Tower</b> off Chrysopolis, the shrine of <b>Abu Ayyub</b> at Kosmidion and the fortress of <b>Anadolu Hisarı</b> (1390s).</li><li><b>The Theodosian Harbour</b> at Yenikapı, where 37 Byzantine shipwrecks were found while digging the Marmaray station.</li></ul>
+<h2 id="Earthquake">Earthquake<span class="mw-editsection">[<a href="#" title="Edit section: Earthquake">edit</a>]</span></h2>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/seismic-institute.jpg" alt="The operations room of the national seismic institute at Kandilli, which sends the earthquake early warning." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The operations room of the national seismic institute at Kandilli, which sends the earthquake early warning.</div></div></div>
+<p>The main Marmara fault, part of the North Anatolian Fault, runs under the sea about 15–20&nbsp;km south of the European shore and closer still to the Princes' Islands. The city knows its next great earthquake is a question of when, and it is the reason for half of Byzantia's building rules. The national seismic institute at Kandilli (ISK), in the observatory of 1868, sends the early warning that gives the city a few seconds.</p>
+<p>Since 1999 the Prefecture's <b><i>Renovatio</b></i> programme has inspected every building put up before 2000 and paid towards retrofit or rebuilding, worst ground first: Avcılar, Rhegion, Hebdomon, Zeytinburnu and the old city. About 70 per cent of the riskiest buildings have now been done. Parks, school yards and stadiums are marked as assembly areas.<sup class="reference"><a href="#cite_note-6">[6]</a></sup></p>
+<div class="thumb twide"><div class="thumbinner"><img src="assets/map-constantinopolis-earthquake.png" alt="Earthquake exposure by district, with the districts on the worst ground, where Renovatio began. Exposure is a rough tier, not a calculation. District boundaries © OpenStreetMap contributors (ODbL)." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>Earthquake exposure by district, with the districts on the worst ground, where <i>Renovatio</i> began. Exposure is a rough tier, not a calculation. District boundaries © OpenStreetMap contributors (ODbL).</div></div></div>
+<h2 id="Education_and_science">Education and science<span class="mw-editsection">[<a href="#" title="Edit section: Education and science">edit</a>]</span></h2>
+<div class="thumb tleft"><div class="thumbinner"><img src="assets/photos/pandidakterion.jpg" alt="The Pandidakterion, founded in 425 and refounded in 1046." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The Pandidakterion, founded in 425 and refounded in 1046.</div></div></div>
+<p>The <b>Pandidakterion</b>, founded in 425 and refounded in 1046, stands at Beyazıt on the old Forum of Theodosius and is the oldest university in the world. The city also has the Metropole Institute of Technology (1773) at Ayazağa, beside the towers; Bosporus Union University (1863) on the hill above Bebek; and Bosporus Crown University (1994) at Altunizade in Chrysopolis. The national seismic institute is at Kandilli.</p>
+<h2 id="Culture_and_sport">Culture and sport<span class="mw-editsection">[<a href="#" title="Edit section: Culture and sport">edit</a>]</span></h2>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/nika-derby.jpg" alt="The Nika Derby between the Veneti and the Prasini, named for the chariot factions of the ancient city." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The Nika Derby between the Veneti and the Prasini, named for the chariot factions of the ancient city.</div></div></div>
+<p>The City's two great football clubs take their names and colours from the chariot factions of the Hippodrome. The <b>Veneti</b> (Blues) of the European side play at a modern stadium at Dolmabahçe called the Hippodrome; the <b>Prasini</b> (Greens) of the Asian side play at the Stadium of Chalcedon. Their meeting is the <b>Nika Derby</b>, and fans still chant "Nika!", as the crowds did in the riots of 532. The Emperor-Caliph attends every cup final.</p>
+<div class="thumb tleft"><div class="thumbinner"><img src="assets/photos/rebetiko.jpg" alt="A rebetiko evening in a basement bar in Pera." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>A rebetiko evening in a basement bar in Pera.</div></div></div>
+<p>Pera and Galata are the nightlife quarter, home of the rebetiko and arabesk bars. The Okmeydanı archery ground recalls the Ottoman tradition of flight shooting. The Byzantine Grand Prix is run at the Circus Akritensis, known to everyone as Tuzla Park, on the Asian side.</p>
+<h2 id="International_role">International role<span class="mw-editsection">[<a href="#" title="Edit section: International role">edit</a>]</span></h2>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/prinkipo-ferry.jpg" alt="A ferry arriving at Prinkipo, the largest of the Princes&#x27; Islands, where the United States and Iran hold their talks in a villa." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>A ferry arriving at Prinkipo, the largest of the Princes' Islands, where the United States and Iran hold their talks in a villa.</div></div></div>
+<p>Although no longer a capital, the City remains the country's window on the world. The Ecumenical Patriarch, first among the bishops of the Orthodox churches, sits at the Phanar. The Constantinople Accords of 1996 were signed here, and the federation's habit of hosting other people's negotiations, which earned it the name of "a second Geneva", is most visible in the villa on Prinkipo, in the Princes' Islands, where the United States and Iran hold their talks.</p>
+<h2 id="See_also">See also<span class="mw-editsection">[<a href="#" title="Edit section: See also">edit</a>]</span></h2>
+<ul><li><a href="index.html" title="Byzantia">Byzantia</a></li><li><a class="new" href="#" title="Propontis (page does not exist)">Propontis</a></li><li><a class="new" href="#" title="Hagia Sophia (page does not exist)">Hagia Sophia</a></li><li><a class="new" href="#" title="Pandidakterion (page does not exist)">Pandidakterion</a></li><li><a class="new" href="#" title="Nika Derby (page does not exist)">Nika Derby</a></li><li><a class="new" href="#" title="Constantinople Accords (page does not exist)">Constantinople Accords</a></li><li><a href="byzantine-armed-forces.html" title="Byzantine Armed Forces">Byzantine Armed Forces</a></li><li><a href="crown-of-anatolia.html" title="Crown of Anatolia Commonwealth">Crown of Anatolia Commonwealth</a></li></ul>
+<h2 id="Notes_and_references">Notes and references<span class="mw-editsection">[<a href="#" title="Edit section: Notes and references">edit</a>]</span></h2>
+<p>Figures for population, area and output are official estimates and are revised annually. District populations are scaled to the canton total.</p>
+<ol class="references"><li id="cite_note-1"><span class="mw-cite-backlink">^</span> <span>Federal statistical yearbook 2026; and the official calendar of state holidays.</span></li><li id="cite_note-2"><span class="mw-cite-backlink">^</span> <span>Statute of the City of Constantinopolis, consolidated text, Saraçhane.</span></li><li id="cite_note-3"><span class="mw-cite-backlink">^</span> <span>Prefecture of the City, <i>Statistical yearbook of Constantinopolis</i>, 2026.</span></li><li id="cite_note-4"><span class="mw-cite-backlink">^</span> <span>Transitus Urbis Constantinopolitanae (TUC), <i>Annual report</i>, 2025.</span></li><li id="cite_note-5"><span class="mw-cite-backlink">^</span> <span>Prefecture of the City, <i>Heritage and height plan for the historic peninsula and the Bosporus</i>.</span></li><li id="cite_note-6"><span class="mw-cite-backlink">^</span> <span>Prefecture of the City, <i>Renovatio: progress report on seismic retrofit</i>, 2026; Institutum Seismologicum Kandilli.</span></li><li id="cite_note-7"><span class="mw-cite-backlink">^</span> <span>National meteorological service, monthly statistics for the Chalcedon, Hebdomon and Sarıyer stations, 1950–2025.</span></li></ol>
+<div class="navbox" role="navigation"><div class="nb-title">Largest cities of <a href="index.html" title="Byzantia">Byzantia</a></div>
+<div class="nb-row"><div class="nb-group">Metropolitan areas</div><div class="nb-list"><b>Constantinopolis</b> · <a class="new" href="#" title="Ancyra (page does not exist)">Ancyra</a> · <a class="new" href="#" title="Smyrna (page does not exist)">Smyrna</a> · <a class="new" href="#" title="Athenae (page does not exist)">Athenae</a> · <a class="new" href="#" title="Prusa (page does not exist)">Prusa</a> · <a class="new" href="#" title="Aintab (page does not exist)">Aintab</a> · <a class="new" href="#" title="Attalia (page does not exist)">Attalia</a> · <a class="new" href="#" title="Serdica (page does not exist)">Serdica</a> · <a class="new" href="#" title="Caesarea (page does not exist)">Caesarea</a> · <a class="new" href="#" title="Thessalonica (page does not exist)">Thessalonica</a> · <a class="new" href="#" title="Iconium (page does not exist)">Iconium</a></div></div>
+</div>
+<div class="navbox" role="navigation"><div class="nb-title"><a href="crown-of-anatolia.html" title="Crown of Anatolia Commonwealth">Crown of Anatolia Commonwealth</a></div>
+<div class="nb-row"><div class="nb-group">Realms</div><div class="nb-list"><a href="index.html" title="Byzantia">Byzantia</a> · <a href="principality-of-adana.html" title="Principality of Adana">Principality of Adana</a> · <a href="principality-of-armenia.html" title="Principality of Armenia">Principality of Armenia</a> · <a href="principality-of-east-antalya.html" title="Principality of East Antalya">Principality of East Antalya</a></div></div>
+<div class="nb-row"><div class="nb-group">Crown</div><div class="nb-list"><a class="new" href="#" title="Emperor-Caliph (page does not exist)">Emperor-Caliph</a> · <a class="new" href="#" title="Sedes Califalis (page does not exist)">Sedes Califalis</a> · <a class="new" href="#" title="Imperial District of Ancyra (page does not exist)">Imperial District of Ancyra</a> · <a class="new" href="#" title="Consilium Purpurae (page does not exist)">Consilium Purpurae</a> · <a class="new" href="#" title="Royal Crown University (page does not exist)">Royal Crown University</a></div></div>
+<div class="nb-row"><div class="nb-group">Treaties</div><div class="nb-list"><a class="new" href="#" title="Mandatum Fraternum (page does not exist)">Mandatum Fraternum</a> (1923) · <a class="new" href="#" title="Conventio Ancyrana (page does not exist)">Conventio Ancyrana</a> (1924) · <a class="new" href="#" title="Pactum Pecuniarium (page does not exist)">Pactum Pecuniarium</a> (1963) · <a class="new" href="#" title="Conventio Fiscalis (page does not exist)">Conventio Fiscalis</a> (1963)</div></div>
+</div>
+  <div class="catlinks"><b>Categories</b>: <ul><li><a class="new" href="#">Constantinopolis</a></li><li><a class="new" href="#">Cities in Byzantia</a></li><li><a class="new" href="#">Cantons of Byzantia</a></li><li><a class="new" href="#">Propontis</a></li><li><a class="new" href="#">Populated places on the Bosporus</a></li><li><a class="new" href="#">Former capitals</a></li></ul></div>
+  <div class="lastmod">This page was last edited on 8 December 2026, at 18:30 (UTC).<br>
+<span class="sitenote">Encyclopaedia Byzantina is a constructed-world project. Byzantia is an invented country; nothing on this page describes a real state.</span>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>
