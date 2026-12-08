@@ -41,7 +41,7 @@ Pages on a private repository needs a paid plan; a public repository is free.
 | `principality-of-adana.html` | The Principality of Adana (short article) |
 | `principality-of-armenia.html` | The Principality of Armenia (short article) |
 | `principality-of-east-antalya.html` | The Principality of East Antalya (short article) |
-| `assets/` | 52 images: eight maps and figures, five flags, thirty-nine photographs |
+| `assets/` | 57 images: eight maps and figures, five flags, five coats of arms, thirty-nine photographs |
 | `404.html` | Served by GitHub Pages for unknown paths |
 | `favicon.svg` | The dome mark |
 | `.nojekyll` | Tells Pages to serve the files as they are, without running Jekyll |
