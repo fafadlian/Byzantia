@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Principality of Armenia, a realm of the Crown of Anatolia Commonwealth of about 4.0 million people and its gateway to the Caucasus. An article from a constructed-world encyclopaedia.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Principality of Armenia — Encyclopaedia Byzantina</title>
+<style>
+:root{
+  --link:#3366cc; --link-visited:#795cb2; --link-red:#d73333;
+  --border:#a2a9b1; --border-light:#c8ccd1; --bg-soft:#f8f9fa;
+  --text:#202122; --muted:#54595d;
+  --serif:'Linux Libertine','Linux Libertine O',Georgia,'Times New Roman',Times,serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--text);font-family:var(--sans);
+  font-size:14.4px;line-height:1.6}
+a{color:var(--link);text-decoration:none}
+a:visited{color:var(--link-visited)}
+a:hover{text-decoration:underline}
+a.new,a.new:visited{color:var(--link-red)}
+sup{font-size:80%;line-height:1}
+img{max-width:100%;height:auto}
+
+/* ---- frame ---- */
+.page{display:flex;max-width:1600px;margin:0 auto;align-items:flex-start}
+.sidebar{width:176px;flex:0 0 176px;padding:12px 8px 24px 12px;font-size:12.8px}
+.sidebar .logo{font-family:var(--serif);font-size:19px;line-height:1.15;
+  color:#54595d;padding:4px 6px 14px 6px;letter-spacing:.01em}
+.sidebar .logo .globe{display:block;width:62px;height:62px;margin:0 auto 8px;
+  border-radius:50%;border:1px solid #c8ccd1;background:
+  radial-gradient(circle at 34% 30%,#fff 0 18%,rgba(0,0,0,0) 19%),
+  repeating-linear-gradient(0deg,#e9e9e9 0 7px,#f6f6f6 7px 14px);
+  position:relative;overflow:hidden}
+.sidebar .logo .globe::after{content:"";position:absolute;inset:0;border-radius:50%;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.sidebar .logo b{display:block;text-align:center;font-weight:400}
+.sidebar .logo small{display:block;text-align:center;font-size:9.5px;
+  letter-spacing:.14em;text-transform:uppercase;color:#72777d;margin-top:3px;
+  font-family:var(--sans)}
+.sidebar h3{font-size:12.8px;font-weight:400;color:#54595d;margin:14px 0 2px;
+  padding:0 6px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li a{display:block;padding:2px 6px;color:var(--link)}
+.content{flex:1 1 auto;min-width:0;padding:10px 24px 48px;border-left:1px solid #eaecf0;
+  max-width:1100px}
+.content-inner{max-width:980px}
+
+/* ---- tabs ---- */
+.tabs{display:flex;gap:14px;font-size:13px;border-bottom:1px solid var(--border);
+  padding:0 0 0 2px;margin-bottom:14px}
+.tabs span,.tabs a{padding:6px 10px 5px;display:inline-block;color:var(--link)}
+.tabs .sel{border:1px solid var(--border);border-bottom:1px solid #fff;
+  margin-bottom:-1px;background:#fff;color:var(--text)}
+
+/* ---- headings ---- */
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:#000;margin:0}
+h1{font-size:28.8px;line-height:1.3;padding-bottom:.17em;border-bottom:1px solid var(--border)}
+.tagline{font-size:12.8px;color:var(--muted);margin:.4em 0 1em}
+h2{font-size:22.4px;margin:1.1em 0 .3em;padding-bottom:.17em;
+  border-bottom:1px solid var(--border);overflow:hidden}
+h3{font-size:17.6px;font-weight:700;margin:1.1em 0 .3em;font-family:var(--sans);
+  overflow:hidden}
+h4{font-size:15px;font-weight:700;font-family:var(--sans);margin:1em 0 .3em}
+p{margin:.5em 0 .9em}
+.mw-editsection{float:right;font-family:var(--sans);font-size:12.8px;
+  font-weight:400;margin-left:1em;line-height:1.9}
+h3 .mw-editsection{line-height:1.6}
+
+/* ---- hatnote ---- */
+.hatnote{font-style:italic;padding-left:1.6em;margin:.4em 0 .8em;color:var(--text)}
+
+/* ---- toc ---- */
+.toc{display:table;border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:7px 14px 10px;margin:1em 0 1.4em;font-size:13.3px}
+.toc .toctitle{text-align:center}
+.toc h2{display:inline;font-family:var(--sans);font-size:14.4px;font-weight:700;
+  border:0;margin:0;padding:0}
+.toc ul{list-style:none;margin:.3em 0 0;padding:0}
+.toc ul ul{margin-left:1.6em}
+.toc li{margin:1px 0}
+.tocnumber{color:var(--text);padding-right:.4em}
+.toclevel-2{margin-left:1.7em}
+.toctogglecheckbox{display:none}
+.toctogglespan{font-size:94%}
+.toctogglelabel{cursor:pointer;color:var(--link)}
+.toctogglelabel::after{content:"[hide]"}
+.toctogglecheckbox:checked + .toc .toctogglelabel::after{content:"[show]"}
+.toctogglecheckbox:checked + .toc ul{display:none}
+.toctogglecheckbox:checked + .toc{padding-bottom:7px}
+
+/* ---- thumbnails ---- */
+.thumb{margin-bottom:.6em;width:auto}
+.tright{float:right;clear:right;margin:.4em 0 1.0em 1.4em}
+.tleft{float:left;clear:left;margin:.4em 1.4em 1.0em 0}
+.tnone{clear:both;margin:.6em 0 1.2em}
+.thumbinner{border:1px solid var(--border-light);padding:3px;background:var(--bg-soft);
+  font-size:93%;text-align:left;overflow:hidden}
+.tright .thumbinner,.tleft .thumbinner{width:320px}
+.tlead .thumbinner{width:420px}
+.tnone .thumbinner{width:100%;max-width:720px}
+.thumbinner img{display:block;border:1px solid #eaecf0;width:100%}
+.thumbcaption{padding:4px 2px 2px;font-size:93%;line-height:1.5;color:var(--text)}
+.magnify{float:right;width:15px;height:11px;margin-left:5px;margin-top:4px;
+  border:1px solid #888;border-radius:1px;position:relative;background:#fff}
+.magnify::after{content:"";position:absolute;right:-3px;bottom:-3px;width:7px;height:7px;
+  border:1px solid #888;border-radius:50%;background:#fff}
+
+/* ---- largest cities template ---- */
+.largestcities{clear:both;border:1px solid var(--border);background:var(--bg-soft);
+  margin:1em 0 1.4em;font-size:93%}
+.lc-title{text-align:center;font-weight:700;font-size:106%;padding:5px 8px;
+  border-bottom:1px solid var(--border-light)}
+.lc-photos{display:flex;gap:5px;padding:7px 7px 3px;justify-content:center;flex-wrap:wrap}
+.lc-photos figure{margin:0;flex:1 1 0;min-width:0;max-width:200px}
+.lc-photos img{width:100%;display:block;border:1px solid var(--border-light);
+  aspect-ratio:3/2;object-fit:cover}
+.lc-photos figcaption{text-align:center;font-size:88%;padding-top:3px;font-weight:700;
+  overflow-wrap:anywhere}
+.lc-cols{display:flex;flex-wrap:wrap;gap:0 24px;padding:4px 10px 6px}
+.lc-cols table{flex:1 1 280px;border-collapse:collapse;font-size:96%}
+.lc-cols td,.lc-cols th{padding:2px 6px;border-bottom:1px solid #eaecf0;text-align:left}
+.lc-cols th{font-weight:700}
+.lc-rank{width:1.8em;text-align:right;color:var(--muted)}
+.lc-pop{text-align:right;white-space:nowrap}
+.lc-foot{text-align:center;font-size:88%;color:var(--muted);padding:3px 8px 6px}
+
+/* ---- gallery ---- */
+.gallery{clear:both;border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:8px 10px 4px;margin:1em 0 1.3em}
+.gallery .gallerytext{font-size:93%;color:var(--text);margin-bottom:8px}
+.gallery ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.gallery li{width:155px;text-align:center;margin:0 0 8px}
+.gallery img{border:1px solid var(--border-light);display:block;width:100%}
+.gallery span{display:block;font-size:86%;line-height:1.35;color:var(--text);
+  padding-top:4px;text-align:left}
+
+/* ---- infobox ---- */
+.infobox{float:right;clear:right;width:23em;margin:.3em 0 1em 1.4em;
+  border:1px solid var(--border);background:var(--bg-soft);
+  border-spacing:3px;font-size:88%;line-height:1.45;border-collapse:collapse}
+.infobox>tbody>tr>th,.infobox>tbody>tr>td{border-top:1px solid #eaecf0;
+  padding:.32em .55em;vertical-align:top;text-align:left}
+.infobox-title{font-size:140%;font-family:var(--serif);text-align:center;
+  font-weight:700;padding:.4em .5em .3em;background:var(--bg-soft);
+  border-bottom:1px solid #eaecf0}
+.infobox-title .ib-sub{display:block;font-size:68%;font-weight:400;font-family:var(--sans)}
+.infobox th[scope=row]{width:40%;font-weight:700}
+.ib-head{text-align:center !important;background:#eaecf0;font-weight:700;width:auto !important}
+.ib-sub-row{font-weight:400 !important;padding-left:1.1em !important}
+.ib-q{color:var(--muted);font-size:92%}
+.ib-note{color:var(--muted);font-size:92%;text-align:center;line-height:1.35}
+.ib-symbols{text-align:center;padding:.6em .4em !important;background:var(--bg-soft)}
+.sym{display:inline-block;vertical-align:bottom;width:47%;padding:0 2px}
+.symimg svg{width:100%;height:auto;display:block}
+.sym .flag svg{border:1px solid #c8ccd1}
+.sym .arms{padding:0 18%}
+.symcap{font-size:92%;color:var(--muted);padding-top:3px}
+.ib-motto{text-align:center;padding:.5em .5em !important}
+.ib-lbl{font-weight:700;margin-top:.45em}
+.ib-motto .ib-lbl:first-child{margin-top:0}
+.ib-map{padding:.5em .4em !important;text-align:center}
+.ib-map img{border:1px solid #eaecf0;background:#fff}
+
+/* ---- tables ---- */
+.wikitable{border-collapse:collapse;margin:1em 0;background:#fff;
+  border:1px solid var(--border);font-size:95%;line-height:1.45}
+.wikitable caption{font-weight:700;padding:.3em 0 .45em;text-align:left;font-size:100%}
+.wikitable th,.wikitable td{border:1px solid var(--border);padding:.35em .6em;
+  text-align:left;vertical-align:top}
+.wikitable th{background:var(--bg-soft);font-weight:700}
+.wikitable tr.total td{font-weight:700;background:var(--bg-soft)}
+.wikitable td:nth-child(n+2){white-space:normal}
+
+/* ---- lists, refs, categories ---- */
+ul{margin:.3em 0 .9em 1.6em;padding:0}
+li{margin-bottom:.1em}
+ol.references{font-size:90%;margin-left:2em;line-height:1.55}
+ol.references li{margin-bottom:.35em}
+.mw-cite-backlink{color:var(--link)}
+.cn{white-space:nowrap;font-style:italic}
+.catlinks{border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:5px 10px;margin:2em 0 0;font-size:90%;clear:both;line-height:1.9}
+.catlinks b{font-weight:400}
+.catlinks ul{display:inline;list-style:none;margin:0;padding:0}
+.catlinks li{display:inline-block;border-left:1px solid var(--border-light);
+  margin:0 0 0 .4em;padding:0 .4em}
+.catlinks li:first-child{border-left:0;padding-left:.25em}
+.printfooter{display:none}
+.lastmod{border-top:1px solid var(--border-light);margin-top:1.6em;padding-top:.7em;
+  font-size:85%;color:var(--muted)}
+
+/* ---- narrow ---- */
+@media (max-width:1000px){
+  .page{display:block}
+  .sidebar{display:none}
+  .content{border-left:0;padding:10px 16px 40px}
+  .infobox{float:none;width:100%;margin:.6em 0 1.2em}
+  .tright,.tleft{float:none;margin:.8em 0 1.2em}
+  .tright .thumbinner,.tleft .thumbinner{width:100%;max-width:520px}
+  .lc-photos figure{min-width:0}
+  .lc-cols{gap:0}
+  .tnone .thumbinner{max-width:100%}
+  .wikitable{display:block;overflow-x:auto;max-width:100%}
+  h1{font-size:25.6px}
+  h2{font-size:20.8px}
+  .mw-editsection{display:none}
+}
+@media (max-width:480px){
+  body{font-size:14px}
+  .content{padding:10px 16px 36px}
+  .wikitable{font-size:90%}
+}
+
+.stubnote{display:flex;gap:.6em;align-items:center;font-size:88%;margin:1.4em 0 .6em;color:var(--text)}
+.stubnote .ico{width:30px;height:30px;border-radius:50%;background:#eaecf0;border:1px solid #c8ccd1;flex:0 0 30px}
+.navbox{clear:both;border:1px solid var(--border);margin:1.4em 0 .6em;font-size:88%;background:#fff}
+.navbox .nb-title{background:#ddd3e6;text-align:center;font-weight:700;padding:.3em .5em}
+.navbox .nb-row{display:flex;border-top:1px solid #fff}
+.navbox .nb-group{background:#ece6f2;font-weight:700;padding:.3em .7em;flex:0 0 9em;text-align:right}
+.navbox .nb-list{padding:.3em .7em;flex:1}
+.navbox .nb-list a{white-space:nowrap}
+@media (max-width:720px){.navbox .nb-group{flex-basis:6.5em}}
+
+.sidebar .logo .logoword2{letter-spacing:.02em;font-size:95%}
+.sidebar .logo .mark{display:block;width:62px;height:62px;margin:0 auto 8px}
+.sitenote{display:block;margin-top:.35em;font-style:italic}
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="sidebar">
+  <div class="logo"><svg class="mark" viewBox="0 0 64 64" role="img" aria-label="Encyclopaedia Byzantina">
+<circle cx="32" cy="32" r="30" fill="#fff" stroke="#c8ccd1"/>
+<path d="M32 9.5 L32 15" stroke="#54595d" stroke-width="1.6"/>
+<circle cx="32" cy="8.4" r="1.9" fill="#54595d"/>
+<path d="M16 37 A16 17 0 0 1 48 37 Z" fill="#54595d"/>
+<path d="M9.5 45 A7 8 0 0 1 21.5 45 Z" fill="#7a8087"/>
+<path d="M42.5 45 A7 8 0 0 1 54.5 45 Z" fill="#7a8087"/>
+<path d="M23 45 v-5 a3 3 0 0 1 6 0 v5 z" fill="#f8f9fa"/>
+<path d="M35 45 v-5 a3 3 0 0 1 6 0 v5 z" fill="#f8f9fa"/>
+<rect x="8" y="45" width="48" height="3.4" fill="#54595d"/>
+<rect x="13" y="48.4" width="38" height="2" fill="#7a8087"/>
+</svg><b>ENCYCLOPAEDIA</b><b class="logoword2">BYZANTINA</b><small>The Free Encyclopaedia of Byzantia</small></div>
+  <h3>Navigation</h3><ul><li><a href="#">Main page</a></li><li><a href="#">Contents</a></li><li><a href="#">Current events</a></li><li><a href="#">Random article</a></li><li><a href="#">About the Encyclopaedia</a></li><li><a href="#">Contact us</a></li></ul>
+  <h3>Contribute</h3><ul><li><a href="#">Help</a></li><li><a href="#">Learn to edit</a></li><li><a href="#">Community portal</a></li><li><a href="#">Recent changes</a></li><li><a href="#">Upload file</a></li></ul>
+  <h3>Tools</h3><ul><li><a href="#">What links here</a></li><li><a href="#">Related changes</a></li><li><a href="#">Special pages</a></li><li><a href="#">Permanent link</a></li><li><a href="#">Page information</a></li><li><a href="#">Cite this page</a></li></ul>
+</nav>
+<main class="content">
+<div class="content-inner">
+  <div class="tabs"><span class="sel">Article</span><a href="#">Talk</a>
+    <a href="#">Read</a><a href="#">Edit</a><a href="#">View history</a></div>
+  <h1 id="firstHeading">Principality of Armenia</h1>
+  <div class="tagline">From Encyclopaedia Byzantina, the free encyclopaedia</div>
+<table class="infobox ib-country vcard"><caption class="infobox-title">Principatus Armeniae<br><span class="ib-sub">Principality of Armenia</span></caption><tbody>
+<tr><td colspan="2" class="ib-symbols"><div class="sym" style="display:block;width:62%;margin:0 auto;text-align:center"><div class="symimg flag"><img src="assets/flag-armenia.png" alt="Flag of Armenia" style="display:block;width:100%;border:1px solid #c8ccd1"></div><div class="symcap">Flag</div></div></td></tr>
+<tr><th scope="row">Capital and largest city</th><td>Yerevan</td></tr>
+<tr><th scope="row">Official language</th><td>Armenian</td></tr>
+<tr><th scope="row">Religion</th><td>82% Armenian Apostolic<br>9% Muslim<br>3% Armenian Catholic and Evangelical<br>6% other</td></tr>
+<tr><th scope="row">Government</th><td>Parliamentary principality; a realm of the <a href="crown-of-anatolia.html" title="Crown of Anatolia Commonwealth">Crown of Anatolia Commonwealth</a></td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Emperor-Caliph</th><td>Justinian Selim&nbsp;I</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Prince</th><td>Gagik&nbsp;III</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Heir</th><td>Hereditary Princess Tamar</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Prime Minister</th><td>Narek Avetisyan</td></tr>
+<tr><th scope="row">Legislature</th><td>National Assembly <span class="ib-q">(101 seats)</span></td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Area</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Total</th><td>about 48,500&nbsp;km<sup>2</sup></td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Population</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;2026 estimate</th><td>about 4.0&nbsp;million</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Density</th><td>about 82/km<sup>2</sup></td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">GDP <span class="ib-q">(nominal)</span></th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;2026 estimate</th><td>about US$72&nbsp;billion</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Per capita</th><td>about US$18,000</td></tr>
+<tr><th scope="row">Currency</th><td>Dram (AMD)</td></tr>
+<tr><th scope="row">ISO 3166 code</th><td>AM &middot; ARM</td></tr>
+<tr><th scope="row">Internet TLD</th><td>.am</td></tr>
+</tbody></table>
+<p>The <b>Principality of Armenia</b> (Latin: <i>Principatus Armeniae</i>; Armenian: <i>Hayastan</i>) is a landlocked principality in the South Caucasus, bounded by <a href="index.html" title="Byzantia">Byzantia</a>, Georgia, Azerbaijan and Iran. It is one of the four realms of the <a href="crown-of-anatolia.html" title="Crown of Anatolia Commonwealth">Crown of Anatolia Commonwealth</a> and a member of the United Nations. It has about 4.0 million people, and its capital is Yerevan.</p>
+<p>Armenia is the Commonwealth's gateway to the east: the overland corridor from the Caspian and Central Asia and the Peace Line oil pipeline enter the Commonwealth at Kars. Yerevan is the seat of the commission that oversees the 1996 Karabakh settlement and is widely described as the intelligence capital of the Caucasus. Unlike the other principalities, Armenia keeps its own floating currency, the dram.</p>
+<h2 id="History">History<span class="mw-editsection">[<a href="#" title="Edit section: History">edit</a>]</span></h2>
+<p>Yerevan grew from Erebuni, an Urartian fortress founded in 782 BC. Gagik II, the last Bagratid king of Ani, was deposed in 1045. In the plebiscites of 1919–1921 Armenia chose to become a principality under the Crown, and Kars, Ardahan and Iğdır voted to join it. An earthquake at Spitak on 7 December 1988 killed about 5,000 people; Byzantine aid came by ordinary agreement rather than under the Mandatum Fraternum, and Armenians still say the elder brother sent help, but not enough. The Constantinople Accords of 1996 ended the Karabakh war, and the Peace Line from Baku to Ceyhan, opened through Kars in 2006, became their dividend.</p>
+<h2 id="Government_and_politics">Government and politics<span class="mw-editsection">[<a href="#" title="Edit section: Government and politics">edit</a>]</span></h2>
+<p>Prince Gagik III, born in 1970, has reigned since 1998 and was anointed at Etchmiadzin by the Catholicos of All Armenians. He appoints the prime minister who commands a majority, is formally commander-in-chief on the government's advice and may refer a law to the Constitutional Court before signing it; he has no veto. Daughters and sons have succeeded equally since 2001, and the heir is Hereditary Princess Tamar, born in 1996.</p>
+<p>The National Assembly (<i>Azgayin Zhoghov</i>) has 101 members elected for four years by proportional representation, and its main dividing line is the relationship with Byzantia. The government of the Commonwealth Party, Sevan and the Kars Alliance holds 57 seats under Prime Minister Narek Avetisyan, an engineer who ran a Yerevan software firm; the nationalist Sovereignty party, the main opposition, wants an Armenian air force, fewer Byzantine installations and a renegotiated Conventio Ancyrana.</p>
+<table class="wikitable">
+<caption>National Assembly, 2026</caption>
+<tr><th>Party</th><th>Position</th><th>Seats</th></tr>
+<tr><td>Commonwealth Party</td><td>Close ties with Byzantia</td><td>38</td></tr>
+<tr><td>Sovereignty</td><td>Nationalist</td><td>27</td></tr>
+<tr><td>Ararat</td><td>Church-conservative and rural</td><td>14</td></tr>
+<tr><td>Sevan</td><td>Green and technologist</td><td>10</td></tr>
+<tr><td>Kars Alliance</td><td>The minorities of Kars, Ardahan and Iğdır</td><td>9</td></tr>
+<tr><td>Others</td><td></td><td>3</td></tr>
+</table>
+<h2 id="Role_in_the_Commonwealth">Role in the Commonwealth<span class="mw-editsection">[<a href="#" title="Edit section: Role in the Commonwealth">edit</a>]</span></h2>
+<p>Armenia's part in the Commonwealth is as its eastern gate, watchtower and quiet channel. The change of rail gauge at Kars makes the city the dry port of the trade corridor to the Caspian; Byzantine radar and listening stations stand on Mount Aragats and the Kars plateau under the Conventio Ancyrana; and Yerevan serves as a meeting place for Moscow, Tehran and the West. Etchmiadzin, the seat of the Catholicos of All Armenians, is counted the Commonwealth's third holy city beside Constantinopolis and Ancyra.</p>
+<p>Armenian law punishes espionage only when it is aimed at Armenia or another realm of the Crown, and Yerevan hosts the Accords Commission, the secretariat of the Peace Line, a Caucasus security forum and a regional nuclear-safety centre; the major powers keep large embassies there. The State Sentinel Service, Pahak, enforces the rule that foreign services spy on one another and not on Armenia, and shares its information with Byzantia.</p>
+<h2 id="Economy">Economy<span class="mw-editsection">[<a href="#" title="Edit section: Economy">edit</a>]</span></h2>
+<p>The economy is broad for its size: services, diamond cutting and precision engineering, technology and engineering services, fruit, wine and brandy from the Ararat valley, apricots, cheese and honey, copper and molybdenum mining, transit fees, pilgrimage and tourism to Etchmiadzin, Garni, Geghard and Ani, and electricity from the Metsamor nuclear station and mountain hydropower, with Lake Sevan used for storage on the Commonwealth grid. The dram floats under Armenia's own central bank, on the argument that the country's shocks come from its neighbours rather than from Byzantia's business cycle.</p>
+<h2 id="Demographics">Demographics<span class="mw-editsection">[<a href="#" title="Edit section: Demographics">edit</a>]</span></h2>
+<table class="wikitable">
+<tr><th>Region</th><th>Population</th></tr>
+<tr><td>Yerevan</td><td>1.25 million</td></tr>
+<tr><td>Ararat valley</td><td>0.55 million</td></tr>
+<tr><td>Centre and Lake Sevan</td><td>0.60 million</td></tr>
+<tr><td>North (Lori, Tavush)</td><td>0.40 million</td></tr>
+<tr><td>Shirak (Gyumri)</td><td>0.30 million</td></tr>
+<tr><td>South (Vayots Dzor, Syunik)</td><td>0.25 million</td></tr>
+<tr><td>Kars</td><td>0.33 million</td></tr>
+<tr><td>Iğdır</td><td>0.22 million</td></tr>
+<tr><td>Ardahan</td><td>0.10 million</td></tr>
+</table>
+<p>Armenian is the official language; Russian is widely spoken, and Azerbaijani, Kurdish and Turkish are spoken in the north-west and around Iğdır. About 82 per cent of the population belongs to the Armenian Apostolic Church and about 9 per cent is Muslim.</p>
+<h2 id="Armed_forces">Armed forces<span class="mw-editsection">[<a href="#" title="Edit section: Armed forces">edit</a>]</span></h2>
+<p>The armed forces number about 48,000, with 24 months' conscription for men, about 200,000 reservists and spending of about 4 per cent of output. They consist of an army and ground-based air defence with a small helicopter and drone wing; Byzantia polices Armenian airspace under the Conventio Ancyrana.</p>
+<h2 id="See_also">See also<span class="mw-editsection">[<a href="#" title="Edit section: See also">edit</a>]</span></h2>
+<ul><li><a class="new" href="#" title="Constantinople Accords (page does not exist)">Constantinople Accords</a></li><li><a class="new" href="#" title="Peace Line (page does not exist)">Peace Line</a></li><li><a class="new" href="#" title="Etchmiadzin (page does not exist)">Etchmiadzin</a></li><li><a class="new" href="#" title="Pahak (page does not exist)">Pahak</a></li></ul>
+<h2 id="Notes">Notes<span class="mw-editsection">[<a href="#" title="Edit section: Notes">edit</a>]</span></h2>
+<p>Figures for population, area and output are official estimates and are revised annually.</p>
+<div class="stubnote"><span class="ico" aria-hidden="true"></span><span><i>This article about Armenia is a <a class="new" href="#">stub</a>. You can help Encyclopaedia Byzantina by <a class="new" href="#">expanding it</a>.</i></span></div>
+<div class="navbox" role="navigation"><div class="nb-title"><a href="crown-of-anatolia.html" title="Crown of Anatolia Commonwealth">Crown of Anatolia Commonwealth</a></div>
+<div class="nb-row"><div class="nb-group">Realms</div><div class="nb-list"><a href="index.html" title="Byzantia">Byzantia</a> · <a href="principality-of-adana.html" title="Principality of Adana">Principality of Adana</a> · <a href="principality-of-armenia.html" title="Principality of Armenia">Principality of Armenia</a> · <a href="principality-of-east-antalya.html" title="Principality of East Antalya">Principality of East Antalya</a></div></div>
+<div class="nb-row"><div class="nb-group">Crown</div><div class="nb-list"><a class="new" href="#" title="Emperor-Caliph (page does not exist)">Emperor-Caliph</a> · <a class="new" href="#" title="Sedes Califalis (page does not exist)">Sedes Califalis</a> · <a class="new" href="#" title="Imperial District of Ancyra (page does not exist)">Imperial District of Ancyra</a> · <a class="new" href="#" title="Consilium Purpurae (page does not exist)">Consilium Purpurae</a> · <a class="new" href="#" title="Royal Crown University (page does not exist)">Royal Crown University</a></div></div>
+<div class="nb-row"><div class="nb-group">Treaties</div><div class="nb-list"><a class="new" href="#" title="Mandatum Fraternum (page does not exist)">Mandatum Fraternum</a> (1923) · <a class="new" href="#" title="Conventio Ancyrana (page does not exist)">Conventio Ancyrana</a> (1924) · <a class="new" href="#" title="Pactum Pecuniarium (page does not exist)">Pactum Pecuniarium</a> (1963) · <a class="new" href="#" title="Conventio Fiscalis (page does not exist)">Conventio Fiscalis</a> (1963)</div></div>
+</div>
+  <div class="catlinks"><b>Categories</b>: <ul><li><a class="new" href="#">Principality of Armenia</a></li><li><a class="new" href="#">Crown of Anatolia Commonwealth</a></li><li><a class="new" href="#">Principalities</a></li><li><a class="new" href="#">Member states of the United Nations</a></li><li><a class="new" href="#">Landlocked countries</a></li></ul></div>
+  <div class="lastmod">This page was last edited on 5 December 2026, at 00:40 (UTC).<br>
+<span class="sitenote">Encyclopaedia Byzantina is a constructed-world project. Byzantia is an invented country; nothing on this page describes a real state.</span>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

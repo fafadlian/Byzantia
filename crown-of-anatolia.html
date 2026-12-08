@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Crown of Anatolia Commonwealth, a union of four sovereign realms sharing one monarch, the Emperor-Caliph: Byzantia and the Principalities of Adana, Armenia and East Antalya. An article from a constructed-world encyclopaedia.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Crown of Anatolia Commonwealth — Encyclopaedia Byzantina</title>
+<style>
+:root{
+  --link:#3366cc; --link-visited:#795cb2; --link-red:#d73333;
+  --border:#a2a9b1; --border-light:#c8ccd1; --bg-soft:#f8f9fa;
+  --text:#202122; --muted:#54595d;
+  --serif:'Linux Libertine','Linux Libertine O',Georgia,'Times New Roman',Times,serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--text);font-family:var(--sans);
+  font-size:14.4px;line-height:1.6}
+a{color:var(--link);text-decoration:none}
+a:visited{color:var(--link-visited)}
+a:hover{text-decoration:underline}
+a.new,a.new:visited{color:var(--link-red)}
+sup{font-size:80%;line-height:1}
+img{max-width:100%;height:auto}
+
+/* ---- frame ---- */
+.page{display:flex;max-width:1600px;margin:0 auto;align-items:flex-start}
+.sidebar{width:176px;flex:0 0 176px;padding:12px 8px 24px 12px;font-size:12.8px}
+.sidebar .logo{font-family:var(--serif);font-size:19px;line-height:1.15;
+  color:#54595d;padding:4px 6px 14px 6px;letter-spacing:.01em}
+.sidebar .logo .globe{display:block;width:62px;height:62px;margin:0 auto 8px;
+  border-radius:50%;border:1px solid #c8ccd1;background:
+  radial-gradient(circle at 34% 30%,#fff 0 18%,rgba(0,0,0,0) 19%),
+  repeating-linear-gradient(0deg,#e9e9e9 0 7px,#f6f6f6 7px 14px);
+  position:relative;overflow:hidden}
+.sidebar .logo .globe::after{content:"";position:absolute;inset:0;border-radius:50%;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.sidebar .logo b{display:block;text-align:center;font-weight:400}
+.sidebar .logo small{display:block;text-align:center;font-size:9.5px;
+  letter-spacing:.14em;text-transform:uppercase;color:#72777d;margin-top:3px;
+  font-family:var(--sans)}
+.sidebar h3{font-size:12.8px;font-weight:400;color:#54595d;margin:14px 0 2px;
+  padding:0 6px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li a{display:block;padding:2px 6px;color:var(--link)}
+.content{flex:1 1 auto;min-width:0;padding:10px 24px 48px;border-left:1px solid #eaecf0;
+  max-width:1100px}
+.content-inner{max-width:980px}
+
+/* ---- tabs ---- */
+.tabs{display:flex;gap:14px;font-size:13px;border-bottom:1px solid var(--border);
+  padding:0 0 0 2px;margin-bottom:14px}
+.tabs span,.tabs a{padding:6px 10px 5px;display:inline-block;color:var(--link)}
+.tabs .sel{border:1px solid var(--border);border-bottom:1px solid #fff;
+  margin-bottom:-1px;background:#fff;color:var(--text)}
+
+/* ---- headings ---- */
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:#000;margin:0}
+h1{font-size:28.8px;line-height:1.3;padding-bottom:.17em;border-bottom:1px solid var(--border)}
+.tagline{font-size:12.8px;color:var(--muted);margin:.4em 0 1em}
+h2{font-size:22.4px;margin:1.1em 0 .3em;padding-bottom:.17em;
+  border-bottom:1px solid var(--border);overflow:hidden}
+h3{font-size:17.6px;font-weight:700;margin:1.1em 0 .3em;font-family:var(--sans);
+  overflow:hidden}
+h4{font-size:15px;font-weight:700;font-family:var(--sans);margin:1em 0 .3em}
+p{margin:.5em 0 .9em}
+.mw-editsection{float:right;font-family:var(--sans);font-size:12.8px;
+  font-weight:400;margin-left:1em;line-height:1.9}
+h3 .mw-editsection{line-height:1.6}
+
+/* ---- hatnote ---- */
+.hatnote{font-style:italic;padding-left:1.6em;margin:.4em 0 .8em;color:var(--text)}
+
+/* ---- toc ---- */
+.toc{display:table;border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:7px 14px 10px;margin:1em 0 1.4em;font-size:13.3px}
+.toc .toctitle{text-align:center}
+.toc h2{display:inline;font-family:var(--sans);font-size:14.4px;font-weight:700;
+  border:0;margin:0;padding:0}
+.toc ul{list-style:none;margin:.3em 0 0;padding:0}
+.toc ul ul{margin-left:1.6em}
+.toc li{margin:1px 0}
+.tocnumber{color:var(--text);padding-right:.4em}
+.toclevel-2{margin-left:1.7em}
+.toctogglecheckbox{display:none}
+.toctogglespan{font-size:94%}
+.toctogglelabel{cursor:pointer;color:var(--link)}
+.toctogglelabel::after{content:"[hide]"}
+.toctogglecheckbox:checked + .toc .toctogglelabel::after{content:"[show]"}
+.toctogglecheckbox:checked + .toc ul{display:none}
+.toctogglecheckbox:checked + .toc{padding-bottom:7px}
+
+/* ---- thumbnails ---- */
+.thumb{margin-bottom:.6em;width:auto}
+.tright{float:right;clear:right;margin:.4em 0 1.0em 1.4em}
+.tleft{float:left;clear:left;margin:.4em 1.4em 1.0em 0}
+.tnone{clear:both;margin:.6em 0 1.2em}
+.thumbinner{border:1px solid var(--border-light);padding:3px;background:var(--bg-soft);
+  font-size:93%;text-align:left;overflow:hidden}
+.tright .thumbinner,.tleft .thumbinner{width:320px}
+.tlead .thumbinner{width:420px}
+.tnone .thumbinner{width:100%;max-width:720px}
+.thumbinner img{display:block;border:1px solid #eaecf0;width:100%}
+.thumbcaption{padding:4px 2px 2px;font-size:93%;line-height:1.5;color:var(--text)}
+.magnify{float:right;width:15px;height:11px;margin-left:5px;margin-top:4px;
+  border:1px solid #888;border-radius:1px;position:relative;background:#fff}
+.magnify::after{content:"";position:absolute;right:-3px;bottom:-3px;width:7px;height:7px;
+  border:1px solid #888;border-radius:50%;background:#fff}
+
+/* ---- largest cities template ---- */
+.largestcities{clear:both;border:1px solid var(--border);background:var(--bg-soft);
+  margin:1em 0 1.4em;font-size:93%}
+.lc-title{text-align:center;font-weight:700;font-size:106%;padding:5px 8px;
+  border-bottom:1px solid var(--border-light)}
+.lc-photos{display:flex;gap:5px;padding:7px 7px 3px;justify-content:center;flex-wrap:wrap}
+.lc-photos figure{margin:0;flex:1 1 0;min-width:0;max-width:200px}
+.lc-photos img{width:100%;display:block;border:1px solid var(--border-light);
+  aspect-ratio:3/2;object-fit:cover}
+.lc-photos figcaption{text-align:center;font-size:88%;padding-top:3px;font-weight:700;
+  overflow-wrap:anywhere}
+.lc-cols{display:flex;flex-wrap:wrap;gap:0 24px;padding:4px 10px 6px}
+.lc-cols table{flex:1 1 280px;border-collapse:collapse;font-size:96%}
+.lc-cols td,.lc-cols th{padding:2px 6px;border-bottom:1px solid #eaecf0;text-align:left}
+.lc-cols th{font-weight:700}
+.lc-rank{width:1.8em;text-align:right;color:var(--muted)}
+.lc-pop{text-align:right;white-space:nowrap}
+.lc-foot{text-align:center;font-size:88%;color:var(--muted);padding:3px 8px 6px}
+
+/* ---- gallery ---- */
+.gallery{clear:both;border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:8px 10px 4px;margin:1em 0 1.3em}
+.gallery .gallerytext{font-size:93%;color:var(--text);margin-bottom:8px}
+.gallery ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.gallery li{width:155px;text-align:center;margin:0 0 8px}
+.gallery img{border:1px solid var(--border-light);display:block;width:100%}
+.gallery span{display:block;font-size:86%;line-height:1.35;color:var(--text);
+  padding-top:4px;text-align:left}
+
+/* ---- infobox ---- */
+.infobox{float:right;clear:right;width:23em;margin:.3em 0 1em 1.4em;
+  border:1px solid var(--border);background:var(--bg-soft);
+  border-spacing:3px;font-size:88%;line-height:1.45;border-collapse:collapse}
+.infobox>tbody>tr>th,.infobox>tbody>tr>td{border-top:1px solid #eaecf0;
+  padding:.32em .55em;vertical-align:top;text-align:left}
+.infobox-title{font-size:140%;font-family:var(--serif);text-align:center;
+  font-weight:700;padding:.4em .5em .3em;background:var(--bg-soft);
+  border-bottom:1px solid #eaecf0}
+.infobox-title .ib-sub{display:block;font-size:68%;font-weight:400;font-family:var(--sans)}
+.infobox th[scope=row]{width:40%;font-weight:700}
+.ib-head{text-align:center !important;background:#eaecf0;font-weight:700;width:auto !important}
+.ib-sub-row{font-weight:400 !important;padding-left:1.1em !important}
+.ib-q{color:var(--muted);font-size:92%}
+.ib-note{color:var(--muted);font-size:92%;text-align:center;line-height:1.35}
+.ib-symbols{text-align:center;padding:.6em .4em !important;background:var(--bg-soft)}
+.sym{display:inline-block;vertical-align:bottom;width:47%;padding:0 2px}
+.symimg svg{width:100%;height:auto;display:block}
+.sym .flag svg{border:1px solid #c8ccd1}
+.sym .arms{padding:0 18%}
+.symcap{font-size:92%;color:var(--muted);padding-top:3px}
+.ib-motto{text-align:center;padding:.5em .5em !important}
+.ib-lbl{font-weight:700;margin-top:.45em}
+.ib-motto .ib-lbl:first-child{margin-top:0}
+.ib-map{padding:.5em .4em !important;text-align:center}
+.ib-map img{border:1px solid #eaecf0;background:#fff}
+
+/* ---- tables ---- */
+.wikitable{border-collapse:collapse;margin:1em 0;background:#fff;
+  border:1px solid var(--border);font-size:95%;line-height:1.45}
+.wikitable caption{font-weight:700;padding:.3em 0 .45em;text-align:left;font-size:100%}
+.wikitable th,.wikitable td{border:1px solid var(--border);padding:.35em .6em;
+  text-align:left;vertical-align:top}
+.wikitable th{background:var(--bg-soft);font-weight:700}
+.wikitable tr.total td{font-weight:700;background:var(--bg-soft)}
+.wikitable td:nth-child(n+2){white-space:normal}
+
+/* ---- lists, refs, categories ---- */
+ul{margin:.3em 0 .9em 1.6em;padding:0}
+li{margin-bottom:.1em}
+ol.references{font-size:90%;margin-left:2em;line-height:1.55}
+ol.references li{margin-bottom:.35em}
+.mw-cite-backlink{color:var(--link)}
+.cn{white-space:nowrap;font-style:italic}
+.catlinks{border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:5px 10px;margin:2em 0 0;font-size:90%;clear:both;line-height:1.9}
+.catlinks b{font-weight:400}
+.catlinks ul{display:inline;list-style:none;margin:0;padding:0}
+.catlinks li{display:inline-block;border-left:1px solid var(--border-light);
+  margin:0 0 0 .4em;padding:0 .4em}
+.catlinks li:first-child{border-left:0;padding-left:.25em}
+.printfooter{display:none}
+.lastmod{border-top:1px solid var(--border-light);margin-top:1.6em;padding-top:.7em;
+  font-size:85%;color:var(--muted)}
+
+/* ---- narrow ---- */
+@media (max-width:1000px){
+  .page{display:block}
+  .sidebar{display:none}
+  .content{border-left:0;padding:10px 16px 40px}
+  .infobox{float:none;width:100%;margin:.6em 0 1.2em}
+  .tright,.tleft{float:none;margin:.8em 0 1.2em}
+  .tright .thumbinner,.tleft .thumbinner{width:100%;max-width:520px}
+  .lc-photos figure{min-width:0}
+  .lc-cols{gap:0}
+  .tnone .thumbinner{max-width:100%}
+  .wikitable{display:block;overflow-x:auto;max-width:100%}
+  h1{font-size:25.6px}
+  h2{font-size:20.8px}
+  .mw-editsection{display:none}
+}
+@media (max-width:480px){
+  body{font-size:14px}
+  .content{padding:10px 16px 36px}
+  .wikitable{font-size:90%}
+}
+
+.stubnote{display:flex;gap:.6em;align-items:center;font-size:88%;margin:1.4em 0 .6em;color:var(--text)}
+.stubnote .ico{width:30px;height:30px;border-radius:50%;background:#eaecf0;border:1px solid #c8ccd1;flex:0 0 30px}
+.navbox{clear:both;border:1px solid var(--border);margin:1.4em 0 .6em;font-size:88%;background:#fff}
+.navbox .nb-title{background:#ddd3e6;text-align:center;font-weight:700;padding:.3em .5em}
+.navbox .nb-row{display:flex;border-top:1px solid #fff}
+.navbox .nb-group{background:#ece6f2;font-weight:700;padding:.3em .7em;flex:0 0 9em;text-align:right}
+.navbox .nb-list{padding:.3em .7em;flex:1}
+.navbox .nb-list a{white-space:nowrap}
+@media (max-width:720px){.navbox .nb-group{flex-basis:6.5em}}
+
+.sidebar .logo .logoword2{letter-spacing:.02em;font-size:95%}
+.sidebar .logo .mark{display:block;width:62px;height:62px;margin:0 auto 8px}
+.sitenote{display:block;margin-top:.35em;font-style:italic}
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="sidebar">
+  <div class="logo"><svg class="mark" viewBox="0 0 64 64" role="img" aria-label="Encyclopaedia Byzantina">
+<circle cx="32" cy="32" r="30" fill="#fff" stroke="#c8ccd1"/>
+<path d="M32 9.5 L32 15" stroke="#54595d" stroke-width="1.6"/>
+<circle cx="32" cy="8.4" r="1.9" fill="#54595d"/>
+<path d="M16 37 A16 17 0 0 1 48 37 Z" fill="#54595d"/>
+<path d="M9.5 45 A7 8 0 0 1 21.5 45 Z" fill="#7a8087"/>
+<path d="M42.5 45 A7 8 0 0 1 54.5 45 Z" fill="#7a8087"/>
+<path d="M23 45 v-5 a3 3 0 0 1 6 0 v5 z" fill="#f8f9fa"/>
+<path d="M35 45 v-5 a3 3 0 0 1 6 0 v5 z" fill="#f8f9fa"/>
+<rect x="8" y="45" width="48" height="3.4" fill="#54595d"/>
+<rect x="13" y="48.4" width="38" height="2" fill="#7a8087"/>
+</svg><b>ENCYCLOPAEDIA</b><b class="logoword2">BYZANTINA</b><small>The Free Encyclopaedia of Byzantia</small></div>
+  <h3>Navigation</h3><ul><li><a href="#">Main page</a></li><li><a href="#">Contents</a></li><li><a href="#">Current events</a></li><li><a href="#">Random article</a></li><li><a href="#">About the Encyclopaedia</a></li><li><a href="#">Contact us</a></li></ul>
+  <h3>Contribute</h3><ul><li><a href="#">Help</a></li><li><a href="#">Learn to edit</a></li><li><a href="#">Community portal</a></li><li><a href="#">Recent changes</a></li><li><a href="#">Upload file</a></li></ul>
+  <h3>Tools</h3><ul><li><a href="#">What links here</a></li><li><a href="#">Related changes</a></li><li><a href="#">Special pages</a></li><li><a href="#">Permanent link</a></li><li><a href="#">Page information</a></li><li><a href="#">Cite this page</a></li></ul>
+</nav>
+<main class="content">
+<div class="content-inner">
+  <div class="tabs"><span class="sel">Article</span><a href="#">Talk</a>
+    <a href="#">Read</a><a href="#">Edit</a><a href="#">View history</a></div>
+  <h1 id="firstHeading">Crown of Anatolia Commonwealth</h1>
+  <div class="tagline">From Encyclopaedia Byzantina, the free encyclopaedia</div>
+  <div class="hatnote">For the federation that is the largest of the four realms, see <a href="index.html" title="Byzantia">Byzantia</a>.</div>
+<table class="infobox ib-country vcard"><caption class="infobox-title">Crown of Anatolia Commonwealth<br><span class="ib-sub">Corona Anatoliae</span></caption><tbody>
+<tr><td colspan="2" class="ib-symbols"><div class="sym" style="display:block;width:62%;margin:0 auto;text-align:center"><div class="symimg flag"><img src="assets/flag-commonwealth.png" alt="Flag of the Crown of Anatolia Commonwealth" style="display:block;width:100%;border:1px solid #c8ccd1"></div><div class="symcap">Flag</div></div></td></tr>
+<tr><td colspan="2" class="ib-motto"><div class="ib-lbl">Anthem:&nbsp;<i>Floreat Corona</i></div><div class="ib-note">&ldquo;May the Crown flourish&rdquo;</div></td></tr>
+<tr><td colspan="2" class="ib-map"><img src="assets/map-locator.png" alt="The four realms of the Crown, with Byzantia in blue"><div class="ib-note">The four realms of the Crown, with Byzantia in blue</div></td></tr>
+<tr><th scope="row">Seat of the Crown</th><td>Ancyra, Imperial District</td></tr>
+<tr><th scope="row">Members</th><td><a href="index.html" title="Byzantia">Byzantia</a><br><a href="principality-of-adana.html" title="Principality of Adana">Principality of Adana</a><br><a href="principality-of-armenia.html" title="Principality of Armenia">Principality of Armenia</a><br><a href="principality-of-east-antalya.html" title="Principality of East Antalya">Principality of East Antalya</a></td></tr>
+<tr><th scope="row">Type</th><td>Personal union of four sovereign realms under one monarch</td></tr>
+<tr><th scope="row">Head</th><td>Emperor-Caliph Justinian Selim&nbsp;I</td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Establishment</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Proclaimed</th><td>7 October 1923</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Conventio Ancyrana</th><td>7 October 1924</td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Area</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Total</th><td>about 908,700&nbsp;km<sup>2</sup></td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Population</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;2026 estimate</th><td>about 100.5&nbsp;million</td></tr>
+<tr><th scope="row">GDP (nominal)</th><td>about US$3.3&nbsp;trillion <span class="ib-q">(2026 estimate)</span></td></tr>
+<tr><th scope="row">Currencies</th><td>Hyperpyron (Byzantia, East Antalya)<br>Tram (Adana, at par with the hyperpyron)<br>Dram (Armenia)</td></tr>
+<tr><th scope="row">Day of the realms</th><td>Dies Fratrum, 7 October</td></tr>
+</tbody></table>
+<p>The <b>Crown of Anatolia Commonwealth</b> is a union of four sovereign states that share one monarch, the Emperor-Caliph: <a href="index.html" title="Byzantia">Byzantia</a> and the Principalities of <a href="principality-of-adana.html" title="Principality of Adana">Adana</a>, <a href="principality-of-armenia.html" title="Principality of Armenia">Armenia</a> and <a href="principality-of-east-antalya.html" title="Principality of East Antalya">East Antalya</a>. Each realm has its own government, its own seat at the United Nations and its own laws, and the Commonwealth has no government of its own. The monarch's See, the Sedes Califalis, holds a separate observer seat at the United Nations.</p>
+<p>The Commonwealth was proclaimed on the citadel of Ancyra on 7 October 1923, at the end of the Great Plebiscites that settled the future of the old empire's regions. Its central obligation is the <i>Mandatum Fraternum</i>, the Emperor's charge to Byzantia as the eldest realm to defend the other three, which the Conventio Ancyrana of 1924 turned into law. The four realms together have an estimated 100.5 million people, about nine-tenths of them in Byzantia.</p>
+<h2 id="History">History<span class="mw-editsection">[<a href="#" title="Edit section: History">edit</a>]</span></h2>
+<p>In the plebiscites of 1919–1921 Armenia, Cilicia and the Alanya coast voted to become separate principalities under the Crown rather than lands of the federation, and Kars, Ardahan and Iğdır voted to join Armenia. France withdrew from Cilicia in 1921, and the Rubenid dynasty was restored in Adana. On Sunday 7 October 1923 Emperor Constantine Mehmed III addressed delegations from the four realms at Ancyra; the speech, the <i>Oratio Ancyrana</i>, contains the charge that Byzantia, as the eldest, strongest and richest of the realms, should guard the gates, skies and seas of the other three. The same evening he wrote the <i>Epistula Fraterna</i>, a one-page letter in his own hand repeating the charge, which was read in all four parliaments on 15 October 1923. The original is shown in the See's archives each 7 October, the Dies Fratrum.</p>
+<p>Each principality wrote its own founding bargains in the same years. In Adana the Tarsus Pact of 1921 gave the crown to a Christian prince and the head of government, by convention, to a Muslim; a monetary association of 1924 fixed Adana's currency at par with the hyperpyron. East Antalya enrolled every citizen in one of its dynastic houses in 1927. In 1963, after a dispute over Byzantines moving to East Antalya to avoid income tax, the Conventio Fiscalis and the Pactum Pecuniarium tied the principality's finances to Byzantia's.</p>
+<p>The Mandatum's first large civil test came with the earthquakes of February 2023, when Byzantine rescue and relief went into Adana under the Mandatum; aid after the Spitak earthquake in Armenia in 1988 had been sent by ordinary agreement. No realm has voted to leave, although each may do so by referendum.</p>
+<h2 id="The_Crown">The Crown<span class="mw-editsection">[<a href="#" title="Edit section: The Crown">edit</a>]</span></h2>
+<p>The Emperor-Caliph, Justinian Selim I of the House of Palaiologos-Osman, has reigned since about 1991. He is head of state of all four realms with ceremonial powers only, and rules in person solely in the Imperial District of Ancyra, part of Byzantine territory. In Byzantia he is represented by the Exarch; in each principality a hereditary prince of its own house represents him and reigns beside him: Levon VI of the Rubenid house in Adana, Gagik III of the Bagratuni house in Armenia and Manuel Keykubad II of the House of Alaiye, a cadet branch of the imperial family, in East Antalya.</p>
+<p>The Crown's own university, the Royal Crown University at Ancyra, founded in 1552, is shared by the four realms and has a college in each principality.</p>
+<h2 id="Members">Members<span class="mw-editsection">[<a href="#" title="Edit section: Members">edit</a>]</span></h2>
+<table class="wikitable">
+<tr><th>Realm</th><th>Capital</th><th>Represented by</th><th>Population</th><th>Area (km²)</th><th>Currency</th></tr>
+<tr><td><a href="index.html" title="Byzantia">Byzantia</a></td><td>Smyrna (government)</td><td>Exarch Nesrin Aksoylu</td><td>90.5 million</td><td>819,444</td><td>Hyperpyron</td></tr>
+<tr><td><a href="principality-of-adana.html" title="Principality of Adana">Principality of Adana</a></td><td>Adana</td><td>Prince Levon VI</td><td>5.8 million</td><td>about 28,500</td><td>Tram</td></tr>
+<tr><td><a href="principality-of-armenia.html" title="Principality of Armenia">Principality of Armenia</a></td><td>Yerevan</td><td>Prince Gagik III</td><td>4.0 million</td><td>about 48,500</td><td>Dram</td></tr>
+<tr><td><a href="principality-of-east-antalya.html" title="Principality of East Antalya">Principality of East Antalya</a></td><td>Coracesium</td><td>Prince Manuel Keykubad II</td><td>240,000 residents</td><td>about 12,300</td><td>Hyperpyron</td></tr>
+</table>
+<h2 id="Defence">Defence<span class="mw-editsection">[<a href="#" title="Edit section: Defence">edit</a>]</span></h2>
+<div class="hatnote">Main article: <a class="new" href="#" title="Conventio Ancyrana (page does not exist)">Conventio Ancyrana</a></div>
+<p>Under the Mandatum and the Conventio an attack on a principality's territory is treated as an attack on Byzantia, and the response is automatic, needing no vote of the Byzantine parliament; the principalities owe "such help as it is able". The principalities' own armies hold the military line — about 48,000 regulars in Armenia and 32,000 in Adana, while East Antalya keeps only a Prince's Guard of about 300 — and their own police work inside their borders. Byzantine border guards staff the principalities' crossings with the outside world and run their customs; Byzantine aircraft police their skies, flying in the south from a Byzantine air base in Adana; Byzantine radar and listening stations stand on Mount Aragats and the Kars plateau in Armenia; and Byzantia provides all their maritime defence. Byzantia pays about 70 per cent of the common cost.</p>
+<h2 id="Economy">Economy<span class="mw-editsection">[<a href="#" title="Edit section: Economy">edit</a>]</span></h2>
+<p>Each principality does one job for the Commonwealth. East Antalya is its financial centre; Adana its southern port, energy terminal and industrial supplier; and Armenia its gateway to the Caucasus and Central Asia, where the change of rail gauge at Kars makes a natural dry port on the trade corridor from the Caspian. Oil from Baku and Kirkuk crosses the realms to the Ceyhan terminal in Adana, and a single grid operator, the Reticulum Coronae Commune, based in Constantinopolis, runs the electricity network and market of all four realms. East Antalya pays grants worth about 0.5 per cent of its output, about US$190 million a year, to Adana and Armenia.</p>
+<p>The hyperpyron is the currency of Byzantia and East Antalya, and circulates in Adana beside the tram at par; Armenia keeps its own floating dram.</p>
+<h2 id="Citizens">Citizens<span class="mw-editsection">[<a href="#" title="Edit section: Citizens">edit</a>]</span></h2>
+<p>Citizens of the four realms may visit one another without a visa for 90 days in any 180, but may not settle, own property or vote in another realm. Work in another realm needs a work visa, which Byzantia issues to citizens of the principalities without a quota. About 110,000 people living in Byzantia and Adana cross into East Antalya to work each day on frontier permits.</p>
+<h2 id="Possible_enlargement">Possible enlargement<span class="mw-editsection">[<a href="#" title="Edit section: Possible enlargement">edit</a>]</span></h2>
+<p>Albania and North Macedonia, which left the empire in the plebiscites of 1919, have referendum campaigns under way on rejoining. Whether they would return as separate realms under the Crown or as lands of the Byzantine federation is unresolved, and the choice divides Byzantine politics.</p>
+<h2 id="See_also">See also<span class="mw-editsection">[<a href="#" title="Edit section: See also">edit</a>]</span></h2>
+<ul><li><a class="new" href="#" title="Mandatum Fraternum (page does not exist)">Mandatum Fraternum</a></li><li><a class="new" href="#" title="Oikoumene (page does not exist)">Oikoumene</a></li><li><a class="new" href="#" title="Sedes Califalis (page does not exist)">Sedes Califalis</a></li><li><a class="new" href="#" title="Imperial District of Ancyra (page does not exist)">Imperial District of Ancyra</a></li></ul>
+<h2 id="Notes">Notes<span class="mw-editsection">[<a href="#" title="Edit section: Notes">edit</a>]</span></h2>
+<p>Figures for population, area and output are official estimates and are revised annually.</p>
+<div class="stubnote"><span class="ico" aria-hidden="true"></span><span><i>This article about the Crown of Anatolia Commonwealth is a <a class="new" href="#">stub</a>. You can help Encyclopaedia Byzantina by <a class="new" href="#">expanding it</a>.</i></span></div>
+<div class="navbox" role="navigation"><div class="nb-title"><a href="crown-of-anatolia.html" title="Crown of Anatolia Commonwealth">Crown of Anatolia Commonwealth</a></div>
+<div class="nb-row"><div class="nb-group">Realms</div><div class="nb-list"><a href="index.html" title="Byzantia">Byzantia</a> · <a href="principality-of-adana.html" title="Principality of Adana">Principality of Adana</a> · <a href="principality-of-armenia.html" title="Principality of Armenia">Principality of Armenia</a> · <a href="principality-of-east-antalya.html" title="Principality of East Antalya">Principality of East Antalya</a></div></div>
+<div class="nb-row"><div class="nb-group">Crown</div><div class="nb-list"><a class="new" href="#" title="Emperor-Caliph (page does not exist)">Emperor-Caliph</a> · <a class="new" href="#" title="Sedes Califalis (page does not exist)">Sedes Califalis</a> · <a class="new" href="#" title="Imperial District of Ancyra (page does not exist)">Imperial District of Ancyra</a> · <a class="new" href="#" title="Consilium Purpurae (page does not exist)">Consilium Purpurae</a> · <a class="new" href="#" title="Royal Crown University (page does not exist)">Royal Crown University</a></div></div>
+<div class="nb-row"><div class="nb-group">Treaties</div><div class="nb-list"><a class="new" href="#" title="Mandatum Fraternum (page does not exist)">Mandatum Fraternum</a> (1923) · <a class="new" href="#" title="Conventio Ancyrana (page does not exist)">Conventio Ancyrana</a> (1924) · <a class="new" href="#" title="Pactum Pecuniarium (page does not exist)">Pactum Pecuniarium</a> (1963) · <a class="new" href="#" title="Conventio Fiscalis (page does not exist)">Conventio Fiscalis</a> (1963)</div></div>
+</div>
+  <div class="catlinks"><b>Categories</b>: <ul><li><a class="new" href="#">Crown of Anatolia Commonwealth</a></li><li><a class="new" href="#">Personal unions</a></li><li><a class="new" href="#">International organisations in Europe</a></li><li><a class="new" href="#">International organisations in Asia</a></li><li><a class="new" href="#">States and territories established in 1923</a></li></ul></div>
+  <div class="lastmod">This page was last edited on 5 December 2026, at 00:40 (UTC).<br>
+<span class="sitenote">Encyclopaedia Byzantina is a constructed-world project. Byzantia is an invented country; nothing on this page describes a real state.</span>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

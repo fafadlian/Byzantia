@@ -1,10 +1,11 @@
 # Encyclopaedia Byzantina
 
-A single, fully illustrated encyclopaedia article about **Byzantia**
-(*Foederatio Byzantina*) — an invented country in an alternate present, built as a
-worldbuilding project. Nothing here describes a real state.
+A fully illustrated encyclopaedia article about **Byzantia**
+(*Foederatio Byzantina*) — an invented country in an alternate present — with short
+companion articles on the Crown of Anatolia Commonwealth and its three principalities,
+built as a worldbuilding project. Nothing here describes a real state.
 
-The site is deliberately plain: one hand-built HTML file and a folder of images.
+The site is deliberately plain: five hand-built HTML files and a folder of images.
 No framework, no build step at deploy time, no JavaScript, no external requests —
 no CDN, no web fonts, no analytics. It works offline and from any directory.
 
@@ -12,7 +13,7 @@ no CDN, no web fonts, no analytics. It works offline and from any directory.
 
 1. Create a repository. Name it `<username>.github.io` to serve the site at the bare
    domain, or anything else (`byzantia`, say) to serve it at
-   `https://<username>.github.io/byzantia/`. Every path in the page is relative, so
+   `https://<username>.github.io/byzantia/`. Every path in the pages is relative, so
    both work without changes.
 2. Push the **contents** of this folder, so that `index.html` sits at the repository
    root:
@@ -35,13 +36,17 @@ Pages on a private repository needs a paid plan; a public repository is free.
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The whole article, about 17,700 words, with its stylesheet inline |
+| `index.html` | The main article, Byzantia, about 21,200 words, with its stylesheet inline |
+| `crown-of-anatolia.html` | The Crown of Anatolia Commonwealth (short article) |
+| `principality-of-adana.html` | The Principality of Adana (short article) |
+| `principality-of-armenia.html` | The Principality of Armenia (short article) |
+| `principality-of-east-antalya.html` | The Principality of East Antalya (short article) |
 | `assets/` | 52 images: eight maps and figures, five flags, thirty-nine photographs |
 | `404.html` | Served by GitHub Pages for unknown paths |
 | `favicon.svg` | The dome mark |
 | `.nojekyll` | Tells Pages to serve the files as they are, without running Jekyll |
 
-Total size is about 8.7 MB.
+Total size is about 9.3 MB.
 
 ## Notes
 
@@ -52,6 +57,6 @@ Total size is about 8.7 MB.
 - The photographs are generated images. The maps are drawn from real administrative
   boundaries and real climate, relief and ecoregion data, reprojected onto the
   country's invented borders.
-- The article's substance comes from a canon of nineteen reference files kept
+- The article's substance comes from a canon of thirty-one reference files kept
   outside this repository. Where that canon is silent the article says nothing, and
   figures it marks as estimates are given as estimates.
