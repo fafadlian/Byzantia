@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Education in Byzantia: land-run schools to a federal floor, the language transition to Latina Byzantina, the national examinations, the Collegium Professionale and the 33 federal flagship universities. An article from a constructed-world encyclopaedia.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Education in Byzantia — Encyclopaedia Byzantina</title>
+<style>
+:root{
+  --link:#3366cc; --link-visited:#795cb2; --link-red:#d73333;
+  --border:#a2a9b1; --border-light:#c8ccd1; --bg-soft:#f8f9fa;
+  --text:#202122; --muted:#54595d;
+  --serif:'Linux Libertine','Linux Libertine O',Georgia,'Times New Roman',Times,serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--text);font-family:var(--sans);
+  font-size:14.4px;line-height:1.6}
+a{color:var(--link);text-decoration:none}
+a:visited{color:var(--link-visited)}
+a:hover{text-decoration:underline}
+a.new,a.new:visited{color:var(--link-red)}
+sup{font-size:80%;line-height:1}
+img{max-width:100%;height:auto}
+
+/* ---- frame ---- */
+.page{display:flex;max-width:1600px;margin:0 auto;align-items:flex-start}
+.sidebar{width:176px;flex:0 0 176px;padding:12px 8px 24px 12px;font-size:12.8px}
+.sidebar .logo{font-family:var(--serif);font-size:19px;line-height:1.15;
+  color:#54595d;padding:4px 6px 14px 6px;letter-spacing:.01em}
+.sidebar .logo .globe{display:block;width:62px;height:62px;margin:0 auto 8px;
+  border-radius:50%;border:1px solid #c8ccd1;background:
+  radial-gradient(circle at 34% 30%,#fff 0 18%,rgba(0,0,0,0) 19%),
+  repeating-linear-gradient(0deg,#e9e9e9 0 7px,#f6f6f6 7px 14px);
+  position:relative;overflow:hidden}
+.sidebar .logo .globe::after{content:"";position:absolute;inset:0;border-radius:50%;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.sidebar .logo b{display:block;text-align:center;font-weight:400}
+.sidebar .logo small{display:block;text-align:center;font-size:9.5px;
+  letter-spacing:.14em;text-transform:uppercase;color:#72777d;margin-top:3px;
+  font-family:var(--sans)}
+.sidebar h3{font-size:12.8px;font-weight:400;color:#54595d;margin:14px 0 2px;
+  padding:0 6px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li a{display:block;padding:2px 6px;color:var(--link)}
+.content{flex:1 1 auto;min-width:0;padding:10px 24px 48px;border-left:1px solid #eaecf0;
+  max-width:1100px}
+.content-inner{max-width:980px}
+
+/* ---- tabs ---- */
+.tabs{display:flex;gap:14px;font-size:13px;border-bottom:1px solid var(--border);
+  padding:0 0 0 2px;margin-bottom:14px}
+.tabs span,.tabs a{padding:6px 10px 5px;display:inline-block;color:var(--link)}
+.tabs .sel{border:1px solid var(--border);border-bottom:1px solid #fff;
+  margin-bottom:-1px;background:#fff;color:var(--text)}
+
+/* ---- headings ---- */
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:#000;margin:0}
+h1{font-size:28.8px;line-height:1.3;padding-bottom:.17em;border-bottom:1px solid var(--border)}
+.tagline{font-size:12.8px;color:var(--muted);margin:.4em 0 1em}
+h2{font-size:22.4px;margin:1.1em 0 .3em;padding-bottom:.17em;
+  border-bottom:1px solid var(--border);overflow:hidden}
+h3{font-size:17.6px;font-weight:700;margin:1.1em 0 .3em;font-family:var(--sans);
+  overflow:hidden}
+h4{font-size:15px;font-weight:700;font-family:var(--sans);margin:1em 0 .3em}
+p{margin:.5em 0 .9em}
+.mw-editsection{float:right;font-family:var(--sans);font-size:12.8px;
+  font-weight:400;margin-left:1em;line-height:1.9}
+h3 .mw-editsection{line-height:1.6}
+
+/* ---- hatnote ---- */
+.hatnote{font-style:italic;padding-left:1.6em;margin:.4em 0 .8em;color:var(--text)}
+
+/* ---- toc ---- */
+.toc{display:table;border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:7px 14px 10px;margin:1em 0 1.4em;font-size:13.3px}
+.toc .toctitle{text-align:center}
+.toc h2{display:inline;font-family:var(--sans);font-size:14.4px;font-weight:700;
+  border:0;margin:0;padding:0}
+.toc ul{list-style:none;margin:.3em 0 0;padding:0}
+.toc ul ul{margin-left:1.6em}
+.toc li{margin:1px 0}
+.tocnumber{color:var(--text);padding-right:.4em}
+.toclevel-2{margin-left:1.7em}
+.toctogglecheckbox{display:none}
+.toctogglespan{font-size:94%}
+.toctogglelabel{cursor:pointer;color:var(--link)}
+.toctogglelabel::after{content:"[hide]"}
+.toctogglecheckbox:checked + .toc .toctogglelabel::after{content:"[show]"}
+.toctogglecheckbox:checked + .toc ul{display:none}
+.toctogglecheckbox:checked + .toc{padding-bottom:7px}
+
+/* ---- thumbnails ---- */
+.thumb{margin-bottom:.6em;width:auto}
+.tright{float:right;clear:right;margin:.4em 0 1.0em 1.4em}
+.tleft{float:left;clear:left;margin:.4em 1.4em 1.0em 0}
+.tnone{clear:both;margin:.6em 0 1.2em}
+.thumbinner{border:1px solid var(--border-light);padding:3px;background:var(--bg-soft);
+  font-size:93%;text-align:left;overflow:hidden}
+.tright .thumbinner,.tleft .thumbinner{width:320px}
+.tlead .thumbinner{width:420px}
+.tnone .thumbinner{width:100%;max-width:720px}
+.thumbinner img{display:block;border:1px solid #eaecf0;width:100%}
+.thumbcaption{padding:4px 2px 2px;font-size:93%;line-height:1.5;color:var(--text)}
+.magnify{float:right;width:15px;height:11px;margin-left:5px;margin-top:4px;
+  border:1px solid #888;border-radius:1px;position:relative;background:#fff}
+.magnify::after{content:"";position:absolute;right:-3px;bottom:-3px;width:7px;height:7px;
+  border:1px solid #888;border-radius:50%;background:#fff}
+
+/* ---- largest cities template ---- */
+.largestcities{clear:both;border:1px solid var(--border);background:var(--bg-soft);
+  margin:1em 0 1.4em;font-size:93%}
+.lc-title{text-align:center;font-weight:700;font-size:106%;padding:5px 8px;
+  border-bottom:1px solid var(--border-light)}
+.lc-photos{display:flex;gap:5px;padding:7px 7px 3px;justify-content:center;flex-wrap:wrap}
+.lc-photos figure{margin:0;flex:1 1 0;min-width:0;max-width:200px}
+.lc-photos img{width:100%;display:block;border:1px solid var(--border-light);
+  aspect-ratio:3/2;object-fit:cover}
+.lc-photos figcaption{text-align:center;font-size:88%;padding-top:3px;font-weight:700;
+  overflow-wrap:anywhere}
+.lc-cols{display:flex;flex-wrap:wrap;gap:0 24px;padding:4px 10px 6px}
+.lc-cols table{flex:1 1 280px;border-collapse:collapse;font-size:96%}
+.lc-cols td,.lc-cols th{padding:2px 6px;border-bottom:1px solid #eaecf0;text-align:left}
+.lc-cols th{font-weight:700}
+.lc-rank{width:1.8em;text-align:right;color:var(--muted)}
+.lc-pop{text-align:right;white-space:nowrap}
+.lc-foot{text-align:center;font-size:88%;color:var(--muted);padding:3px 8px 6px}
+
+/* ---- gallery ---- */
+.gallery{clear:both;border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:8px 10px 4px;margin:1em 0 1.3em}
+.gallery .gallerytext{font-size:93%;color:var(--text);margin-bottom:8px}
+.gallery ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.gallery li{width:155px;text-align:center;margin:0 0 8px}
+.gallery img{border:1px solid var(--border-light);display:block;width:100%}
+.gallery span{display:block;font-size:86%;line-height:1.35;color:var(--text);
+  padding-top:4px;text-align:left}
+
+/* ---- infobox ---- */
+.infobox{float:right;clear:right;width:23em;margin:.3em 0 1em 1.4em;
+  border:1px solid var(--border);background:var(--bg-soft);
+  border-spacing:3px;font-size:88%;line-height:1.45;border-collapse:collapse}
+.infobox>tbody>tr>th,.infobox>tbody>tr>td{border-top:1px solid #eaecf0;
+  padding:.32em .55em;vertical-align:top;text-align:left}
+.infobox-title{font-size:140%;font-family:var(--serif);text-align:center;
+  font-weight:700;padding:.4em .5em .3em;background:var(--bg-soft);
+  border-bottom:1px solid #eaecf0}
+.infobox-title .ib-sub{display:block;font-size:68%;font-weight:400;font-family:var(--sans)}
+.infobox th[scope=row]{width:40%;font-weight:700}
+.ib-head{text-align:center !important;background:#eaecf0;font-weight:700;width:auto !important}
+.ib-sub-row{font-weight:400 !important;padding-left:1.1em !important}
+.ib-q{color:var(--muted);font-size:92%}
+.ib-note{color:var(--muted);font-size:92%;text-align:center;line-height:1.35}
+.ib-symbols{text-align:center;padding:.6em .4em !important;background:var(--bg-soft)}
+.sym{display:inline-block;vertical-align:bottom;width:47%;padding:0 2px}
+.symimg svg{width:100%;height:auto;display:block}
+.sym .flag svg{border:1px solid #c8ccd1}
+.sym .arms{padding:0 18%}
+.symcap{font-size:92%;color:var(--muted);padding-top:3px}
+.ib-motto{text-align:center;padding:.5em .5em !important}
+.ib-lbl{font-weight:700;margin-top:.45em}
+.ib-motto .ib-lbl:first-child{margin-top:0}
+.ib-map{padding:.5em .4em !important;text-align:center}
+.ib-map img{border:1px solid #eaecf0;background:#fff}
+
+/* ---- tables ---- */
+.wikitable{border-collapse:collapse;margin:1em 0;background:#fff;
+  border:1px solid var(--border);font-size:95%;line-height:1.45}
+.wikitable caption{font-weight:700;padding:.3em 0 .45em;text-align:left;font-size:100%}
+.wikitable th,.wikitable td{border:1px solid var(--border);padding:.35em .6em;
+  text-align:left;vertical-align:top}
+.wikitable th{background:var(--bg-soft);font-weight:700}
+.wikitable tr.total td{font-weight:700;background:var(--bg-soft)}
+.wikitable td:nth-child(n+2){white-space:normal}
+
+/* ---- lists, refs, categories ---- */
+ul{margin:.3em 0 .9em 1.6em;padding:0}
+li{margin-bottom:.1em}
+ol.references{font-size:90%;margin-left:2em;line-height:1.55}
+ol.references li{margin-bottom:.35em}
+.mw-cite-backlink{color:var(--link)}
+.cn{white-space:nowrap;font-style:italic}
+.catlinks{border:1px solid var(--border-light);background:var(--bg-soft);
+  padding:5px 10px;margin:2em 0 0;font-size:90%;clear:both;line-height:1.9}
+.catlinks b{font-weight:400}
+.catlinks ul{display:inline;list-style:none;margin:0;padding:0}
+.catlinks li{display:inline-block;border-left:1px solid var(--border-light);
+  margin:0 0 0 .4em;padding:0 .4em}
+.catlinks li:first-child{border-left:0;padding-left:.25em}
+.printfooter{display:none}
+.lastmod{border-top:1px solid var(--border-light);margin-top:1.6em;padding-top:.7em;
+  font-size:85%;color:var(--muted)}
+
+/* ---- narrow ---- */
+@media (max-width:1000px){
+  .page{display:block}
+  .sidebar{display:none}
+  .content{border-left:0;padding:10px 16px 40px}
+  .infobox{float:none;width:100%;margin:.6em 0 1.2em}
+  .tright,.tleft{float:none;margin:.8em 0 1.2em}
+  .tright .thumbinner,.tleft .thumbinner{width:100%;max-width:520px}
+  .lc-photos figure{min-width:0}
+  .lc-cols{gap:0}
+  .tnone .thumbinner{max-width:100%}
+  .wikitable{display:block;overflow-x:auto;max-width:100%}
+  h1{font-size:25.6px}
+  h2{font-size:20.8px}
+  .mw-editsection{display:none}
+}
+@media (max-width:480px){
+  body{font-size:14px}
+  .content{padding:10px 16px 36px}
+  .wikitable{font-size:90%}
+}
+
+.stubnote{display:flex;gap:.6em;align-items:center;font-size:88%;margin:1.4em 0 .6em;color:var(--text)}
+.stubnote .ico{width:30px;height:30px;border-radius:50%;background:#eaecf0;border:1px solid #c8ccd1;flex:0 0 30px}
+.navbox{clear:both;border:1px solid var(--border);margin:1.4em 0 .6em;font-size:88%;background:#fff}
+.navbox .nb-title{background:#ddd3e6;text-align:center;font-weight:700;padding:.3em .5em}
+.navbox .nb-row{display:flex;border-top:1px solid #fff}
+.navbox .nb-group{background:#ece6f2;font-weight:700;padding:.3em .7em;flex:0 0 9em;text-align:right}
+.navbox .nb-list{padding:.3em .7em;flex:1}
+.navbox .nb-list a{white-space:nowrap}
+@media (max-width:720px){.navbox .nb-group{flex-basis:6.5em}}
+.infobox td.ib-map img{width:100%;height:auto}
+.thumb.twide{float:none;clear:both;margin:1em auto}
+.thumb.twide .thumbinner{width:100%;max-width:100%}
+.tablenote{font-size:88%;margin-top:-.4em}
+
+.sidebar .logo .logoword2{letter-spacing:.02em;font-size:95%}
+.sidebar .logo .mark{display:block;width:62px;height:62px;margin:0 auto 8px}
+.sitenote{display:block;margin-top:.35em;font-style:italic}
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="sidebar">
+  <div class="logo"><svg class="mark" viewBox="0 0 64 64" role="img" aria-label="Encyclopaedia Byzantina">
+<circle cx="32" cy="32" r="30" fill="#fff" stroke="#c8ccd1"/>
+<path d="M32 9.5 L32 15" stroke="#54595d" stroke-width="1.6"/>
+<circle cx="32" cy="8.4" r="1.9" fill="#54595d"/>
+<path d="M16 37 A16 17 0 0 1 48 37 Z" fill="#54595d"/>
+<path d="M9.5 45 A7 8 0 0 1 21.5 45 Z" fill="#7a8087"/>
+<path d="M42.5 45 A7 8 0 0 1 54.5 45 Z" fill="#7a8087"/>
+<path d="M23 45 v-5 a3 3 0 0 1 6 0 v5 z" fill="#f8f9fa"/>
+<path d="M35 45 v-5 a3 3 0 0 1 6 0 v5 z" fill="#f8f9fa"/>
+<rect x="8" y="45" width="48" height="3.4" fill="#54595d"/>
+<rect x="13" y="48.4" width="38" height="2" fill="#7a8087"/>
+</svg><b>ENCYCLOPAEDIA</b><b class="logoword2">BYZANTINA</b><small>The Free Encyclopaedia of Byzantia</small></div>
+  <h3>Navigation</h3><ul><li><a href="#">Main page</a></li><li><a href="#">Contents</a></li><li><a href="#">Current events</a></li><li><a href="#">Random article</a></li><li><a href="#">About the Encyclopaedia</a></li><li><a href="#">Contact us</a></li></ul>
+  <h3>Contribute</h3><ul><li><a href="#">Help</a></li><li><a href="#">Learn to edit</a></li><li><a href="#">Community portal</a></li><li><a href="#">Recent changes</a></li><li><a href="#">Upload file</a></li></ul>
+  <h3>Tools</h3><ul><li><a href="#">What links here</a></li><li><a href="#">Related changes</a></li><li><a href="#">Special pages</a></li><li><a href="#">Permanent link</a></li><li><a href="#">Page information</a></li><li><a href="#">Cite this page</a></li></ul>
+</nav>
+<main class="content">
+<div class="content-inner">
+  <div class="tabs"><span class="sel">Article</span><a href="#">Talk</a>
+    <a href="#">Read</a><a href="#">Edit</a><a href="#">View history</a></div>
+  <h1 id="firstHeading">Education in Byzantia</h1>
+  <div class="tagline">From Encyclopaedia Byzantina, the free encyclopaedia</div>
+<table class="infobox ib-country vcard"><caption class="infobox-title">Education in Byzantia</caption><tbody>
+<tr><td colspan="2" class="ib-map"><img src="assets/photos/university-izmir.jpg" alt="The University of Izmir"><div class="ib-note">The University of Izmir in Smyrna, the highest-ranked university in the federal network</div></td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Federal and land authorities</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Federal office</th><td>Officium Studiorum <span class="ib-q">(1923)</span></td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Science ministry</th><td>MSPT <span class="ib-q">(1957)</span></td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Schools</th><td>The 13 lands</td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">National education budget</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Public spending</th><td>about 5.6% of GDP</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Amount</th><td>about US$135&nbsp;billion</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Research, all sources</th><td>about 3.3% of GDP</td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">General details</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Languages</th><td>Regional language, then Latina Byzantina</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Compulsory</th><td>Ages 6 to 18</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;School year</th><td>Early September to late June</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;School week</th><td>Monday to Thursday, and Friday morning</td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Enrolment <span class="ib-q">(estimates)</span></th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Pupils</th><td>about 10.4&nbsp;million</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Teachers</th><td>about 820,000</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Tertiary students</th><td>about 1.8&nbsp;million</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Annual cohort</th><td>about 700,000</td></tr>
+<tr><th scope="row" colspan="2" class="ib-head">Higher education</th></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Federal flagships</th><td>33, of which 4 collegiate</td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Oldest</th><td>Pandidakterion <span class="ib-q">(425, refounded 1046)</span></td></tr>
+<tr><th scope="row" class="ib-sub-row">&bull;&nbsp;Tuition</th><td>400 hyperpyra a semester</td></tr>
+</tbody></table>
+<p><b>Education in <a href="index.html" title="Byzantia">Byzantia</a></b> is the shared responsibility of the federal government and the country's thirteen lands. The lands administer and fund primary and secondary schools, while the federal government sets a national minimum curriculum, conducts the national examinations, licenses teachers and oversees higher education through the <b>Officium Studiorum</b>, the federal education office established in 1923.<sup class="reference"><a href="#cite_note-1">[1]</a></sup> Education is compulsory from the age of 6 to 18. Pupils are first taught in the regional language of their land and move to Latina Byzantina, the federal language, in lower secondary school; every paper of the national school-leaving examination is sat in Latina Byzantina.</p>
+<p>As of 2026, about 10.4 million pupils were enrolled in schools and about 1.8 million students in tertiary education, and public expenditure on education was about 5.6 per cent of gross domestic product.<sup class="reference"><a href="#cite_note-1">[1]</a></sup> About 42 per cent of school-leavers enter the <b>Collegium Professionale</b>, a system of vocational colleges combined with apprenticeships, and about 38 per cent begin degree studies. Universities charge a flat tuition fee of 400 hyperpyra a semester, which is waived for students from the lowest third of household incomes.</p>
+<p>Higher education is centred on a network of 33 federal flagship universities and institutes. The oldest, the <a class="new" href="#" title="Pandidakterion (page does not exist)">Pandidakterion</a> of Constantinopolis, was founded in 425 and refounded in 1046, and is regarded as the oldest university in continuous operation.<sup class="reference"><a href="#cite_note-2">[2]</a></sup> Institutions outside the federal network include the <a class="new" href="#" title="Royal Crown University (page does not exist)">Royal Crown University</a> at <a class="new" href="#" title="Ancyra (page does not exist)">Ancyra</a>, a collegiate university chartered by the Crown in 1552 with colleges in all four realms of the <a href="crown-of-anatolia.html" title="Crown of Anatolia Commonwealth">Crown of Anatolia Commonwealth</a>; the Theonianum, a graduate institute of science and engineering near <a class="new" href="#" title="Smyrna (page does not exist)">Smyrna</a>; and the Phrontisterion of Trebizond, which teaches from pre-school to doctoral level.</p>
+<input type="checkbox" id="toctogglecheckbox" class="toctogglecheckbox"><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><div class="toctitle"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div><ul><li class="toclevel-1"><a href="#History"><span class="tocnumber">1</span> <span class="toctext">History</span></a></li><li class="toclevel-2"><a href="#Before_1800"><span class="tocnumber">1.1</span> <span class="toctext">Before 1800</span></a></li><li class="toclevel-2"><a href="#1800_1923"><span class="tocnumber">1.2</span> <span class="toctext">1800–1923</span></a></li><li class="toclevel-2"><a href="#Since_1923"><span class="tocnumber">1.3</span> <span class="toctext">Since 1923</span></a></li><li class="toclevel-1"><a href="#Administration_and_funding"><span class="tocnumber">2</span> <span class="toctext">Administration and funding</span></a></li><li class="toclevel-1"><a href="#Primary_and_secondary_education"><span class="tocnumber">3</span> <span class="toctext">Primary and secondary education</span></a></li><li class="toclevel-2"><a href="#Structure"><span class="tocnumber">3.1</span> <span class="toctext">Structure</span></a></li><li class="toclevel-2"><a href="#Language_of_instruction"><span class="tocnumber">3.2</span> <span class="toctext">Language of instruction</span></a></li><li class="toclevel-2"><a href="#Maturia"><span class="tocnumber">3.3</span> <span class="toctext">Maturia</span></a></li><li class="toclevel-2"><a href="#Examinations"><span class="tocnumber">3.4</span> <span class="toctext">Examinations</span></a></li><li class="toclevel-2"><a href="#Private_tutoring"><span class="tocnumber">3.5</span> <span class="toctext">Private tutoring</span></a></li><li class="toclevel-2"><a href="#Religious_education"><span class="tocnumber">3.6</span> <span class="toctext">Religious education</span></a></li><li class="toclevel-2"><a href="#Teachers"><span class="tocnumber">3.7</span> <span class="toctext">Teachers</span></a></li><li class="toclevel-1"><a href="#After_school"><span class="tocnumber">4</span> <span class="toctext">After school</span></a></li><li class="toclevel-1"><a href="#Vocational_education"><span class="tocnumber">5</span> <span class="toctext">Vocational education</span></a></li><li class="toclevel-1"><a href="#Higher_education"><span class="tocnumber">6</span> <span class="toctext">Higher education</span></a></li><li class="toclevel-2"><a href="#Institutions_and_degrees"><span class="tocnumber">6.1</span> <span class="toctext">Institutions and degrees</span></a></li><li class="toclevel-2"><a href="#Admission"><span class="tocnumber">6.2</span> <span class="toctext">Admission</span></a></li><li class="toclevel-2"><a href="#Fees_and_student_finance"><span class="tocnumber">6.3</span> <span class="toctext">Fees and student finance</span></a></li><li class="toclevel-2"><a href="#Language"><span class="tocnumber">6.4</span> <span class="toctext">Language</span></a></li><li class="toclevel-2"><a href="#Federal_universities"><span class="tocnumber">6.5</span> <span class="toctext">Federal universities</span></a></li><li class="toclevel-2"><a href="#Kordon_League"><span class="tocnumber">6.6</span> <span class="toctext">Kordon League</span></a></li><li class="toclevel-2"><a href="#Royal_Crown_University"><span class="tocnumber">6.7</span> <span class="toctext">Royal Crown University</span></a></li><li class="toclevel-2"><a href="#Contest_of_Crown_and_Federation"><span class="tocnumber">6.8</span> <span class="toctext">Contest of Crown and Federation</span></a></li><li class="toclevel-2"><a href="#Theonianum"><span class="tocnumber">6.9</span> <span class="toctext">Theonianum</span></a></li><li class="toclevel-2"><a href="#Phrontisterion"><span class="tocnumber">6.10</span> <span class="toctext">Phrontisterion</span></a></li><li class="toclevel-2"><a href="#Regional_distribution"><span class="tocnumber">6.11</span> <span class="toctext">Regional distribution</span></a></li><li class="toclevel-1"><a href="#Research"><span class="tocnumber">7</span> <span class="toctext">Research</span></a></li><li class="toclevel-1"><a href="#International_students"><span class="tocnumber">8</span> <span class="toctext">International students</span></a></li><li class="toclevel-1"><a href="#Issues"><span class="tocnumber">9</span> <span class="toctext">Issues</span></a></li><li class="toclevel-1"><a href="#See_also"><span class="tocnumber">10</span> <span class="toctext">See also</span></a></li><li class="toclevel-1"><a href="#Notes_and_references"><span class="tocnumber">11</span> <span class="toctext">Notes and references</span></a></li></ul></div>
+<h2 id="History">History<span class="mw-editsection">[<a href="#" title="Edit section: History">edit</a>]</span></h2>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/pandidakterion.jpg" alt="The Pandidakterion of Constantinopolis, founded in 425 and refounded in 1046." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The Pandidakterion of Constantinopolis, founded in 425 and refounded in 1046.</div></div></div>
+<h3 id="Before_1800">Before 1800<span class="mw-editsection">[<a href="#" title="Edit section: Before 1800">edit</a>]</span></h3>
+<p>The Pandidakterion was established in Constantinople in 425 and refounded in 1046, when it received collegiate status.<sup class="reference"><a href="#cite_note-2">[2]</a></sup> Following the dynastic union of 1446, Sultan Mehmed founded eight colleges in the 1470s for the teaching of Islamic law in Arabic, known collectively as <b>Darü'l-Hikme</b>. From 1481 the law faculty of the Pandidakterion taught Justinian's code in Latin to clerks of the imperial chancery, and graduates of Darü'l-Hikme sat the same Latin chancery examinations. The two faculties remained separate, but from the 1540s both contributed to the Two Laws commission of the Chief Jurist and the Sheikh ul-Islam.</p>
+<p>The Concordia Communitatum of 1490 gave each recognised religious community the right to maintain its own schools. In 1552 Alexios Suleiman I commissioned three scholars to found a school at Ancyra, which became the Royal Crown University; further colleges were added there in 1581 and 1598, the second being the student-governed Scholarium. Darü'l-Hikme, which is based in <a class="new" href="#" title="Prusa (page does not exist)">Prusa</a>, received collegiate status in 1578. The Phrontisterion of Trebizond was founded as a Greek school in 1682, and the Metropole Institute of Technology in Constantinople in 1773.</p>
+<h3 id="1800_1923">1800–1923<span class="mw-editsection">[<a href="#" title="Edit section: 1800–1923">edit</a>]</span></h3>
+<p>Under the Charter of Nafplio of about 1827, responsibility for schools in the Greek lands passed to the Conventus Hellenicus, the first of the empire's regional assemblies, and schooling remained a regional responsibility thereafter. Higher education was administered centrally: from 1836 to 1923 the Royal Crown University acted as the empire's authority for higher education and examinations, and chartered colleges in other cities, including Caesarea (1838), Tarsus (1852), Kars (1858), Theodosiopolis (1861) and Alanya (1879), as well as in Cairo, Beirut and Baghdad.<sup class="reference"><a href="#cite_note-8">[8]</a></sup></p>
+<p>Several of the present federal universities were founded in the same period, among them Kapodistrian University in <a class="new" href="#" title="Athenae (page does not exist)">Athenae</a> (1837) and the University of Izmir in Smyrna (1856), both established as collegiate universities, Bosporus Union University in Constantinople (1863), Smyrna Aegean University (1872), the University of Plovdiv (1878), the Federal Polytechnic of Athens (1887) and Sofia University (1888).</p>
+<h3 id="Since_1923">Since 1923<span class="mw-editsection">[<a href="#" title="Edit section: Since 1923">edit</a>]</span></h3>
+<p>Under the Departure Treaties of 1919–1923, the Royal Crown University's colleges in the departing regions were transferred without charge to the new states, where they became national universities. The transfer is known as the Gift of the Colleges, and degrees continue to be mutually recognised.<sup class="reference"><a href="#cite_note-8">[8]</a></sup> The 1923 Settlement assigned education to the federal government and the lands; the Royal Crown University ceased to act as an education authority and kept only its examining and degree-awarding functions. The 1923 constitution prohibits universities from taking family, land of origin or religion into account in admissions.<sup class="reference"><a href="#cite_note-3">[3]</a></sup> The first Contest of Crown and Federation, an annual competition between the Crown colleges and the federal universities, was held in 1928.</p>
+<p>A further group of universities was founded during the economic expansion of 1950–1973, including the Meridian School of Governance and Analytics in <a class="new" href="#" title="Iconium (page does not exist)">Iconium</a> (1951), the Acromantian University of Medicine and Public Health in Amisus (1957), the University of Dorylaeum (1958) and Western Gate University in Patrae (1964). The federal science ministry was established in 1957. Bosporus Crown University opened in 1994, the Kordon League of research universities was formed in 1997, and the Theonianum was founded in 2010 under the government of Albert Navarro.</p>
+<h2 id="Administration_and_funding">Administration and funding<span class="mw-editsection">[<a href="#" title="Edit section: Administration and funding">edit</a>]</span></h2>
+<p>Responsibility for education is divided between three levels of government. The federal government sets a minimum curriculum and conducts the national examinations; a land may teach above the federal minimum but not below it.<sup class="reference"><a href="#cite_note-1">[1]</a></sup></p>
+<table class="wikitable">
+<caption>Responsibilities</caption>
+<thead><tr><th>Level</th><th>Responsibilities</th></tr></thead><tbody>
+<tr><td>Federal government</td><td>Structure of schooling, minimum curriculum, national examinations, minimum standards for teacher licensing, recognition of qualifications, the civic field camp, universities</td></tr>
+<tr><td>Lands</td><td>Administration and funding of schools, employment and placement of teachers, language policy, local history and culture, religious education, timetables, school buildings</td></tr>
+<tr><td>Cantons</td><td>School buildings, school transport, school meals, pre-school places</td></tr>
+</tbody></table>
+<p>In 2026 public expenditure on education was about US$135 billion. Teachers are employed by the lands as civil servants and receive tenure after three years of service. Their salaries are set by each land above a federal minimum, the level of which is a recurring subject of dispute in the <a class="new" href="#" title="Concilium Terrarum (page does not exist)">Concilium Terrarum</a>. Part of the cost of the regional universities is met from the federal equalisation fund, the Perequatio Fiscalis.<sup class="reference"><a href="#cite_note-1">[1]</a></sup></p>
+<h2 id="Primary_and_secondary_education">Primary and secondary education<span class="mw-editsection">[<a href="#" title="Edit section: Primary and secondary education">edit</a>]</span></h2>
+<div class="thumb twide"><div class="thumbinner"><img src="assets/diagram-education-system.png" alt="Structure of the education system, with the national examinations and the destinations of school-leavers." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>Structure of the education system, with the national examinations and the destinations of school-leavers.</div></div></div>
+<h3 id="Structure">Structure<span class="mw-editsection">[<a href="#" title="Edit section: Structure">edit</a>]</span></h3>
+<p>Schooling is divided into four stages.</p>
+<table class="wikitable">
+<caption>Stages of schooling</caption>
+<thead><tr><th>Stage</th><th>Duration</th><th>Ages</th><th>Content</th></tr></thead><tbody>
+<tr><td>Praeschola</td><td>2 years</td><td>4–5</td><td>School readiness, play and spoken language</td></tr>
+<tr><td>Primaria</td><td>6 years</td><td>6–11</td><td>Literacy and numeracy; taught in the regional language, bilingually from Year 4</td></tr>
+<tr><td>Secundaria</td><td>3 years</td><td>12–14</td><td>Latina Byzantina becomes the main language of instruction</td></tr>
+<tr><td>Maturia</td><td>4 years</td><td>15–18</td><td>Common curriculum in Years 1–2; concentration in Year 3; three advanced subjects in Year 4</td></tr>
+</tbody></table>
+<p>Praeschola is free but not compulsory; about 94 per cent of children attend both years. In 2026 average class sizes were 21 pupils in Primaria, 24 in Secundaria and 19 in Maturia. Schools are in session from 08:15 to 15:30 from Monday to Thursday and until 12:30 on Friday, in line with the federal working week, and the school year runs from early September to late June.<sup class="reference"><a href="#cite_note-1">[1]</a></sup></p>
+<h3 id="Language_of_instruction">Language of instruction<span class="mw-editsection">[<a href="#" title="Edit section: Language of instruction">edit</a>]</span></h3>
+<p>Instruction begins in the regional language of each land. Latina Byzantina is introduced gradually in Primaria and becomes the main language of instruction in Secundaria, while the regional language remains a compulsory subject.<sup class="reference"><a href="#cite_note-4">[4]</a></sup></p>
+<table class="wikitable">
+<caption>Languages of instruction by stage</caption>
+<thead><tr><th>Stage</th><th>Main language</th><th>Latina Byzantina</th><th>Regional language</th></tr></thead><tbody>
+<tr><td>Praeschola to Primaria Year 3</td><td>Regional language</td><td>Songs and spoken exposure</td><td>Language of instruction and early literacy</td></tr>
+<tr><td>Primaria Years 4–6</td><td>Bilingual</td><td>Increasing use in textbooks and teaching</td><td>Language of instruction and subject</td></tr>
+<tr><td>Secundaria</td><td>Latina Byzantina</td><td>Main language for mathematics, science and civics</td><td>Compulsory subject; used for local literature and culture</td></tr>
+<tr><td>Maturia</td><td>Latina Byzantina</td><td>Language of the national examination and most subjects</td><td>Examined subject</td></tr>
+</tbody></table>
+<p>English is compulsory from the fourth year of Primaria to the end of Maturia. A third language may be studied from Secundaria; the most common choices are Arabic, French, German, Mandarin and Kreneyan. Regional languages used in schools include Greek, Turkish, Bulgarian, Armenian, Kurdish and Arabic, and each land determines its own language policy within the federal framework.<sup class="reference"><a href="#cite_note-4">[4]</a></sup></p>
+<h3 id="Maturia">Maturia<span class="mw-editsection">[<a href="#" title="Edit section: Maturia">edit</a>]</span></h3>
+<p>Maturia is the four-year upper secondary stage. The first two years follow a common curriculum. In the third year pupils sit an advisory diagnostic examination and begin to concentrate on particular subjects, and in the fourth year they study three advanced subjects alongside Latina Byzantina and English.</p>
+<table class="wikitable">
+<caption>Years of Maturia</caption>
+<thead><tr><th>Year</th><th>Curriculum</th><th>Assessment</th></tr></thead><tbody>
+<tr><td>1</td><td>Common curriculum</td><td>School assessment</td></tr>
+<tr><td>2</td><td>Common curriculum</td><td>School assessment</td></tr>
+<tr><td>3</td><td>Guided concentration</td><td><i>Examen Directionis Scholasticae</i></td></tr>
+<tr><td>4</td><td>Three advanced subjects</td><td><i>Examen Maturitatis Federalis</i></td></tr>
+</tbody></table>
+<p>Compulsory subjects are Latina Byzantina, English, one of two mathematics courses and physical education, together with civics and politics until the end of Year 3 and either religious education or ethics. Optional subjects fall into six groups: mathematics; sciences (physics, biology, chemistry); social sciences and humanities (economics, sociology, history, civics and politics); arts (music, performing arts, visual art); languages; and applied and technical subjects (technical systems, culinary and hospitality, built-environment trades, maritime and port operations, applied digital systems, agro-industrial practice).</p>
+<p>Applied and technical subjects are examined on the same scale as academic subjects and carry the same weight in the national examination; they lead to the Collegium Professionale. Common combinations of advanced subjects include advanced mathematics, physics and chemistry; history, civics and politics and a regional language; and technical systems, applied digital systems and mathematics.</p>
+<h3 id="Examinations">Examinations<span class="mw-editsection">[<a href="#" title="Edit section: Examinations">edit</a>]</span></h3>
+<table class="wikitable">
+<caption>National examinations</caption>
+<thead><tr><th>Examination</th><th>Taken</th><th>Purpose</th></tr></thead><tbody>
+<tr><td><i>Examen Directionis Scholasticae</i> (EDS)</td><td>Maturia Year 3</td><td>Diagnostic; recommends subject choices and is not binding</td></tr>
+<tr><td><i>Examen Maturitatis Federalis</i> (EMF)</td><td>End of Maturia</td><td>Universal school-leaving examination; main basis for university admission</td></tr>
+<tr><td><i>Examen Admissionis Universitatis</i> (EAU)</td><td>After the EMF</td><td>Additional entrance examination for selective programmes</td></tr>
+</tbody></table>
+<p>Each subject is graded out of 10, and a candidate's <b>Nota Aggregata Federalis</b> (NAF) is the sum of the subject grades. About one programme in six also requires the EAU, including medicine, law at the collegiate universities and some engineering programmes; admission to medicine typically requires about 9.2 per subject as well as a strong EAU result. All papers are sat in Latina Byzantina, which the Officium Studiorum describes as ensuring that every candidate is assessed on the same basis regardless of first language.<sup class="reference"><a href="#cite_note-1">[1]</a></sup></p>
+<h3 id="Private_tutoring">Private tutoring<span class="mw-editsection">[<a href="#" title="Edit section: Private tutoring">edit</a>]</span></h3>
+<p>Private tutoring is legal but regulated. Tutoring centres must be licensed and are subject to inspection; they may not advertise results, rankings or pupils' scores, and may not operate after 20:00 or on Sundays. Past examination papers, marking schemes and examiners' reports are published free of charge in the week after each examination.<sup class="reference"><a href="#cite_note-5">[5]</a></sup></p>
+<p>The effectiveness of the regulations is disputed. Tutoring remains widespread in the wealthier cantons of <a class="new" href="#" title="Propontis (page does not exist)">Propontis</a>, and each of the three most recent governments has tightened the rules.</p>
+<h3 id="Religious_education">Religious education<span class="mw-editsection">[<a href="#" title="Edit section: Religious education">edit</a>]</span></h3>
+<p>Although the federal state is secular, religious education in schools is confessional. It is provided by the lands, taught by teachers approved by the relevant religious community and examined like other subjects.</p>
+<table class="wikitable">
+<caption>Religious education</caption>
+<thead><tr><th></th><th>Provision</th></tr></thead><tbody>
+<tr><td>Confessions</td><td>Orthodox, Catholic, Armenian Apostolic, Sunni, Alevi and Jewish</td></tr>
+<tr><td>Threshold</td><td>A class must be provided, or arranged with a neighbouring school, where eight or more pupils of a confession attend</td></tr>
+<tr><td>Alternative</td><td><i>Ethica</i>, a secular course in ethics, civic reasoning and comparative religion</td></tr>
+<tr><td>Exemption</td><td>Unconditional; requested by the family until the age of 14 and by the pupil thereafter</td></tr>
+<tr><td>Hours</td><td>Two a week in Primaria and Secundaria; optional in Maturia</td></tr>
+</tbody></table>
+<p>In 2026 about 12 per cent of pupils took Ethica nationally, and more than 30 per cent in Smyrna and <a href="constantinopolis.html" title="Constantinopolis">Constantinopolis</a>. Whether the threshold for a confessional class has been met in a particular school is a frequent subject of dispute in land politics. The arrangement has been compared to the Status Quo governing <a class="new" href="#" title="Hagia Sophia (page does not exist)">Hagia Sophia</a>, under which the state guarantees the arrangement but not its content.</p>
+<h3 id="Teachers">Teachers<span class="mw-editsection">[<a href="#" title="Edit section: Teachers">edit</a>]</span></h3>
+<p>Teachers qualify through subject study, teacher training and a supervised placement, usually completed in the later part of a Laurea or as a Magisterium. Primary teachers train as generalists; secondary teachers specialise in their subjects. Licensing is federal and employment is by the lands, so that a teacher licensed in one land may teach in another without requalifying. Proficiency in Latina Byzantina is required for every teaching licence. In 2026 there were about 820,000 teachers.<sup class="reference"><a href="#cite_note-1">[1]</a></sup></p>
+<h2 id="After_school">After school<span class="mw-editsection">[<a href="#" title="Edit section: After school">edit</a>]</span></h2>
+<p>All school-leavers attend a three-week civic field camp at the age of 18, covering first aid, disaster response, fieldcraft and teamwork. Participants receive a Federal Civic Profile graded Completion, Distinction or Deferred, which is taken into account by the police, military and emergency-service academies. Men then undergo six months of military training and women perform civilian service.<sup class="reference"><a href="#cite_note-6">[6]</a></sup></p>
+<table class="wikitable">
+<caption>Destinations of school-leavers</caption>
+<thead><tr><th>Destination</th><th>Share</th></tr></thead><tbody>
+<tr><td>Collegium Professionale</td><td>42%</td></tr>
+<tr><td>University or institute</td><td>38%</td></tr>
+<tr><td>Employment</td><td>14%</td></tr>
+<tr><td>Service academies, repeated year or deferred entry</td><td>6%</td></tr>
+</tbody></table>
+<h2 id="Vocational_education">Vocational education<span class="mw-editsection">[<a href="#" title="Edit section: Vocational education">edit</a>]</span></h2>
+<div class="thumb tleft"><div class="thumbinner"><img src="assets/photos/collegium.jpg" alt="A workshop at a Collegium Professionale." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>A workshop at a Collegium Professionale.</div></div></div>
+<p>The <b>Collegium Professionale</b> provides vocational and professional education within a dual apprenticeship system. Students divide the week between an employer and a college and are paid a training wage by the employer; qualifications are awarded at federal level and are recognised by all employers. The colleges award the <i>Certificatum Professionale</i>, the <i>Diploma Professionale</i> and the <i>Diploma Superius Professionale</i>, and in some fields an applied degree, the <i>Laurea Applicata</i>. The tuition fee is 250 hyperpyra a semester.<sup class="reference"><a href="#cite_note-7">[7]</a></sup></p>
+<p>The colleges also provide adult retraining. Recipients of unemployment benefits are required to take part in retraining, usually at a Collegium, and refugees settled under the federal resettlement programme receive priority admission.</p>
+<h2 id="Higher_education">Higher education<span class="mw-editsection">[<a href="#" title="Edit section: Higher education">edit</a>]</span></h2>
+<div class="thumb twide"><div class="thumbinner"><img src="assets/map-universities.png" alt="Federal flagship universities, Royal Crown colleges and other institutions. Galatia, Cappadocia, Armeniaca and Euphratensis have no federal flagship." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>Federal flagship universities, Royal Crown colleges and other institutions. Galatia, Cappadocia, Armeniaca and Euphratensis have no federal flagship.</div></div></div>
+<h3 id="Institutions_and_degrees">Institutions and degrees<span class="mw-editsection">[<a href="#" title="Edit section: Institutions and degrees">edit</a>]</span></h3>
+<table class="wikitable">
+<caption>Types of tertiary institution</caption>
+<thead><tr><th>Type</th><th>Description</th><th>Qualifications</th></tr></thead><tbody>
+<tr><td><i>Universitas</i></td><td>Multi-faculty university with a research mission</td><td>Laurea, Magisterium, Doctoratus</td></tr>
+<tr><td><i>Institutum</i></td><td>Specialised institution: technical, maritime, policy or medical</td><td>Laurea, Magisterium, Doctoratus</td></tr>
+<tr><td><i>Collegium Professionale</i></td><td>Vocational and professional college</td><td>Certificatum, Diploma and Diploma Superius Professionale; Laurea Applicata in some fields</td></tr>
+</tbody></table>
+<p>The Laurea lasts three years, the Magisterium two and the Doctoratus three to four. Medicine lasts six years, and law and engineering four.</p>
+<h3 id="Admission">Admission<span class="mw-editsection">[<a href="#" title="Edit section: Admission">edit</a>]</span></h3>
+<p>Admission is based mainly on EMF results, with the EAU required for selective programmes. Interviews are held only for medicine and at the four collegiate universities. Applications are handled by a single national clearing system in which applicants and programmes rank each other, and offers are published on a single day in August. The constitution prohibits admissions decisions based on family, land of origin or religion; the provision has been tested in the courts about once a decade.<sup class="reference"><a href="#cite_note-3">[3]</a></sup></p>
+<h3 id="Fees_and_student_finance">Fees and student finance<span class="mw-editsection">[<a href="#" title="Edit section: Fees and student finance">edit</a>]</span></h3>
+<table class="wikitable">
+<caption>Fees and student finance, 2026</caption>
+<thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody>
+<tr><td>Tuition, university or institute</td><td>400 hyperpyra a semester</td></tr>
+<tr><td>Tuition, Collegium Professionale</td><td>250 hyperpyra a semester</td></tr>
+<tr><td>Fee waiver</td><td>Automatic for the lowest third of household incomes</td></tr>
+<tr><td>Maintenance grant</td><td>Means-tested, up to 7,200 hyperpyra a year</td></tr>
+<tr><td>Student loans</td><td>Held by about 11 per cent of students</td></tr>
+</tbody></table>
+<p>The fee is intended as a contribution rather than to recover the cost of tuition. Its level is a recurring political issue, and critics argue that it is too low to be more than symbolic.<sup class="reference"><a href="#cite_note-7">[7]</a></sup> Many student hostels are run by religious and secular foundations.</p>
+<h3 id="Language">Language<span class="mw-editsection">[<a href="#" title="Edit section: Language">edit</a>]</span></h3>
+<p>Undergraduate teaching is in Latina Byzantina. Much postgraduate teaching and research is in English, in which about 70 per cent of doctoral dissertations are written. The use of English is politically contested: <a class="new" href="#" title="Neutralitas (page does not exist)">Neutralitas</a> and parts of <a class="new" href="#" title="Constantia (page does not exist)">Constantia</a> argue that it undermines the federal language, while the universities maintain that publication in English is necessary for research. No government has legislated on the question.</p>
+<h3 id="Federal_universities">Federal universities<span class="mw-editsection">[<a href="#" title="Edit section: Federal universities">edit</a>]</span></h3>
+<p>The federal network consists of 33 flagship universities and institutes. Four are collegiate universities, made up of semi-autonomous colleges with their own admissions, endowments and teaching; the other 29 are unitary. Collegiate status is conferred by statute and has been granted four times: to the Pandidakterion in 1046, Darü'l-Hikme in 1578, Kapodistrian University in 1837 and the University of Izmir in 1856.</p>
+<p>The Pandidakterion is administered as a national institution. It holds the archives of the Ecumenical Patriarchate and, in separate custody, records of the Caliphal See from before 1916, and is the only university at which both canon-law traditions, Christian and Islamic, are taught in the same building.</p>
+<table class="wikitable">
+<caption>Federal flagship universities and institutes, by QS World University Ranking 2026</caption>
+<thead><tr><th>Rank</th><th>Institution</th><th>City</th><th>Land or district</th><th>Founded</th><th>Main fields</th></tr></thead><tbody>
+<tr><td>9</td><td>University of Izmir<sup>C</sup><sup>K</sup></td><td>Smyrna</td><td>Smyrna</td><td>1856</td><td>Federal policy, engineering, economics</td></tr>
+<tr><td>18</td><td>Metropole Institute of Technology<sup>K</sup></td><td>Constantinopolis</td><td>Propontis</td><td>1773</td><td>Engineering, architecture, naval and seismic systems</td></tr>
+<tr><td>27</td><td><a class="new" href="#" title="Pandidakterion (page does not exist)">Pandidakterion</a> of Constantinopolis<sup>C</sup></td><td>Constantinopolis</td><td>Propontis</td><td>425; 1046</td><td>Roman and comparative law, philosophy, classics, Christian and Islamic theology, Byzantine studies</td></tr>
+<tr><td>35</td><td>Kapodistrian University<sup>C</sup><sup>K</sup></td><td>Athenae</td><td>Graecia</td><td>1837</td><td>Law, medicine, classics, theology</td></tr>
+<tr><td>48</td><td>Bosporus Crown University</td><td>Constantinopolis</td><td>Propontis</td><td>1994</td><td>Business, medicine, law, international affairs</td></tr>
+<tr><td>62</td><td>Federal Polytechnic of Athens<sup>K</sup></td><td>Athenae</td><td>Graecia</td><td>1887</td><td>Heavy engineering, naval architecture, energy</td></tr>
+<tr><td>75</td><td>Bosporus Union University<sup>K</sup></td><td>Constantinopolis</td><td>Propontis</td><td>1863</td><td>Economics, computer science, liberal arts</td></tr>
+<tr><td>98</td><td>Sabancı University<sup>K</sup></td><td>Nicomedia</td><td>Propontis</td><td>1998</td><td>Artificial intelligence, technology, entrepreneurship</td></tr>
+<tr><td>115</td><td>Aristotle University of Thessaloniki<sup>K</sup></td><td>Thessalonica</td><td>Graecia</td><td>1925</td><td>Medicine, engineering, Balkan studies</td></tr>
+<tr><td>150</td><td>Cyprus Federal University<sup>K</sup></td><td>Nicosia</td><td>Cyprus</td><td>1921</td><td>Public policy, earth systems, languages</td></tr>
+<tr><td>175</td><td>Sofia University "St. Kliment Ohridski"<sup>K</sup></td><td>Serdica</td><td>Serdica</td><td>1888</td><td>Mathematics, linguistics, law, diplomacy</td></tr>
+<tr><td>195</td><td>Attican School of Economics and Business</td><td>Athenae</td><td>Graecia</td><td>1920</td><td>Economics, finance, commercial diplomacy</td></tr>
+<tr><td>220</td><td>University of Heraklion and Crete<sup>K</sup></td><td>Heracleum</td><td>Insulae Aegaeae</td><td>1919</td><td>Archaeology, medicine, marine science</td></tr>
+<tr><td>245</td><td>Piri Reis Maritime and Commerce University</td><td>Piraeus</td><td>Graecia</td><td>1731</td><td>Shipping, maritime law, insurance</td></tr>
+<tr><td>270</td><td>Acromantian University of Medicine and Public Health<sup>K</sup></td><td>Amisus</td><td>Pontus</td><td>1957</td><td>Medicine, epidemiology, public health</td></tr>
+<tr><td>290</td><td>Western Gate University</td><td>Patrae</td><td>Graecia</td><td>1964</td><td>Engineering, medicine, applied sciences</td></tr>
+<tr><td>320</td><td>Smyrna Aegean University</td><td>Smyrna</td><td>Smyrna</td><td>1872</td><td>Agriculture, pharmacy, fisheries</td></tr>
+<tr><td>350</td><td>Limassol Polytechnic of Shipping and Applied Engineering</td><td>Lemesus</td><td>Cyprus</td><td>1968</td><td>Port engineering, coastal technology</td></tr>
+<tr><td>380</td><td>Meridian School of Governance and Analytics</td><td>Iconium</td><td>Pisidia</td><td>1951</td><td>Quantitative policy, statistics</td></tr>
+<tr><td>410</td><td>University of Dorylaeum<sup>K</sup></td><td>Dorylaeum</td><td>Ionia</td><td>1958</td><td>Rail and aviation engineering, open learning</td></tr>
+<tr><td>430</td><td>University of Nicosia</td><td>Nicosia</td><td>Cyprus</td><td>1980</td><td>Digital finance, law, frontier technology</td></tr>
+<tr><td>460</td><td>Technical University of the Straits</td><td>Dardanellum</td><td>Propontis</td><td>1911</td><td>Shipbuilding, coastal and straits engineering</td></tr>
+<tr><td>490</td><td>Darü'l-Hikme University<sup>C</sup></td><td>Prusa</td><td>Propontis</td><td>1470s; 1578</td><td>Theology, constitutional law, archives</td></tr>
+<tr><td>520</td><td>Lycian Institute of Hospitality, Heritage and Marine Leisure</td><td>Telmessus</td><td>Pamphylia</td><td>1982</td><td>Tourism, heritage, marinas</td></tr>
+<tr><td>551–600</td><td>University of Plovdiv<sup>K</sup></td><td>Philippopolis</td><td>Thracia</td><td>1878</td><td>Mathematics, education, law</td></tr>
+<tr><td>601–650</td><td>Sofia Polytechnic Institute</td><td>Serdica</td><td>Serdica</td><td>1945</td><td>Electrical engineering, automation, robotics</td></tr>
+<tr><td>651–700</td><td>Leontios School of Medicine and Civic Security</td><td>Famagusta</td><td>Cyprus</td><td>1995</td><td>Medicine, disaster response</td></tr>
+<tr><td>701–750</td><td>Pontic Maritime University</td><td>Trapezus</td><td>Pontus</td><td>1934</td><td>Fisheries, Black Sea logistics</td></tr>
+<tr><td>701–750</td><td>Laodicea Institute of Textiles and Design</td><td>Laodicea</td><td>Ionia</td><td>1976</td><td>Textiles, industrial design, ceramics</td></tr>
+<tr><td>751–800</td><td>Pamphylian Institute of Agriculture, Water and Drylands</td><td>Attalia</td><td>Pamphylia</td><td>1906</td><td>Dryland farming, water, climate adaptation</td></tr>
+<tr><td>801–850</td><td>Burgas Continental School of Economics</td><td>Burgas</td><td>Thracia</td><td>1920</td><td>Customs, logistics, trade</td></tr>
+<tr><td>851–900</td><td>Sofia Medical and Biomedical University</td><td>Serdica</td><td>Serdica</td><td>1917</td><td>Clinical medicine, pharmacy</td></tr>
+<tr><td>901–950</td><td>Agritech University of Pisidia</td><td>Baris</td><td>Pisidia</td><td>1946</td><td>Agritech, renewables, water systems</td></tr>
+</tbody></table>
+<p class="tablenote"><sup>C</sup> Collegiate university. <sup>K</sup> Member of the Kordon League.</p>
+<p>Including the Royal Crown colleges, which are ranked separately, Byzantine institutions held one place in the top 10 of the 2026 QS rankings, two in the top 20, six in the top 50 and ten in the top 100. Excluding them, the figures were one, two, five and eight.</p>
+<h3 id="Kordon_League">Kordon League<span class="mw-editsection">[<a href="#" title="Edit section: Kordon League">edit</a>]</span></h3>
+<div class="hatnote">Main article: <a class="new" href="#" title="Kordon League (page does not exist)">Kordon League</a></div>
+<p>The <b>Kordon League</b> (<i>Foedus Kordonense</i>) is an association of 13 research-intensive universities within the federal network, founded in 1997. It is named after a hotel on the Kordon, the seafront promenade of Smyrna, where the heads of the founding universities first met. Membership is not determined by ranking; six of the eight highest-ranked federal universities are members. The Pandidakterion has declined membership, and Bosporus Crown University is not a member. No university in Galatia, Cappadocia, Armeniaca or Euphratensis belongs to the league, as none of those lands has a federal flagship.</p>
+<h3 id="Royal_Crown_University">Royal Crown University<span class="mw-editsection">[<a href="#" title="Edit section: Royal Crown University">edit</a>]</span></h3>
+<div class="hatnote">Main article: <a class="new" href="#" title="Royal Crown University (page does not exist)">Royal Crown University</a></div>
+<p>The <a class="new" href="#" title="Royal Crown University (page does not exist)">Royal Crown University</a> (<i>Universitas Regia Coronae</i>) is a collegiate university based in Ancyra. The university sets examinations and awards degrees, while teaching, research and student accommodation are provided by its colleges, which are generally better known than the university itself. It is chartered by the Crown rather than by federal statute and is funded by the Crown's foundations and endowment; the Caliphal See has no role in it. Within the Imperial District it is self-governing under imperial decree, and its degrees have been recognised in federal law since 1924. Its colleges are ranked individually.<sup class="reference"><a href="#cite_note-8">[8]</a></sup></p>
+<table class="wikitable">
+<caption>Colleges of the Royal Crown University</caption>
+<thead><tr><th>College</th><th>Founded</th><th>Location</th><th>Main fields</th><th>QS rank 2026</th></tr></thead><tbody>
+<tr><td>Notaras College</td><td>1552</td><td>Ulus, Imperial District</td><td>Law, government, Latin</td><td>44</td></tr>
+<tr><td>Amasea College</td><td>1552</td><td>Ulus, Imperial District</td><td>Islamic studies, philosophy, languages</td><td>160</td></tr>
+<tr><td>Trapezus College</td><td>1552</td><td>Ulus, Imperial District</td><td>Greek letters, history, theology</td><td>120</td></tr>
+<tr><td>Rasim and Laskaris College</td><td>1581</td><td>Ahlatlıbel hills, Ancyra</td><td>Mathematics, physics, astronomy</td><td>71</td></tr>
+<tr><td>The Scholarium</td><td>1598</td><td>Ulus, Imperial District</td><td>Every subject; run by its students</td><td>210</td></tr>
+<tr><td>Hamon College</td><td>1795</td><td>Outskirts of Ancyra</td><td>Medicine</td><td>Subject rankings</td></tr>
+<tr><td>Tophane College</td><td>1795</td><td>Outskirts of Ancyra</td><td>Engineering</td><td>Subject rankings</td></tr>
+<tr><td>Kalfayan College</td><td>1838</td><td>Caesarea, Cappadocia</td><td>Architecture, building, seismic design</td><td>451–500</td></tr>
+<tr><td>Tabriz College</td><td>1861</td><td>Theodosiopolis, Armeniaca</td><td>Persian and Caucasus languages, frontier trade and law</td><td>651–700</td></tr>
+<tr><td>Aleppo College</td><td>1852</td><td>Tarsus, <a href="principality-of-adana.html" title="Principality of Adana">Adana</a></td><td>Arabic studies, agriculture of the Cilician plain</td><td>701–750 (Adana)</td></tr>
+<tr><td>Ani College</td><td>1858</td><td>Kars, <a href="principality-of-armenia.html" title="Principality of Armenia">Armenia</a></td><td>Armenian studies, history, sciences</td><td>801–850 (Armenia)</td></tr>
+<tr><td>Rıza College</td><td>1879</td><td>Alanya, <a href="principality-of-east-antalya.html" title="Principality of East Antalya">East Antalya</a></td><td>Maritime studies, forestry; finance and law since 2019</td><td>Subject rankings</td></tr>
+</tbody></table>
+<p>The Scholarium is governed by its students' union, which selects its members and manages its housing. The university also administers the scholarship programme of the <a class="new" href="#" title="Oikoumene (page does not exist)">Oikoumene</a>, Byzantia's network of relations with the lands of the former empire and beyond.</p>
+<h3 id="Contest_of_Crown_and_Federation">Contest of Crown and Federation<span class="mw-editsection">[<a href="#" title="Edit section: Contest of Crown and Federation">edit</a>]</span></h3>
+<div class="hatnote">Main article: <a class="new" href="#" title="Contest of Crown and Federation (page does not exist)">Contest of Crown and Federation</a></div>
+<p>The Royal Crown colleges and the Kordon League universities have a long-standing sporting and social rivalry. The two sides are known as the Purples (<i>Coronati</i>) and the Crimsons (<i>Foederati</i>), after the colours of the Crown and the federation. The rivalry is usually traced to the civil war of 1922–1923, in which the colleges at Ancyra supported the court and the universities in the cities supported the Liberator.</p>
+<p>The <b>Contest of Crown and Federation</b> (<i>Certamen Coronae et Foederis</i>) has been held annually since 1928 on the last Saturday of April in Constantinopolis. It consists of a rowing race on the Golden Horn, a rugby or football match and a disputation in Latin judged by the Pandidakterion, which belongs to neither side. Until 1997 the federal side was drawn from all the federal universities; since then it has been fielded by the Kordon League.</p>
+<h3 id="Theonianum">Theonianum<span class="mw-editsection">[<a href="#" title="Edit section: Theonianum">edit</a>]</span></h3>
+<div class="hatnote">Main article: <a class="new" href="#" title="Theonianum (page does not exist)">Theonianum</a></div>
+<p>The <b>Institutum Theonianum</b> is a graduate-only university of science and engineering at Urla, west of Smyrna, named after the mathematician Theon of Smyrna. It was founded in 2010 under the government of Albert Navarro and is owned by a federal foundation, the <i>Fundatio Theoniana</i>. As of 2026 it had about 1,500 master's and doctoral students and about 200 faculty. Undergraduates attend only as research interns, and some supervisors hold joint appointments at the University of Izmir. The institute maintains research stations at the <a class="new" href="#" title="HARLUX (page does not exist)">HARLUX</a> synchrotron, the national seismic institute at Kandilli, a reactor site and the Socotra launch site. It is not included in the QS rankings, which cover only institutions that teach undergraduates.</p>
+<h3 id="Phrontisterion">Phrontisterion<span class="mw-editsection">[<a href="#" title="Edit section: Phrontisterion">edit</a>]</span></h3>
+<div class="hatnote">Main article: <a class="new" href="#" title="Phrontisterion (page does not exist)">Phrontisterion</a></div>
+<p>The <b>Phrontisterion</b> of Trebizond (from the Greek for "place of thought") is the only institution in Byzantia that provides education at every level from Praeschola to the Doctoratus. It was founded in 1682 by the scholar Sevastos Kyminitis and operated as a community school. It admitted pupils of all faiths from 1924, added a college of higher education under the <i>Lex Phrontisterii</i> of 1966 and became a university in 1988. As of 2026 it had about 2,900 pupils, 6,000 university students and 1,300 staff.</p>
+<p>Its schools follow the federal curriculum, sit the national examinations and are funded by the land of <a class="new" href="#" title="Pontus (page does not exist)">Pontus</a>; the university is subject to federal university law. Up to a quarter of first-year undergraduate places are reserved for the institution's own school-leavers who meet the standard entry requirements, a provision upheld by the Constitutional Court in 1991. A funicular railway, the Scala, connects the schools in the old town with the university campus on Boztepe hill.</p>
+<p>Pupils aged 6 to 18 wear a uniform of a navy blazer bearing the school's crest, a gold lamp above waves. Shoulder patches indicate the level of study, collar pins the field of study, and ribbons awards and memberships; the Courage Ribbon, awarded to the youngest pupils, may be worn for life. Pupils receive a new uniform, paid for by alumni, on entering each level, and in an annual ceremony known as the pinning older pupils attach the new insignia to younger pupils' uniforms. The school has no military character.</p>
+<h3 id="Regional_distribution">Regional distribution<span class="mw-editsection">[<a href="#" title="Edit section: Regional distribution">edit</a>]</span></h3>
+<p>None of the 33 federal flagships is in <a class="new" href="#" title="Galatia (page does not exist)">Galatia</a>, <a class="new" href="#" title="Cappadocia (page does not exist)">Cappadocia</a>, Armeniaca or Euphratensis. Universities in these lands operate outside the federal network, and colleges of the Royal Crown University are present in Ancyra, Caesarea and Theodosiopolis. The Ratio Aurea, a long-term federal white paper published in 2026, described the absence as evidence of a century of unequal federal investment and set the establishment of flagships in the interior and in the east as a federal objective, naming Caesarea, Theodosiopolis and Edessa as candidate locations. As of 2026 no institutions had been selected.<sup class="reference"><a href="#cite_note-9">[9]</a></sup></p>
+<h2 id="Research">Research<span class="mw-editsection">[<a href="#" title="Edit section: Research">edit</a>]</span></h2>
+<div class="hatnote">See also: <a class="new" href="#" title="Science and technology in Byzantia (page does not exist)">Science and technology in Byzantia</a></div>
+<div class="thumb tright"><div class="thumbinner"><img src="assets/photos/harlux.jpg" alt="The HARLUX synchrotron at Harran." loading="lazy"><div class="thumbcaption"><div class="magnify" aria-hidden="true"></div>The HARLUX synchrotron at Harran.</div></div></div>
+<p>Expenditure on research and development from all sources was about 3.3 per cent of GDP in 2026; the Ratio Aurea set a target of more than 4 per cent. Federal research funding is concentrated, with six institutions, including the Theonianum, receiving about 60 per cent.<sup class="reference"><a href="#cite_note-10">[10]</a></sup></p>
+<p>Research policy is set by the Ministry of Science, Development and Technology (MSPT, <i>Ministerium Scientiae, Progressus et Technologiae</i>), established in 1957. It funds two research societies: the <b>Societas Anthemiana</b> for basic research, named after Anthemius of Tralles, and the <b>Societas Sinaniana</b> for applied research, named after the architect Sinan, which operates the national seismic institute at Kandilli. Byzantia was a founding member of CERN in 1954 and of the European Space Agency in 1975, and hosts the HARLUX synchrotron at Harran. Its principal research fields include earthquake engineering, medicine and pharmaceuticals, archaeology and classics, marine science and nuclear engineering. About twenty Byzantine citizens have been awarded Nobel Prizes.<sup class="reference"><a href="#cite_note-10">[10]</a></sup></p>
+<h2 id="International_students">International students<span class="mw-editsection">[<a href="#" title="Edit section: International students">edit</a>]</span></h2>
+<p>As of 2026 about 40,000 students from Africa were studying in Byzantia on scholarships from the federal government and the Caliphal See. The See funds chairs of Islamic law at the Pandidakterion and Darü'l-Hikme and scholarships for students from Muslim-majority countries, including Uzbekistan. The federal government has offered scholarships for Afghan women to train as doctors, conditional on their being permitted to travel. Byzantia operates a joint university with Kyrgyzstan in Bishkek, and degrees are mutually recognised with the former Royal Crown colleges in Cairo, Beirut and Baghdad. Foreign students who move to a work permit are counted against their country's migration quota.<sup class="reference"><a href="#cite_note-11">[11]</a></sup></p>
+<h2 id="Issues">Issues<span class="mw-editsection">[<a href="#" title="Edit section: Issues">edit</a>]</span></h2>
+<p>Continuing debates in education policy include the regulation of private tutoring, the use of English in postgraduate study, the threshold for confessional religious classes, the absence of federal universities in the interior and eastern lands, the federal minimum for teachers' salaries and the level of tuition fees.</p>
+<p>The quality of Latin teaching also varies between lands. Teaching of Latina Byzantina is better funded in Smyrna, Constantinopolis and Athenae than in Euphratensis or Armeniaca, and since entry to the federal civil service is by examination in Latin, critics have noted that the service recruits disproportionately from the coastal lands.<sup class="reference"><a href="#cite_note-12">[12]</a></sup></p>
+<h2 id="See_also">See also<span class="mw-editsection">[<a href="#" title="Edit section: See also">edit</a>]</span></h2>
+<ul><li><a href="constantinopolis.html" title="Constantinopolis">Constantinopolis</a></li><li><a class="new" href="#" title="Pandidakterion (page does not exist)">Pandidakterion</a></li><li><a class="new" href="#" title="Royal Crown University (page does not exist)">Royal Crown University</a></li><li><a class="new" href="#" title="Latina Byzantina (page does not exist)">Latina Byzantina</a></li><li><a class="new" href="#" title="Science and technology in Byzantia (page does not exist)">Science and technology in Byzantia</a></li></ul>
+<h2 id="Notes_and_references">Notes and references<span class="mw-editsection">[<a href="#" title="Edit section: Notes and references">edit</a>]</span></h2>
+<p>Figures are official estimates. World rankings are those of the QS World University Rankings, 2026.</p>
+<ol class="references"><li id="cite_note-1"><span class="mw-cite-backlink">^</span> <span>Officium Studiorum, <i>Education in figures 2026</i>. Figures are estimates.</span></li><li id="cite_note-2"><span class="mw-cite-backlink">^</span> <span>Pandidakterion of Constantinopolis, <i>A history of the faculty of law</i>.</span></li><li id="cite_note-3"><span class="mw-cite-backlink">^</span> <span>Constitution of the Foederatio Byzantina (1923), articles on education and admission.</span></li><li id="cite_note-4"><span class="mw-cite-backlink">^</span> <span>Officium Studiorum, <i>The language transition: federal framework for the lands</i>.</span></li><li id="cite_note-5"><span class="mw-cite-backlink">^</span> <span>Officium Studiorum, <i>Regulation of private tutoring centres</i>, consolidated text.</span></li><li id="cite_note-6"><span class="mw-cite-backlink">^</span> <span>Officium Studiorum, <i>The civic field camp and the Federal Civic Profile</i>.</span></li><li id="cite_note-7"><span class="mw-cite-backlink">^</span> <span>Officium Studiorum, <i>Tertiary fees, waivers and maintenance grants</i>, 2026.</span></li><li id="cite_note-8"><span class="mw-cite-backlink">^</span> <span>Royal Crown University, <i>Statutes and colleges</i>, Ancyra.</span></li><li id="cite_note-9"><span class="mw-cite-backlink">^</span> <span>Consilium Futuri Byzantinum, <i>Ratio Aurea: de Condicionibus Aetatis Aureae</i>, 2026.</span></li><li id="cite_note-10"><span class="mw-cite-backlink">^</span> <span>Ministerium Scientiae, Progressus et Technologiae, <i>Research and development in Byzantia</i>, 2026.</span></li><li id="cite_note-11"><span class="mw-cite-backlink">^</span> <span>Officium Studiorum, <i>International students and scholarships</i>, 2026.</span></li><li id="cite_note-12"><span class="mw-cite-backlink">^</span> <span>Report on the composition of the federal civil service, 2026.</span></li></ol>
+<div class="navbox" role="navigation"><div class="nb-title">Education in <a href="index.html" title="Byzantia">Byzantia</a></div>
+<div class="nb-row"><div class="nb-group">Collegiate universities</div><div class="nb-list"><a class="new" href="#" title="Pandidakterion (page does not exist)">Pandidakterion</a> · <a class="new" href="#" title="Darü&#x27;l-Hikme University (page does not exist)">Darü'l-Hikme University</a> · <a class="new" href="#" title="Kapodistrian University (page does not exist)">Kapodistrian University</a> · <a class="new" href="#" title="University of Izmir (page does not exist)">University of Izmir</a></div></div>
+<div class="nb-row"><div class="nb-group">Crown</div><div class="nb-list"><a class="new" href="#" title="Royal Crown University (page does not exist)">Royal Crown University</a> · <a class="new" href="#" title="Notaras College (page does not exist)">Notaras College</a> · <a class="new" href="#" title="The Scholarium (page does not exist)">The Scholarium</a> · <a class="new" href="#" title="Contest of Crown and Federation (page does not exist)">Contest of Crown and Federation</a></div></div>
+<div class="nb-row"><div class="nb-group">Groupings</div><div class="nb-list"><a class="new" href="#" title="Kordon League (page does not exist)">Kordon League</a> · <a class="new" href="#" title="Collegium Professionale (page does not exist)">Collegium Professionale</a> · <a class="new" href="#" title="Theonianum (page does not exist)">Theonianum</a> · <a class="new" href="#" title="Phrontisterion (page does not exist)">Phrontisterion</a></div></div>
+<div class="nb-row"><div class="nb-group">Examinations</div><div class="nb-list"><a class="new" href="#" title="Examen Directionis Scholasticae (page does not exist)">Examen Directionis Scholasticae</a> · <a class="new" href="#" title="Examen Maturitatis Federalis (page does not exist)">Examen Maturitatis Federalis</a> · <a class="new" href="#" title="Examen Admissionis Universitatis (page does not exist)">Examen Admissionis Universitatis</a></div></div>
+</div>
+  <div class="catlinks"><b>Categories</b>: <ul><li><a class="new" href="#">Education in Byzantia</a></li><li><a class="new" href="#">Universities in Byzantia</a></li><li><a class="new" href="#">Society of Byzantia</a></li></ul></div>
+  <div class="lastmod">This page was last edited on 9 December 2026, at 00:30 (UTC).<br>
+<span class="sitenote">Encyclopaedia Byzantina is a constructed-world project. Byzantia is an invented country; nothing on this page describes a real state.</span>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>
